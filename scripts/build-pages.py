@@ -17,10 +17,10 @@ REPO = "https://github.com/cunzhang-ai/AIcountry"
 HAN = re.compile(r"[\u3400-\u9fff\uf900-\ufaff\U00020000-\U000323af]")
 HOMEPAGE = [
     ("National settlement", "research/NATIONAL-SETTLEMENT.md", "The institutions the project chooses and why."),
-    ("Opening programme", "research/settlement/first-round-mandate/01-decisions-and-conditions.md", "Democratic authority, continuity supply, and documented repairs."),
+    ("First government", "research/OPERATING-BLUEPRINT.md", "What gets funded first when two public duties compete for the same staff."),
     ("Fourteen chapters", "research/country/README.md", "The detailed design, from rights and elections to finance, ecology, and AI."),
-    ("Edition 1", "research/edition/README.md", "The frozen research design and its publication record."),
-    ("Evidence and limitations", "research/status/current/06-national-choices-and-evidence.md", "What supports the design, and where evidence is incomplete."),
+    ("The last bus home", "research/country/C13/24-the-last-bus.md", "A missed connection, a binding vote and one crew for two routes."),
+    ("Choices and objections", "research/DESIGN-STATUS.md", "What could go wrong and which alternatives might work better."),
     ("Contribute", "CONTRIBUTING.md", "A short guide for people and AI tools."),
 ]
 MARKDOWN = MarkdownIt("commonmark", {"html": False}).enable("table")
@@ -127,10 +127,10 @@ def home(pages):
     assert len(chapters) == 14
     return f"""
 <section class="hero">
-<p class="edition">Edition 1</p>
+<p class="edition">Edition 2 · Working proposal</p>
 <h1>Designing a future country</h1>
 <p>A constitutional democracy with enforceable rights, dependable public services, local self-government, and AI under accountable public authority.</p>
-<a class="primary" href="research/NATIONAL-SETTLEMENT.html">Read the national settlement</a>
+<a class="primary" href="research/COUNTRY-DESIGN.html">Read the country design</a>
 </section>
 <section class="cards" aria-label="Start reading">{''.join(cards)}</section>
 <section class="chapter-list"><h2>Explore the fourteen chapters</h2><ul>{''.join(chapters)}</ul></section>

@@ -91,3 +91,11 @@ ordinary law, vote, correction and current funding boundaries remain.
 local assessment and a separately authorized response to a dated gap.
 Reconcile the later call before treating an advance or an earlier
 installment as affordable.
+
+**Local conditional spending under DB17.** An enabling statute may let a
+council use a [binding local project ballot](../../C14/03/03-local-project-ballot.md).
+The council must approve each permitted cost, timing, condition and cap
+before the call, by a majority of its full membership. The result triggers
+the project only within that authority. Voting and reservation costs apply
+even if the project is rejected. Unused funds remain subject to local budget
+law. National conditional schedules cannot reserve this local money.

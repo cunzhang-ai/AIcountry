@@ -1,6 +1,12 @@
 # C13. How the whole design works in a person's life
 
-*Part of the [working country design](../COUNTRY-DESIGN.md), integrated design 129; proposed research, not enacted law.*
+*Edition 2 working proposal · [Country design](../COUNTRY-DESIGN.md)*
+
+Start with [the last bus home](C13/24-the-last-bus.md).
+One missed connection tests public responsibility, AI advice, worker time,
+voter authority and the cost of letting people decide. The cases below
+are constructed exercises. They give residents and practitioners specific
+assumptions to challenge.
 
 ## Contents
 
@@ -28,6 +34,8 @@
 
 22. [Current country operating paths](C13/22-current-country-operating-paths.md): ordinary life and usable time, adverse government/peaceful replacement and paid transition with genuine whole rivals.
 23. [A warm room and care at the same address](C13/23-household-protection-and-usable-receiving.md) follows one resident through accepted care, emergency cash, extension and verified return.
+24. [The last bus home and a binding local choice](C13/24-the-last-bus.md).
+25. [Repairing homes while people live there](C13/25-repairing-occupied-homes.md).
 
 These topic files form one canonical chapter. The [integrated design](../COUNTRY-DESIGN.md)
 and [status register](../DESIGN-STATUS.md) state cross-chapter decisions and limits.

@@ -1,5 +1,7 @@
 # A named care programme replaces a primary minimum-wage illustration
 
+*Hours in this calculation are a comparison. For the current proposal use [agreed schedules and statutory protections](../../country/C05/10-work-rest-and-paid-capability.md).*
+
 Design182 · [Current reference](../../settlement/care-provider-source/README.md)
 
 NC13/WF34 now use a scoped approved2023 programme observation. The original

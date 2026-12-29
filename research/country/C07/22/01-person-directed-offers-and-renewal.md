@@ -32,7 +32,7 @@ re-entry starts no earlier than the prior period ends. Voluntarily unused hours
 are not banked, but missed public access retains its actual remedy/receiving
 beyond period-end without consuming the next period's new offer.
 
-This normative floor is distinct from TW13's proportionate paid employment time,
+This normative floor is distinct from the paid work time modeled in TW13,
 S06 catch-up, S07 first pathway, AL04 renewal, N contracts and existing library/
 cultural access. It caps none of them. Informal inquiry/relationships and free
 public knowledge are not rationed or logged against64. Provider-caused missed

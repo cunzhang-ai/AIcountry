@@ -1,5 +1,7 @@
 # Paid time and the joint service/source commitment
 
+*Hours in this calculation are a comparison. For the current proposal use [agreed schedules and statutory protections](../../country/C05/10-work-rest-and-paid-capability.md).*
+
 Design171 · [WF49–WF52](../../country/C06/58/11-paid-time-joint-capacity-and-net-source.md)
 
 | Commitment | Actual scope / continuing duty |

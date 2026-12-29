@@ -1,5 +1,7 @@
 # Whole-country source and paid-capacity obligations
 
+*Hours in this calculation are a comparison. For the current proposal use [agreed schedules and statutory protections](../../country/C05/10-work-rest-and-paid-capability.md).*
+
 Design151 · [WF01–WF16](../../country/C06/58-country-source-and-capacity-frontier.md)
 · Conditional research comparison, not a new financial reference or appropriation
 

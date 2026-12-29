@@ -1,6 +1,6 @@
 # National choices and evidence for the first decision
 
-*Design548 · Evidence for the [national settlement](../../NATIONAL-SETTLEMENT.md). The [authority table](../../country/AUTHORITY.md) assigns competence.*
+*Edition 1 evidence relevant to the [national settlement](../../NATIONAL-SETTLEMENT.md). The [authority table](../../country/AUTHORITY.md) assigns competence.*
 
 Denmark and Copenhagen are the common accounting and institutional reference
 for testing a lawful retrofit. Compare the actual incumbent after competent

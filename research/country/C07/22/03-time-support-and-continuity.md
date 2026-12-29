@@ -2,10 +2,11 @@
 
 *Part of [lifelong learning](../22-lifelong-learning-and-renewal.md).*
 
-**AL11 — Instruction, protected work time and living income differ.** AL's64-hour
-offer creates no automatic extra64 paid-leave hours or full previous-wage
-stipend. TW13 retains its actual employer/operator-funded64 proportionate paid
-learning hours and ordinary instruction duties. An episode can satisfy both
+**AL11 — Instruction, protected work time and living income differ.** The 64-hour public
+offer carries no automatic grant of paid leave or full previous wages.
+Use applicable law and agreements for paid learning time. The separate
+[TW13 example](../../C05/10/03-leave-learning-and-income.md) models
+64 hours paid by the employer. An episode can satisfy both
 only within genuine voluntary compatible purposes, people, dates and hours:
 count the learner/teacher/replacement once and record actual funding shares.
 Do not silently shift an employer's required instruction cost to the public

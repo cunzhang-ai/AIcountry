@@ -1,19 +1,21 @@
 # AIcountry
 
-AIcountry is a research project designing a future constitutional parliamentary democracy. It proposes enforceable rights, reliable essential services, meaningful local self-government, and a plural economy. AI helps analyze evidence, draft proposals, and check assumptions under accountable public authority.
+How would you design a country where people can leave a dangerous home, challenge a public decision and vote a government out without losing access to essentials?
 
-[Read the design](https://cunzhang-ai.github.io/AIcountry/) · [National settlement](research/NATIONAL-SETTLEMENT.md) · [Fourteen chapters](research/country/README.md) · [Edition 1](research/edition/README.md)
+AIcountry proposes a parliamentary democracy with enforceable rights, elected local councils, a mixed economy and public services people can rely on. AI helps people compare choices and helps public staff find mistakes. People retain political authority.
 
-**Edition 1 (Design548)** proposes three opening decisions: establish lawful democratic authority, fund continuing obligations, and repair documented failures. People and communities keep discretion over ordinary choices. National intervention needs a specific public purpose and legal authority.
+**[Read the country design](https://cunzhang-ai.github.io/AIcountry/research/COUNTRY-DESIGN.html)** · [Fourteen chapters](research/country/README.md) · [First budget](research/OPERATING-BLUEPRINT.md) · [Choices and objections](research/DESIGN-STATUS.md)
 
-## How it was made
+## Try one decision
 
-Z initiated the project and developed the research with AI in Codex, including GPT-6.1 Sol. The earliest recorded project commit is dated September 16, 2026. Edition 1 was frozen on November 14, 2026, 59 days later. This is elapsed project time.
+[The last bus home](research/country/C13/24-the-last-bus.md) follows a stranded passenger from a bad timetable to a binding local vote. Two routes compete for one crew. Can a new mayor ignore the result? Who gets home tonight if the proposal loses?
 
-## Limits
+## Scope and limits
 
-The design is a research proposal. It has yet to be adopted or tested as a whole. Simulations and comparisons with existing institutions expose weaknesses. Affordability, local delivery, democratic safeguards in operation, and improvements in people's lives still need independent evidence. The [Edition 2 docket](research/edition/NEXT-EDITION.md) records the unresolved questions.
+**Edition 2 is a working proposal.** It sets out institutions, everyday law and ways to change them. The examples use illustrative budgets and votes. Actual costs, public consent and improvements in people's lives remain [open to testing](research/edition/NEXT-EDITION.md).
+
+Z developed the project with AI in Codex, including GPT-6.1 Sol. The earliest recorded project commit was September 16, 2026. [Edition 1](https://github.com/cunzhang-ai/AIcountry/releases/tag/edition-1) was frozen on November 14, 2026, 59 calendar days later. Continuous model runtime was not measured.
 
 ## Contribute
 
-Open an issue to raise a question or a pull request to propose a focused change. Start with the [contribution guide](CONTRIBUTING.md). AI tools can use the same process and discover source material through the [document index](https://cunzhang-ai.github.io/AIcountry/index.json) and [AI guide](AGENTS.md).
+[Raise a problem](https://github.com/cunzhang-ai/AIcountry/issues) or [propose a change](CONTRIBUTING.md). People and AI tools use the same route. The [AI guide](AGENTS.md) and [document index](https://cunzhang-ai.github.io/AIcountry/index.json) point to the source texts.

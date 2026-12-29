@@ -2,7 +2,7 @@
 
 *Part of [C07/18](../18-person-directed-assistance.md); design 116 candidate.*
 
-**AS09 — Real employment conditions.** TW's actual hours, staged normal week,
+**AS09 — Real employment conditions.** Count actual work under the agreed schedule. TW protections for
 paid breaks/leave/learning, minimum cash pay, bargaining and total-person rest
 apply to assistance work, including dependent platform and nominal contractor
 arrangements. Intimate domestic work has the same common protection floor;

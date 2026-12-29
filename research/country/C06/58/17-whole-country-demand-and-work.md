@@ -83,8 +83,8 @@ An aggregate hours surplus, source-balanced invoice or public payslip does not
 supply an accepted qualified shift, independent judge or owned foreign payment.
 
 **WF76 — Retain the intended lives, reject the unfounded operating shortcuts.**
-Retain TW 36/32, SG/services, Y, plural production and democratic control as the
-working preference. Strong retain/repair,36-only, a separate later32 choice and
+Keep negotiated hours, essential services, earned rights, plural production
+and democratic control. Repair, a 36-hour law, a later 32-hour choice and
 worker/user/common/direct-public production remain genuine whole alternatives.
 Do not choose between them solely by a source-hour scalar or fixed-price model.
 Reject automatic uniform household/export cuts as a selected source, assumed

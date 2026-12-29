@@ -6,8 +6,9 @@ The country selects **no domestic emergency power to derogate from constitutiona
 rights**. Ordinary lawful restrictions remain possible within each right's terms;
 absolute prohibitions and meaningful democratic control remain protected. A
 catastrophe supplies facts and urgent duties, not a higher government above law.
-This resolves A8's undefined “core rights” versus this topic's earlier conditional
-derogation wording. It does not establish actual public authority or readiness.
+The [Edition 2 proposal for repeated closures](01/02-declaration-expiry-and-ordinary-law.md#when-closures-block-public-dissent)
+requires officials to seek immediate review when separate safety measures
+combine to obstruct dissent. The duty also applies without a declaration.
 
 | Canonical part | Country rule |
 |---|---|

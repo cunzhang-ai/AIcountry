@@ -1,6 +1,17 @@
 # C02. Membership, rights and belonging
 
-*Part of the [working country design](../COUNTRY-DESIGN.md), integrated design 96; proposed research, not enacted law.*
+*Edition 2 working proposal · [Country design](../COUNTRY-DESIGN.md)*
+
+Every person can speak, organize and challenge harm. At 18, citizens and
+noncitizens with one continuous year of habitual residence can vote and stand
+nationally. Local elections use six cumulative months and an actual local home.
+[Political membership](C02/03-political-membership.md) explains return, absence
+and the protection of earlier rights.
+
+**If one complaint reveals a fault in the voter roll, who looks for everyone
+else?** The [electoral service](C03/13/01-persons-homes-and-correction.md) must
+check all records affected by that fault while people can still vote or stand.
+People need no party sponsor and receive help through a private, staffed route.
 
 ## Contents
 

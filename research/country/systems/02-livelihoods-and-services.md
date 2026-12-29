@@ -60,8 +60,7 @@ stronger old claims, private choice and paid source/remedy duties continue.
 [AS01–AS24](../C07/18-person-directed-assistance.md) now distinguishes person
 control from employer/custodian responsibility, offers actual non-employer routes,
 protects worker pay/fair exit and retains paid public receiving. New scoped
-Treasury dues exposure and concurrent qualified shifts remain unpriced/unproved;
-ordinary employment law beyond TW/MP is the next identified substantive gap.
+Treasury dues exposure and concurrent qualified shifts remain unpriced.
 
 [WL01–WL40](../C05/12-work-contracts-and-collective-power.md) now connects actual
 employment/contract changes and fair exit to independent bargaining, workplace
@@ -70,7 +69,7 @@ public wage advance. New private/source costs, entry/closure/capture/essential
 receiving tradeoffs and actual legitimacy/operation remain unqualified.
 
 [OE01–OE40](../C05/13-enterprise-and-association-constitutions.md) adds ordinary
-plural forms, contributed capital/liability, workforce board and voluntary member
+plural forms, contributed capital/liability, lawful charter choice and voluntary member
 control, elected public ownership and lawful exit. Workplace power cannot dispose
 of another's title or replace sovereign public control. Gross source/capture/
 deadlock/entry and actual effects remain unverified; next join country interfaces.

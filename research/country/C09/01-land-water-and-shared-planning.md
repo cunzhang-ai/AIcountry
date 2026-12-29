@@ -78,8 +78,10 @@ required consent/paid LA acquisition remain distinct from the finite grant.
 [WS ordinary water](16-water-allocation-and-service.md) now chooses actual allocation/service roles, connected title-neutral new permissions and old-right-preserving seasonal rules. A plan/permit does not transfer land/water/collective title or foreign authority; actual LA/TS/source/compensation and protected flow duties remain.
 
 [LU01–LU20 ordinary development](17-development-permission-and-serviced-land.md)
-now specifies elected plans, enforceable conforming-project permission, actual
-serviced phases and attributable costs. Planning remains distinct from title,
+allows a qualifying internal division into two homes without a planning
+application. Elected plans govern wider development. Conforming projects
+receive any required planning permission. Service limits and attributable
+costs apply in either case. Planning remains distinct from title,
 water allocation, TD05 construction/occupation and actual paid supply.
 
 [CLX01–CLX06](../C04/01/02-cross-local-effects-and-residual-decisions.md)

@@ -27,7 +27,7 @@ value: essential services retain their separate C07 duties and safe alternatives
 **I18 — Care and paid time are material inputs.** Compare actual work hours,
 commuting/drop-off, chosen reliable care, holiday/illness cover, unpaid household
 work and protected rest together. A nominal free-hours number cannot erase
-necessary paid cover outside the usable window. TW's32-hour staged week does
+necessary paid cover outside the usable window. The 32-hour comparison does
 not itself make a parent, partner or neighbor available; voluntary care needs
 actual safe consent/time. Childcare and school are different services. Do not
 subtract public support already reflected in a reference net cost again, or

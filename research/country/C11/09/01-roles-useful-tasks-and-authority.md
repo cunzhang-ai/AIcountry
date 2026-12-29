@@ -68,6 +68,18 @@ contract supplies missing public power. A research/pilot label creates none.
 Beneficial lawful automation remains possible; protected adverse/political/
 clinical/force acts retain their own actual human authority and consent rules.
 
+**Edition 2 proposal for repeated clerical work.** A single DP04 decision
+covers repeat uses by authorized staff under the same task, data permissions,
+tool configuration, cost ceiling and expiry. Use this route when the output
+can be discarded without changing anyone's access, evidence, priority,
+public options or decision and the ordinary service can still finish on time.
+Keep the task decision and required ordinary records. Add no AI permission
+form, prompt archive or second signature for each draft. Recheck changed
+dependencies under DP08. Stop relying on the shortcut if repeated suggestions
+in practice filter options or replace necessary work. Apply the relevant
+review before such reliance, including [public choice safeguards](13-meaningful-choice-and-valid-assent.md).
+A new deployment still needs its own lawful funding and decision.
+
 [AH core assistance](../../C04/07-person-directed-public-assistance.md)
 now gives the person-side service debtor/provider/source outside this shared
 technical function. DP can supply qualified optional tools; Director/model

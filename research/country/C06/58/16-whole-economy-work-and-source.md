@@ -64,9 +64,9 @@ impossible: coverage, useful gains, newly accepted voluntary work, lawful
 imports/substitution and changed desired production can alter the comparison.
 New real services add requirements, not an assumed free offset.
 
-**WF72 — Choose an honest national bargain.** Retain the36/32 time/autonomy
-preference, services, individual security, earned rights and plural production;
-broaden the public-sector benchmark with an explicit whole-work source
+**WF72 — Choose an honest national bargain.** Retain negotiated hours,
+services, individual security, earned rights and plural production.
+Broaden the public-sector benchmark with an explicit whole-work source
 boundary, retaining the earlier benchmark within its original scope. A preferred comparison must carry
 retained non-G production/input/source and displaced work alongside public
 receiving. Do not count another employer's worker or self-employment as free

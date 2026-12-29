@@ -20,6 +20,12 @@ an overloaded docket cannot transfer an Assembly vote to the executive or AI.
 Protected opposition access must allow a public response to missed legal duties
 without majority committee permission; courts enforce access, not policy choice.
 
+The Assembly may remove a government by the full-seat majority required
+by the charter. A majority may compel a [public sitting](../../country/C03/05/01-legislative-continuity-and-quorum.md)
+under prearranged rules if the ordinary presiders obstruct it. Preserve
+equal access, debate, original records and independent remedy. The vote
+itself determines office. A filing alone has no such effect.
+
 **Proposed design179 constitutional addition to A2 — Particular self-benefit.**
 Public acts, including primary legislation, may not confer a particular financial
 or material advantage on an officeholder or an actually controlled/materially

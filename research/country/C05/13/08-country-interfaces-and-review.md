@@ -1,6 +1,6 @@
 # OE36–OE40: join the organization to the country, not another parallel blueprint
 
-*Part of [C05/13](../13-enterprise-and-association-constitutions.md); design118 candidate.*
+*Part of [C05/13](../13-enterprise-and-association-constitutions.md) · Edition 2 working proposal*
 
 **OE36 — Accounts are not tax or title consolidation.** NF's actual legal-unit
 company tax/residence/related transactions and TA individual/partner rules remain.
@@ -23,8 +23,9 @@ service obligations, lawful scarcity, actual S/AS/E receiving, WL/TW work/pay an
 B/U victims/creditors remain despite the provider's form or board deadlock.
 No implied extension/cut of AS or WL wage backing through limited liability.
 
-**OE38 — Thresholds follow actual people and time.** Use13 complete weeks' average
-actual domestic covered headcount, each natural person once in the relevant
+**OE38 — Apply the threshold only under the board alternative.** If enacted,
+use the average domestic headcount over 13 complete weeks. Count each
+covered person once in the relevant
 controlled enterprise, including actually directed supplied workers and real
 continuing ties; do not count agents/FTE as people. New undertakings use actual
 available weeks from first work, never a13-week rights holiday. An existing actual

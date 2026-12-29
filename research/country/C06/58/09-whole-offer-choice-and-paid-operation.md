@@ -10,7 +10,7 @@ competent prospective choice for replacement. Reject treating that path as a
 financed endpoint for every added promise. Also reject calling a selectively
 priced pension/hour comparison a complete national public offer. This is a
 material qualification of coherence, not adoption of foreign law, an annual
-balance rule or withdrawal of due rights. All TW36/32, Y/RF, force, election,
+balance rule or withdrawal of due rights. All binding time and pay, Y/RF, force, election,
 court, source and stronger old-law dates and obligations continue unchanged.
 
 **WF42 — Compare genuine packages, not independently attractive parts.**

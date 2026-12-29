@@ -30,7 +30,7 @@ funds released or receipt established. Actual other-child/age/scope/provider
 cost and existing source/subsidy need their own match. Unknown stays unknown.
 
 **WF32 — Select paid capacity for the guarantee.** Retain S10's40/48 optional
-care and TW's36/32 stages. NC supplies explicit proposed under6 group/actual-
+care and paid cover for agreed hours. NC supplies explicit proposed under6 group/actual-
 staff/relationship/backup/correction choices, rather than funding a vague
 place count. Its3/4/6 ratios and6/8/12 home groups are normative candidates;
 they are no future-proof universal optimum or proved superiority over rivals.

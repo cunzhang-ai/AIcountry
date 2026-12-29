@@ -1,42 +1,40 @@
 # C04. National guarantees, local power and competent administration
 
-*Part of the [working country design](../COUNTRY-DESIGN.md), integrated design 209; proposed research, not enacted law.*
+*Edition 2 working proposal · [Country design](../COUNTRY-DESIGN.md)*
 
-## Contents
+**People can start with the problem.** The first authorized office
+protects the date and follows the request until another responsible
+office accepts it. The deciding office must [explain why it needs fresh
+evidence](C04/06/01-receipt-proof-and-public-responsibility.md) before
+asking anyone to prove a fact again. People can decline optional sharing,
+use staffed help and challenge an improper demand before a refusal.
 
-1. [National guarantees, local power and service fallback](C04/01-national-local-authority.md).
-2. [Territorial and nonterritorial self-government](C04/02-territorial-self-government.md): TS01–TS16 standing, five-percent trigger, finite negotiation, separate national/area final approval and paid continuity.
-3. [Accountable civil service, general rules, procurement and service handoffs](C04/03-administration-and-services.md).
+National law guarantees access and funds common duties. Elected councils
+choose how to deliver them and what to improve locally. A council can
+reject a national platform and keep funding for equivalent service.
+When delivery fails, the public authority owes a practical remedy.
 
-4. [Public audit and accountable oversight](C04/04-public-audit-and-accountable-oversight.md): AA01–AA40 actual head/source/removal, records/reports, separately audited office and lawful transition.
+## Asking for help
 
-5. [Public buying and continuous supply](C04/05-public-buying-and-continuous-supply.md): SC01–SC37 proposed entry/award/remedy/payment and essential-service exit plus public critical-input competence, common dependencies, qualified usable buffers, lifecycle/source and paid continuity; no adequate-price or ready-supply claim.
+- [Reachable administration and finite decisions](C04/06-reachable-administration-and-finite-decisions.md) covers proof, time limits, delays and service failures.
+- [Person-directed public assistance](C04/07-person-directed-public-assistance.md) protects free help, privacy and control over representatives.
+- [Effective take-up and early benefit delivery](C04/12-effective-take-up-and-early-benefit-delivery.md) releases established payments and supports people without accounts.
+- [Independent public Ombuds](C04/13-public-ombuds-and-systemic-correction.md) investigates complaints and follows correction across cases.
 
-6. [Reachable administration and finite decisions](C04/06-reachable-administration-and-finite-decisions.md): AP01–AP12 protected receipt, proportionate proof, finite ordinary decision and independent omission review; special clocks and paid distinct roles remain.
+## Who decides and pays
 
-7. [Person-directed public assistance](C04/07-person-directed-public-assistance.md): AH01–AH16 free practical core, client mandate/private workspace, actual public debtor/outside provider, optional AI and paid continuity.
+- [National guarantees and local authority](C04/01-national-local-authority.md) sets the limits of national intervention.
+- [Territorial and nonterritorial self-government](C04/02-territorial-self-government.md) covers negotiation, approval and continuity.
+- [Funded local mandates and equalization](C04/08-funded-local-mandates-and-equalization.md) assigns costs and [protects residents during payment disputes](C04/08/03-reimbursement-and-resident-receipt.md).
+- [Local fiscal recovery and debt](C04/10-local-fiscal-recovery-and-debt.md) protects continuing duties and democratic choice.
+- [Joint service authority](C04/01/01-democratic-joint-service-authority.md) limits shared power and keeps delegates replaceable.
 
-8. [Funded local mandates and equalization](C04/08-funded-local-mandates-and-equalization.md): MF01–MF13 joins common duties, nonoverlapping sources, actual local receipt and correction. [Public reimbursement](C04/08/03-reimbursement-and-resident-receipt.md) separates residents’ payment from a later public dispute and settlement.
+## Keeping services running
 
-9. [Cross-local service continuity](C04/09-cross-local-service-continuity.md): XR01–XR10 preserves real receiving, earlier claims and a lawful payer through a move or displacement.
+- [Civil service and administration](C04/03-administration-and-services.md) assigns public decisions and handoffs.
+- [Public audit](C04/04-public-audit-and-accountable-oversight.md) and [decision integrity](C03/17-public-decision-influence-and-interests.md) protect scrutiny and expose conflicts.
+- [Public buying and continuous supply](C04/05-public-buying-and-continuous-supply.md) covers procurement, payment and supplier failure.
+- [Cross-local service continuity](C04/09-cross-local-service-continuity.md) protects people who move or use services in several places.
+- [Public service transfer](C04/11-public-service-transfer-and-continuity.md) identifies who accepts each obligation and its funding.
 
-10. [Local fiscal recovery and debt](C04/10-local-fiscal-recovery-and-debt.md): LD01–LD13 separates a cash shortfall, applicable spending limits, continuing duties and eligible debt while protecting actual local democracy.
-
-11. [Public service transfer and continuity](C04/11-public-service-transfer-and-continuity.md): FT01–FT08 names the new legal owner, operator, funds and actual accepting service while protecting continuing duties.
-
-12. [Effective take-up and early benefit delivery](C04/12-effective-take-up-and-early-benefit-delivery.md) specifies TU01–TU17 for established payments, safe assisted confirmation, direct human access, a funded no-account route and measured receipt.
-
-13. [Independent public Ombuds](C04/13-public-ombuds-and-systemic-correction.md) specifies OM01–OM12 for direct complaints, systemic inquiry, enforceable response and verified follow-through.
-
-These topics form one canonical country chapter. The
-[integrated overview](../COUNTRY-DESIGN.md) supplies the national operating chain;
-[design status](../DESIGN-STATUS.md) records unresolved authority and capacity.
-
-[PI public-decision integrity](C03/17-public-decision-influence-and-interests.md)
-adds explicit records/conflict/public-interest/constitutional candidate duties
-through existing actual roles; [current status](../DESIGN-STATUS.md) separates
-active country choices from historical queues without adopting procedures.
-
-[Joint service authority](C04/01/01-democratic-joint-service-authority.md)
-keeps material operating decisions within the exact funded compact,
-with elected delegate replacement and a direct remedy for affected people.
+[Design status](../DESIGN-STATUS.md) tracks unresolved authority, staffing and cost.

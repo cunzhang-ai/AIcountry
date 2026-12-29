@@ -12,9 +12,12 @@ No single intake screen may expose the resident's location or count an
 unanswered referral as safety. Time-sensitive medical care cannot wait for a
 court form or forensic consent.
 
-If immediate danger calls for an emergency restriction, police or a competent
-court uses only the enacted ground, recorded evidence, minimal duration and
-prompt review. The respondent receives safe notice and a real challenge;
+Apply the [interpersonal protection rule](../C08/10-interpersonal-violence-protection-and-fair-process.md).
+A police direction at the scene ends within two hours. Only a judge can
+exclude someone from home under that rule. Any continuation requires a
+judicial decision after a real chance to answer within 24 hours of the
+first restriction. The shelter and clinical support remain available even
+if a hearing fails. The respondent receives safe notice and a real challenge;
 the resident receives a reachable way to report a breach. A family court
 separately decides the child's safe contact, while property, tenancy and
 immigration claims keep their own files and deadlines. The safety plan must

@@ -10,7 +10,7 @@ earlier dates; no readiness certificate delays them, changes political power
 or postpones an election. At commencement the public non-employer route and
 scoped pay backing are obligations, not a voucher offered instead of actual care.
 Unfinished procedures retain prior lawful protection and independent correction.
-The AS date does not restart TW's separately enacted hours/pay stages or delay
+The AS date does not alter the applicable hours or pay agreement or delay
 any earlier employment, care or payment obligation.
 
 Do not unilaterally convert an existing recipient into an employer, nullify a

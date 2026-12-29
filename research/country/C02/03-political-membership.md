@@ -1,11 +1,11 @@
 # C02. Political membership
 
-*Part of [C02](../C02-membership-and-rights.md); Design319 research, not enacted law.*
+*Edition 2 working proposal · [Membership and rights](../C02-membership-and-rights.md)*
 
 The reference ordinary national franchise gives one vote and eligibility to stand
 to adult citizens from 18 and to adult noncitizens from 18 after [one continuous
 year of actual habitual residence](03/01-resident-franchise-and-secure-status.md).
-This residence period is a provisional democratic choice, not a proven optimum. Local voting and candidacy begin after a
+This residence period is a provisional democratic choice, not a proven optimum. Local voting and candidacy begin after
 six cumulative months of national habitual residence and current actual municipal residence;
 a later genuine municipal move does not restart that six-month waiting period. Time as a refugee, asylum seeker or
 under disputed administrative status counts when habitual residence can be shown;
@@ -31,6 +31,29 @@ founding population and ratification process must be established beforehand with
 the affected people; this project's author cannot choose it. Actual residence,
 citizenship and diaspora rules would need lawful adoption in a real jurisdiction.
 
+## When one error affects many people
+
+Suppose a housing office changes the address of a shelter. The electoral
+service wrongly treats that change as proof that its residents left the
+country. One resident spots the error while trying to stand. Others may
+learn of it only at the polls. Requiring each to appeal would leave the
+same proven error in place for everyone who never received notice.
+
+**Each person has a claim to correction of the shared error without filing
+again.** The [electoral officer](../C03/13/01-persons-homes-and-correction.md)
+must check who else lost access, including people without a safe postal
+address. Let people give evidence privately or through an authorized helper.
+A party may flag a defect without learning who lives at the shelter or gaining
+authority to act for them. Each person keeps the right to contest the finding.
+A change of address alone establishes neither loss nor acquisition of a vote.
+
+This proposed remedy costs staff time during a poll. A general freeze on roll
+changes would also block genuine moves and first registrations. Correct the
+faulty decision while other updates continue. Test whether residents can
+still nominate, register or cast a timely ballot in the example above. A
+later apology cannot restore a missed opportunity.
+
+## Which eligibility date applies?
 
 [EL01–EL04](../C03/13-equal-franchise-and-usable-elections.md) now selects an
 explicit prospective P-date age/vesting test for called votes/candidacy/entry/

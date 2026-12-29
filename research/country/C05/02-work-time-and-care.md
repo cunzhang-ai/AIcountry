@@ -34,13 +34,10 @@ advance notice of material schedule changes, limits on compulsory availability,
 paid annual and medical leave, and protection from retaliation for using them.
 Independent bargaining and sector agreements can improve the floor and arrange
 different safe patterns; essential shift coverage needs planned qualified
-replacements and recovery time, not serial emergency exceptions. [TW01–TW20](10-work-rest-and-paid-capability.md) now selects32 normal paid hours
-after a36-hour stage, six annual-leave and two public/flexible working weeks,
-paid breaks, distinct daily/weekly rest, protected learning and a median-linked
-hourly cash floor. These are normative research choices, not inferred from an
-AI denominator. The September numeric draft remains historical and actual
-software/canonical law unchanged until valid revision. No safe national roster
-or affordable full operating bundle is established.
+replacements and recovery time, not serial emergency exceptions. [TW01–TW28](10-work-rest-and-paid-capability.md)
+leaves ordinary schedules to agreement within that floor. Retain existing
+rights and enforce stronger terms. The earlier 36-hour and 32-hour cases
+remain comparisons. Neither starts by default.
 
 [CL01–CL24](17-care-leave-and-return.md) now selects the portable care-leave
 promise formerly deferred here: actual child-arrival/temporary chosen-person care,

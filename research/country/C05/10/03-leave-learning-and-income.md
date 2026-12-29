@@ -1,8 +1,8 @@
 # TW10–TW13: time off requires income and accepted cover
 
-*Part of [C05/10](../10-work-rest-and-paid-capability.md); design90 candidate.*
+*Part of [C05/10](../10-work-rest-and-paid-capability.md) · Edition 2 working proposal*
 
-**TW10 — Paid annual and public/flexible rest.** Select six normal working
+**TW10 — Paid annual and public/flexible rest.** The numerical option uses six working
 weeks of paid annual leave, accruing from the first covered day, plus two
 normal working weeks of paid public/flexible holidays. Use the person's normal
 hours for part-time and rotating patterns, not a fictional five-day job. Assembly
@@ -29,7 +29,7 @@ existing social-protection authority administers an 80% usual-gross-pay replacem
 from explicit general revenue, with the public benefit base capped at one median
 full-time annual wage W as independently defined in Y05 for that year, per
 person across jobs/self-employment, multiplied by
-min(1,total covered normal hours/the enacted normal week), for absence up to 26 normal-week equivalents
+min(1,total covered normal hours/the TW18 benefit reference hours), for absence up to 26 normal-week equivalents
 in that rolling 52-week period, counting the initial employer-covered period, once per person across concurrent jobs
 and accounts. For duration, each calendar week counts only the fraction of the
 person’s combined usual covered hours actually lost, at most one week;
@@ -79,7 +79,7 @@ child's service offer merely because a worker has a shorter week. Paid domestic
 care, relatives' chosen support and the recipient's agency remain separate.
 Unpaid private care and relationships are not a balancing labor reserve.
 
-**TW13 — Paid learning is not free capability.** Select 64 protected paid learning-activity hours, exclusive of statutory breaks,
+**TW13 — Paid learning is not free capability.** The comparison uses 64 protected paid learning hours, exclusive of statutory breaks,
 per normal full-time year, proportionate to covered time, without reducing
 professional qualifications or stronger negotiated learning rights. Employees
 and independent representatives shape useful choices; it is not compulsory AI

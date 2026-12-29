@@ -14,6 +14,12 @@ schedule and may choose or return to AS assistance without a new proof of
 unchanged needs. A pension, restricted care budget or record of an offer is
 separate from the service delivered.
 
+The [ordinary review offer](../01-effective-access.md) is the authority's
+duty. Keep ongoing visits funded and scheduled without a renewal form,
+including when a new provider takes over. Offer a private way to report
+changes. Preserve the person's consent to each act and any current safety
+checks. Respond to new needs under HS03 and to proposed cuts under HS04.
+
 **HS02 — Give day-to-day discretion to the person and qualified workers.**
 Within the plan, the person and team may adjust timing and method, or exchange
 compatible activities while preserving protected support. The person may

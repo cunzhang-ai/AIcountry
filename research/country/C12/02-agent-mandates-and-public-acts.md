@@ -1,10 +1,13 @@
 # C12. Agent mandates and consequential public acts
 
-*Part of [C12 future collaboration](../C12-future-collaboration.md); integrated design 62 research, not enacted law.*
+*Edition 2 proposal in [C12 future collaboration](../C12-future-collaboration.md).*
 
-Personal or collective agents require a revocable mandate stating principal, scope,
-duration, resource bounds, reserved decisions and permitted subdelegation. Their
-copies do not multiply standing. A signature authenticates an act under a method;
+Thinking aloud with a tool, rehearsing a choice or drafting together creates
+no representative role. People can present the result themselves without an
+agent mandate. To speak or act on behalf of a person or group, an agent needs
+a revocable mandate identifying the principal, scope, duration, resource bounds,
+reserved decisions and permitted subdelegation. One usable instruction can cover
+repeated lawful acts in that scope. Copies do not multiply standing. A signature authenticates an act under a method;
 it does not establish understanding or consent. Shared technical standards carry
 the legal effect of an authorized act without forcing every form of expression
 into one data schema. People can challenge mediator framing and retain an effective

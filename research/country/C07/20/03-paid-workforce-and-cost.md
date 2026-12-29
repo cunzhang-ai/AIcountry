@@ -9,22 +9,24 @@ notice. Staff participate through their own worker/peer routes; management
 does not appoint their voice. Qualification/induction/training, retention and
 substitute capacity need paid source. Salary at a foreign statutory minimum
 is no qualified recruitment price or compliance with this country's separate
-median-linked wage floor. Do not count trainees as an already staffed future.
+applicable wage floor. Do not count trainees as an already staffed future.
 
 **NC12 — Test the room and the day as well as the year.** For the illustrative
 16 two-year-olds, two groups8 require4 present competent adults under NC02.
 40 hours/48 weeks mean7,680 contact staff-hours; authored10% preparation adds
-768. At TW-like1,110.6 available task hours, eight annual equivalents cover
+768. At 1,110.6 available task hours per post, eight annual equivalents cover
 that scalar total. An ordinary two-block day can use8 distinct adults for
-4 contact hours plus0.4 preparation each, within32-hour norms. Neither check
+four contact hours plus 0.4 hours of preparation each. This example
+assumes a negotiated 32-hour week over five days. Neither check
 certifies leave/absence coverage over48 weeks or a real year's safe roster.
 
-If3 of8 are absent together, even the generous upper32 paid hours available
-from5 people in a6.4-hour normal day cannot cover35.2 contact/preparation hours.
+If three of eight are absent together, five people working 6.4 hours
+each can supply at most 32 paid hours. The day requires 35.2 hours of
+contact and preparation.
 Breaks, learning and qualifications can worsen that shortfall. Three actually
-accepted healthy qualified substitutes would restore this particular8-person
+accepted healthy qualified substitutes would restore this particular eight-person
 day template; they are a priced example, not a universal minimum or proof
-that every more efficient7-person rota is impossible. Other absences or
+that every more efficient seven-person rota is impossible. Other absences or
 common failures require their own scope. Unserved children retain protection.
 
 **NC13 — Use a scoped provider/source reference, not a minimum-wage proxy.**

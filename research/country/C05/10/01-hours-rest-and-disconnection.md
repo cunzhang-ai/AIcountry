@@ -1,11 +1,15 @@
 # TW01–TW05: work must not consume the rest of a person's life
 
-*Part of [C05/10](../10-work-rest-and-paid-capability.md); design90 candidate.*
+*Part of [C05/10](../10-work-rest-and-paid-capability.md) · Edition 2 working proposal*
 
-**TW01 — Normal hours and covered people.** Select a staged normal paid week of
-36 hours, then 32 hours, for adult employees, public employees and substantively dependent platform/
-contract workers, with proportionate part-time rights. Genuine independent
-enterprise remains distinct; a label, account split or AI intermediary cannot
+**TW01 — Agree ordinary hours within the floor.** Apply the same protections
+to public and private employees and dependent platform or contract workers,
+including part-time workers. Use the [agreement and change rules](../12/02-working-life-and-change.md)
+for guaranteed hours. A statutory safety ceiling gives no right to schedule
+someone up to it. An employer cannot extend a shorter contract merely
+because the national timetable has been withdrawn.
+
+Genuine independent enterprise remains distinct. A label, account split or AI intermediary cannot
 hide effective employer control. Under 18 work, pregnancy/accommodation and
 safety-critical professions retain stricter protections. No paid-work obligation
 is imposed as a condition of ordinary income, care, residence or political rights.
@@ -25,8 +29,9 @@ async messages and copied agents do not reset one person's clock. Record necessa
 human work and actual instruction/assent; receipt or a model-generated reply is
 not proof of the worker's consent.
 
-**TW03 — Overtime and breaks.** Pay at least 1.5 times the ordinary cash hourly
-rate for work above the agreed ordinary schedule or the enacted normal-stage limit (36 then 32), whichever limit
+**TW03 — Overtime and breaks.** Require paid, voluntary overtime and safe
+breaks. In the numerical comparison, pay at least 1.5 times the ordinary
+hourly rate beyond the agreed schedule or applicable legal threshold, whichever
 protects the worker earlier, without duplicating the same premium. Premium liability
 is per effective employer; aggregate its common-control contracts. Independent
 second jobs do not automatically charge a premium to a different employer. Overtime

@@ -1,8 +1,8 @@
 # TW06–TW09: wages are individual cash claims
 
-*Part of [C05/10](../10-work-rest-and-paid-capability.md); design90 candidate.*
+*Part of [C05/10](../10-work-rest-and-paid-capability.md) · Edition 2 working proposal*
 
-**TW06 — Select an hourly cash floor.** The candidate national minimum is 60%
+**TW06 — Protect an hourly cash floor.** The comparison uses 60%
 of independently estimated median ordinary gross hourly employee earnings.
 The Assembly enacts the method, coverage, exact starting rate, dates and index;
 the evidence service publishes source, hours/pay definitions and uncertainty.
@@ -75,7 +75,7 @@ headcount, wage residual or hypothetical tax receipt establishes actual labor/so
 
 [TW23](06-usable-time-and-pay-at-commencement.md) expressly applies ordinary
 weekly pay protection to existing hourly and other regular pay methods at
-the stage change. Use WL06 where its guarantee arises and keep optional
+any statutory reduction. Use WL06 where its guarantee arises and keep optional
 overtime and actual prospective contract changes distinct.
 
 [RT26–RT31](../../C09/18/06-employment-linked-housing.md) protects the

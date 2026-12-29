@@ -43,7 +43,7 @@ cases/new orders/old workforce/records/source/counsel/executor successors and
 already stronger rules are named; no employer changes by a website notice.
 Maintain service through the actual school/alternative calendar; no mass
 reappointment or lesson-calendar reset is implied. Existing
-claims/term dates and NC180-day quality, TW36/32, Y/RF, election/court/force/
+claims/term dates and NC180-day quality, agreed hours and statutory rest, Y/RF, election/court/force/
 source clocks are not advanced, paused or reset. OP/T pays employer/worker/
 pension/contract/creditor/property/privacy and record overlap until lawful
 accepted handover; no forced private transfer or ministerial readiness veto.

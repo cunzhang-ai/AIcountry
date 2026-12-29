@@ -10,6 +10,20 @@ or corrected within actual jurisdiction; if all legal conditions are proved,
 the owed permission/remedy cannot be defeated by endless identical refusals.
 Courts do not approve unknown safety facts, vote a plan or create missing funds.
 
+A builder need not apply for a permit to challenge an unlawful demand
+for one. A tenant facing loss of a room or a neighbor facing sewage
+backflow can seek urgent protection directly from an ordinary court.
+Offer paid assistance, including offline, and access to the relevant
+capacity calculations with other households' private details removed.
+No disputed fee is due as a condition of review. The court can remove
+an unlawful planning demand, order a refund, require a timely service
+decision or stop the harmful part of the work. Apply the existing
+[neighbor remedies](../14/04-neighbor-use-remedies-and-transition.md)
+to compel repair and recover proved losses from the responsible party.
+Check that the authority refunded the fee, the operator restored service
+or the occupant regained use of the home. A missed order goes back
+for enforcement while urgent accommodation and water duties continue.
+
 Investigate provider/official wrongdoing through actual outside OJ/AA/TS roles,
 not the challenged officer's final merits review or AI blacklist. Prior fault/
 proof/penalty and LF entry/force law remain; no new imprisonment, warrant,
@@ -59,7 +73,14 @@ parking-right confiscation or nationwide source reset. Actual law/software/
 contribution permissions remain until authorized change. A compliant research
 packet is not a real site or legitimate public adoption.
 
-**LU20 — Keep alternative planning countries real.** Case-by-case elected
+Apply the conversion right to new work from the lawful start date.
+Let pending applicants elect the new rules as a whole and carry over
+usable evidence, original deadlines and challenges. Return unearned
+planning fees through the collecting authority. Budget for refunds,
+lost fee income, remaining inspections and enforcement before transition.
+Existing permission conditions and claims continue until lawfully varied.
+
+**LU20 — Compare the alternatives.** Case-by-case elected
 permission can reflect unusual sites but risks bargaining, delay and insider
 veto. Rule-bound permission improves predictability but can embed exclusion in
 the rules. National entitlements can limit local exclusion while missing actual
@@ -68,10 +89,22 @@ coordinate supply/value but needs paid title/capital and can concentrate power.
 A founded elected region may match shared pressures but adds scope/transition.
 None supplies free safe affordable homes or replaces valid affected choice.
 
-Select LU conditionally, with no universal density or private car-parking quota
-for ordinary new homes; actual accessible/operational journeys remain duties.
-Reopen exclusion, unmanaged parking/access harm, unsafe source/occupation,
-opaque charges, displacement, captured plan/case/review chains or a stronger
-complete paid rival. Actual geography/rights/qualified field/affected legal
-review/full source and better lives remain unknown. Next integrated largest
-country gap, not an automatic zoning, parking or development-fee study series.
+The strongest objection to the conversion right is that losing a larger
+affordable home can hurt households that cannot use either smaller one.
+An owner may keep the entire saving. Favor the limited right because a
+council can protect services and occupants directly while leaving people
+free to adapt a home. Keep wider density decisions local.
+
+For the next local plan review, compare internal divisions with similar
+sites under ordinary permission and with retaining the larger homes.
+Use the same period, capacity and public budget. Hear tenants, prospective
+residents, builders and downstream users. Compare actual time, total
+charges, rents including utilities, safe occupied homes by size, forced
+moves, outages and executed remedies. Count losses alongside additions.
+Revisit the scope if larger homes become inaccessible, harm accumulates,
+officials recreate the veto through service charges or a less burdensome
+alternative protects residents equally well. Keep wider planning choices
+open to challenge over exclusion, inaccessible journeys, displaced parking
+costs, unsafe services or conflicts of interest in decisions and appeals.
+The [sewer example](02-capacity-conditions-and-costs.md) supplies no local
+evidence, authority, funded capacity or finding of lower rents.

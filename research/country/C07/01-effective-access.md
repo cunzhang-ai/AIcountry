@@ -1,111 +1,103 @@
-# C07. A social floor that can actually be used: Effective access and whole-person delivery
+# C07. What counts as receiving a service
 
-*Part of [C07. A social floor that can actually be used](../C07-social-floor.md); integrated design 58 research, not enacted law.*
+*Edition 2 working proposal · [Social floor](../C07-social-floor.md)*
 
-Guarantees belong to people; provision can differ by locality within national rights,
-quality and accessibility rules. The state retains responsibility when it commissions
-another provider. A nominal entitlement without a usable route and remedy is incomplete.
+**Count delivery only when the person receives usable help.** National law sets need,
+quality, affordability and response standards. Elected councils choose
+local arrangements within those guarantees. The responsible public body
+remains answerable for contractors. Test the actual place, hours, travel,
+communication, support, safety and cost. Explain any refusal and offer a
+direct challenge. A person can dispute an inaccessible offer even if
+everyone received the same offer. [Equal standing](../C02/05-equal-standing-and-differentiated-needs.md)
+requires a responsible office to arrange justified accommodations.
 
-The selected national guarantee includes **effective access** under legislated need,
-quality and response standards: reachable place and hours, accessible transport and
-communication in a language the person can use for a consequential decision,
-affordable use, required support and safe continuity. An agency may
-not count an offer that a person cannot practically use as completed delivery without
-reasons and a challenge route. This does not promise every preferred provider or
-instant capacity. When several valid offers conflict, the person may request a
-voluntary joint plan naming sector duties, an interim arrangement and a deadline.
-The [equal-standing rule](../C02/05-equal-standing-and-differentiated-needs.md)
-tests both explicit refusal and a formally identical process whose effects
-exclude people without justification. Accommodation and alternate access
-need an owner, not an automated exception label.
-The [health, education and care contract](03-health-education-and-care.md)
-assigns separate sector owners, receiving services and independent review;
-coordination does not merge a child's school claim with another person's
-medical consent or care decision.
-Refusing the plan does not forfeit any separate entitlement. Shared information is
-limited to what lawful coordination needs; no universal family dossier is required.
+## Keep ongoing support in place
 
-People may enter through several accessible human, professional, local or digital
-channels. A first authorized receiver gives a usable receipt, preserves any lawful
-claim date and follows a referral until a competent authority accepts it; the
-person can still contact that authority or an independent reviewer directly.
-The receiver may help assemble a voluntary joint plan but cannot decide every
-sector's entitlement, compel an AI intermediary or require a single shared
-personal record. A short queue at the first door is not access if later handoffs,
-travel, repeated testimony or review delay leave the service undelivered.
-During a territorial-status dispute or transition, the current national and local
-providers remain responsible under prior law until funded lawful successors
-accept each service. A resident's language, community affiliation or position
-on the status question cannot be a condition for school, care, safe water or
-urgent protection. The C06 account must include interpreters, cross-border
-journeys and duplicate operation during any change.
+An ordinary review date gives the person a chance to change support.
+It creates no expiry date for an ongoing award. The office initiates
+the review, explains how to request changes privately and withdraws
+any demand to certify unchanged facts. Use the [ordinary proof rule](../C04/06/01-receipt-proof-and-public-responsibility.md)
+when a fact matters again. Specific statutory end dates, required safety
+checks and the person's right to refuse care remain in force.
 
-During a genuine cross-system shortage, the lawful temporary priority and
-actual delivery are recorded separately from a person's standing claim.
-Inaccessible queues, wealth, political allegiance or a compulsory digital
-channel cannot decide an essential allocation. The person retains reasons,
-interim protection where physically available and independent correction of
-an unlawful or factually mistaken denial; a shortage does not become a
-completed service entry.
+**Example.** A resident receives morning help to eat. At the
+[six-month review offer](13/03-care-childhood-and-agency.md), a new
+contractor requests the full medical file and a signed renewal by Friday.
+The resident declines to share the file. The local care authority cancels the
+demand, checks that the worker is still booked and confirms payment for
+Saturday. It offers a private conversation about changed needs. If the
+resident reports new trouble swallowing, the team seeks prompt clinical
+advice and arranges safe help. The earlier award establishes the duty to
+help. It cannot establish which feeding method is safe today.
 
-The [candidate continuity Act](../C06/19-continuity-law-and-delivery-package.md)
-specifies a first-date rule, seven-day hardship protection and urgent
-clinical/paid-care receiving duties. Its administrative outer clocks never
-permit waiting beyond the earlier safe time, and a timely referral alone
-is not delivery. These proposed clauses need source-law and capacity
-reconciliation; they do not commence a new operating entitlement here.
+If the contractor has already dropped the visit, the local duty officer
+must secure qualified paid cover before the meal, with the person's
+agreement. The council can use its own team, a willing contracted team or
+a service shared with another council. The national guarantee requires
+equivalent access and funds its share regardless of software choice.
+[Home support duties](25/02-paid-capacity-and-accountability.md) cover
+travel, relief and supervision. A family member owes no replacement shift.
 
-The [person-level income floor](../C05/06-income-floor-and-safe-resources.md)
-counts actual cash and matching received support; a wealthy partner, listed
-service or blocked balance is not usable money. Cash does not replace paid
-care or housing, and a prompt needs update must also be financed and received.
+If nobody can attend safely, activate urgent protection immediately, tell
+the person what remains possible and keep [independent review](../C04/06/02-finite-decisions-and-reviewable-omission.md)
+open before harm. Record any missed meal support, confirm the next visit
+and pursue any applicable [relief for lost service time](../C08/30/07-remedy-after-lost-service-time.md).
+Check that help actually arrived. A corrected schedule leaves the earlier
+loss unresolved.
 
-Design 85 adds an accountable access duty before successful application: the
-existing I/S/Y programme/local owners fund proportionate safe outreach and
-practical help for potentially eligible nonclaimants, nonusers and people who
-stopped midway. Use lawful minimum information and voluntary safe contact;
-no automatic eligibility, compelled uptake, unsafe family disclosure or broad
-record merge. Distinguish voluntary refusal, inaccessible intake, missing proof,
-unavailable service and unknown need. Nonresponse establishes none of them.
+A fresh assessment of everyone could catch changes that people hesitate
+to mention. It can also take time from direct care and expose private
+information. Retain regular private offers, direct requests and qualified
+[review on material change](25/01-floor-choice-and-live-changes.md).
+Over two review rounds, local care authorities should compare this
+approach with assisted routine reassessment for people with similar
+needs under the same staffing budget. Ask residents and
+workers separately about missed changes, pressure to share records,
+time spent, visits lost and relief received. Invite people who missed
+the review to contribute safely and voluntarily. Identify whose
+experience remains unknown. Reconsider the method if important changes
+go unnoticed or the burden shifts to unpaid households. This example
+supplies no observed results or proof of available staff.
 
-Check coverage/need using safe original sampled/qualitative information with
-uncertainty and missing groups, including people outside administrative contact
-frames. Do not claim to locate everyone or infer that higher take-up reaches
-the neediest. Actual claim-date/eligibility/payment rules remain under source
-law; outreach alone backdates no award and grants no denial. An individual
-legal route does not wait for a population study. NP includes staff/access/
-privacy/independent correction costs rather than treating outreach as free.
+## Reach people across services
 
-[Design140 AP](../C04/06-reachable-administration-and-finite-decisions.md)
-adds ordinary first-receipt/proof/omission safeguards without replacing useful-
-time clinical/care access, E06/E07, due payments or special source clocks.
-The office keeps lawful proof responsibility; unavailable records do not erase
-a claim, establish eligibility or make a nominal service actually received.
+Offer safe outreach and free [help with claims](../C04/07-person-directed-public-assistance.md)
+through accessible local, professional, human and digital routes. The
+first authorized receiver protects the date and follows a referral until
+accepted. People retain direct access to each authority and reviewer.
+Pay [established benefits](../C04/12-effective-take-up-and-early-benefit-delivery.md)
+when due. Outreach alone confers no award or earlier filing date.
 
-[AH core public assistance](../C04/07-person-directed-public-assistance.md)
-now concretizes a client-directed local/national debtor/provider/source and
-independent conflict route before/across public requests. Existing first receivers,
-sector/joint-plan duties and AS paid personal support remain; no compulsory
-new access gate, merged life dossier or universal case owner.
+When valid offers clash, the offices must address the
+[conflict in timing](../C04/06/08-compatible-public-service-windows.md).
+People can choose a joint plan with named duties, interim help and
+deadlines or keep separate arrangements. Share only necessary lawful
+information. No shared family file or AI intermediary is required.
+[Health, education and care](03-health-education-and-care.md) each retain
+their own authority. A child's school claim cannot decide another person's
+medical consent. Use the [funded interim route](../C04/06/06-essential-service-duty-while-responsibility-is-disputed.md)
+for covered disputes over responsibility.
 
-[XR](../C04/09-cross-local-service-continuity.md) preserves effective
-access after a move or displacement. Temporary receiving, ordinary
-residence, lawful funding and actual continuing service are separate.
+During a [move](../C04/09-cross-local-service-continuity.md) or dispute
+over territorial status, maintain existing duties until funded lawful
+successors accept them. Budget for interpreters, journeys and overlapping
+operations. Access cannot depend on language, affiliation or a political
+position. During shortages, identify the lawful temporary priority,
+provide available safe interim help and keep unmet claims open. Wealth
+and digital access cannot decide priority. Keep reasons and independent
+correction available to people who lose out. The [continuity proposal](../C06/19-continuity-law-and-delivery-package.md)
+keeps earlier safe times ahead of administrative deadlines. The
+[income floor](../C05/06-income-floor-and-safe-resources.md) counts only
+usable money and matching support received. Neither a listed service nor
+a partner's inaccessible funds can pay for an unmet need.
 
-[TU01–TU12](../C04/12-effective-take-up-and-early-benefit-delivery.md)
-makes covered established dues payable without duplicate applications and
-offers assisted confirmation where facts or choices remain. Outreach,
-proof, consent, independent decision and usable receipt remain distinct.
+## Check who is missing
 
-[AP13–AP18](../C04/06/06-essential-service-duty-while-responsibility-is-disputed.md)
-assigns an interim owner and lawful payer for a designated cross-sector
-responsibility dispute. Keep each service decision, consent and actual
-receiving separately enforceable under its own authority.
-
-[PSW01–PSW06](../C04/06/08-compatible-public-service-windows.md) makes
-a reported clash answerable through a feasible option or an unmet duty.
-An attendance record alone does not establish refusal.
-
-[HG21–HG26](05/07-health-access-bottlenecks-and-first-budget.md)
-applies effective access to the whole care path from attempted contact
-through completed receiving and independent remedy.
+Fund safe voluntary outreach to nonusers and people who stopped midway.
+Protect family privacy. Distinguish refusal, inaccessible intake, missing
+proof, unavailable service and unknown need. Silence establishes none of
+them. Use voluntary interviews and sampling beyond official lists where
+safe. Report uncertainty and excluded groups. Count staff, privacy and
+correction costs. Follow the [whole clinical pathway](05/07-health-access-bottlenecks-and-first-budget.md)
+through actual treatment and relief. Individual help proceeds while
+evidence is gathered.

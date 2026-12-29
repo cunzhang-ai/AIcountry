@@ -1,6 +1,6 @@
 # C03. Forming and replacing a government when no party wins
 
-*Part of [C03 democratic government](../C03-democratic-government.md); integrated design 55 research, not enacted law.*
+*Edition 2 working proposal · [Democratic government](../C03-democratic-government.md)*
 
 An Assembly election chooses lawmakers, not a prime minister by inference. The
 reference election has no legal party threshold and can produce several groups
@@ -61,16 +61,27 @@ floor are hypotheses requiring a real timetable, staff and public choice.
 The recorded investiture vote itself confers office under the valid
 constitution; no ceremonial appointer may veto the Assembly's choice.
 
-This fallback gives no minority cabinet a blank cheque. It must obtain the
-Assembly's votes for new law, tax, appropriation, treaty and material shared
-choices. A majority of the full Assembly may replace a prime minister at once
-by electing a successor. The same majority may also dismiss a prime minister
-without a successor; the cabinet then becomes caretaker and the public
-formation process restarts. The latter right prevents an unpopular minority
-cabinet from surviving solely because its opponents disagree on a replacement.
-Recorded member sponsorship and a short prior notice guard against a surprise
-vote, without barring urgent legal accountability. Resignation, incapacity
-and an ordinary election also start the same lawful succession route.
+## Can the Assembly remove a government that refuses a vote?
+
+A majority of **all seats** can elect a successor immediately or dismiss
+the prime minister without agreeing on a successor. Dismissal alone puts
+the cabinet into caretaker status and restarts formation. A minority
+cabinet still needs Assembly votes for laws, tax, spending, treaties
+and other material shared decisions.
+
+Keep recorded member sponsorship, short notice, urgent remedies and opposition time.
+Add a guarantee if the agenda is blocked. More than half of all seats
+can require a recorded public vote on one exact motion through the
+[Assembly’s substitute sitting](05/01-legislative-continuity-and-quorum.md).
+Members may join across parties or as independents. Sponsorship secures
+debate. Only the lawful vote changes office. A resignation, incapacity
+or election follows its own rules even while a motion is pending.
+
+Requiring a named successor for every dismissal could avoid some
+caretaker periods. It would let a cabinet rejected by a majority stay
+in full power whenever its opponents disagree on a replacement.
+We accept limited caretaker government in that case. Preserve existing
+confidence procedures until lawful prospective constitutional adoption.
 
 ## Caretaker powers and continuing obligations
 
@@ -112,34 +123,25 @@ without removing people's power to disagree. The [decision
 record](https://github.com/cunzhang-ai/AIcountry/blob/edition-1/research/2026-10-government-formation/decision-record.md) compares
 other formation models and names what would reopen this hypothesis.
 
-[ER16–ER17](10/07-result-validity-and-repeat-poll.md) now prospectively defines new-national-contest annulment after formation: affected mandates cease, a cabinet formed on the fully annulled investiture becomes limited caretaker, fixed N/severable lawful seats and particular old-act remedies persist, and a lawful repeat closes90days after final judgment with at least60days before first voting. No old Assembly, guessed winner or judicial government is revived.
+## Related powers and limits
 
-[DB ordinary appropriation](../C06/60-democratic-budget-and-execution.md)
-retains member proposals during formation, actual standing duties/90-day bridge
-and separate confidence votes. A failed budget is no automatic dismissal or
-renewed term, and new method clocks do not reset existing claims.
-
-[HT01–HT12](19-lawful-handover-and-actual-control.md) implements actual
-access at the legally operative act. Preparation, review, failed credentials
-and late receipt do not extend or confer office. Ordinary caretaker and
-standing powers retain their existing limits.
-
-[GP01–GP08](20-government-programme-and-public-choices.md) connects published formation terms to a reconciled programme within 30 days of lawful appointment. Existing formation, replacement, caretaker and budget rules continue.
-
-[BLC01–BLC05](../C06/66-budget-lapse-and-paid-continuity.md) specifies the
-standing schedule and a separately enacted closeout at budget lapse.
-A formation result, missed vote or caretaker action cannot restart its
-clock or alter eligible payments. Independent execution and a late elected
-appropriation keep their own authority.
-
-[HT13–HT17](19/04-caretaker-commitments-and-public-choice.md)
-reconciles old liabilities, unmade proposals and narrowly authorized
-continuity. A long future effect does not become routine through
-an early announcement or later effective date.
-
-[HT24–HT31](19/06-executive-incapacity-and-bounded-succession.md)
-separates temporary cover from a real vacancy. Keep the ordinary
-formation and confidence powers, and start their clocks only on
-their own lawful events.
+- [ER16–ER17](10/07-result-validity-and-repeat-poll.md) governs annulment.
+  Affected mandates end. A cabinet resting on a fully annulled investiture
+  becomes caretaker. Keep the fixed seat count, severable lawful seats and
+  remedies for earlier acts. A repeat closes 90 days after final judgment
+  with at least 60 days before voting. No previous Assembly returns.
+- [Ordinary appropriations](../C06/60-democratic-budget-and-execution.md)
+  remain open to members. A failed budget leaves confidence to its own vote.
+  [Budget lapse](../C06/66-budget-lapse-and-paid-continuity.md) retains the
+  standing schedule, 90-day bridge, closeout and late appropriation rules.
+  Formation cannot restart a fiscal clock, change payment eligibility or erase
+  a claim. Independent execution continues under its existing authority.
+- [Handover](19-lawful-handover-and-actual-control.md) starts at legal effect.
+  [Caretaker limits](19/04-caretaker-commitments-and-public-choice.md) apply
+  to pending commitments. An early announcement cannot turn a long-term
+  decision into routine administration. [Temporary substitution](19/06-executive-incapacity-and-bounded-succession.md)
+  and an actual vacancy each need their own lawful trigger.
+- [Governing programmes](20-government-programme-and-public-choices.md)
+  reconcile published terms within 30 days of lawful appointment.
 
 [Worked vacancy and continuing service](../../settlement/democratic-control-through-service-continuity/01-vacancy-and-standing-service.md).

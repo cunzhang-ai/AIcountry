@@ -1,11 +1,11 @@
 # C06. Lasting services and fiscal shocks
 
-*FB01–FB65 · Proposed fiscal rules for the country design.*
+*FB01–FB70 · Proposed fiscal rules for the country design.*
 
 **Keep permanent public obligations on recurring net sources. Authorize finite
 shock finance separately through elected budgets.** Parliament can choose the
 mix of taxes, genuine reallocations, provision and bounded borrowing within
-its existing powers. Payment of existing rights follows their governing law.
+its existing powers. [Budget priorities](01-revenue-and-budget.md) guide proposals. Existing rights follow their governing law.
 This design adds an explicit source test and response path to [FP](56-national-fiscal-settlement-and-source-boundaries.md),
 [TN](59-tax-sources-and-country-operation.md), [DB](60-democratic-budget-and-execution.md)
 and [MS](61-employment-prices-and-household-security.md).
@@ -104,7 +104,7 @@ choose burdens through its existing democratic institutions.
 
 **FB08 — Apply this choice prospectively through lawful transition.**
 Retain actual lawful sources until express prospective replacement. Preserve
-both TW stages in the design, all actual obligations and notice periods,
+agreed hours, protected pay and rest, actual obligations, notice periods
 and paid OP/T succession. Apply FB as a research selection for the linked
 country proposal. Actual source laws, authority, transition capacity and
 results each require their own evidence. Review the path when actual

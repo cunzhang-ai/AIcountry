@@ -1,6 +1,31 @@
 # C05. Production, ownership, work and the gains from automation
 
-*Part of the [working country design](../COUNTRY-DESIGN.md), integrated design 180; proposed research, not enacted law.*
+*Edition 2 working proposal · [Country design](../COUNTRY-DESIGN.md) · No change to law*
+
+**People should be free to start a business, work together, bargain and leave.**
+A job should never give its owner control of someone's home, vote or basic
+security. A firm can try a better way to produce something and keep the
+return after meeting its obligations. It also bears the risk of failure.
+
+- **Who decides?** Owners and members choose investment and lawful governance.
+  Workers choose their representatives, including whether to form a council.
+  Neither the state nor the employer appoints their voice. Protect enforceable
+  agreements, organizing, safe refusal and the right to take one's skills
+  elsewhere. Keep income protection and essential services portable.
+- **Who gains?** Bargain over material changes using evidence workers can
+  check. Gains can appear in pay, freely usable time, lower prices, better
+  service or investment. Check what people actually receive. The proposal
+  drops the national timetable for a 36-hour then 32-hour week. Protect
+  pay, rest and safe limits while allowing different negotiated schedules.
+- **When should public money enter?** Enforce competition and fund essential
+  service first. If a supplier fails, protect workers' claims and keep the
+  service running. Buying a replacement service can leave the failed
+  owners to bear their losses. Any aid needs a separate public case.
+
+Opening policy keeps binding laws, agreements and claims, including stronger
+hours and representation rights. The detailed numerical packages below
+are options for later decisions. The board formula, uniform shorter week
+and surplus-sharing trial have no automatic start or public funding.
 
 ## Contents
 
@@ -17,13 +42,13 @@
 
 9. [Personal security, plural ownership and useful investment](C05/09-income-capital-and-democratic-investment.md), retaining IC01–IC20 U alternative, extra needs, cash-independent earned credits and paid plural capital/investment; SG supersedes its destination preference.
 
-10. [Work, rest and paid capability](C05/10-work-rest-and-paid-capability.md): TW01–TW28 staged hours, rest and leave, ordinary pay, actual schedule placement and paid continuing service.
+10. [Work, rest and paid capability](C05/10-work-rest-and-paid-capability.md): TW01–TW28 negotiated hours, rest and leave, ordinary pay, actual schedule placement and paid continuing service.
 
 11. [Competition law and economic power](C05/11-competition-and-economic-power.md): MP/MA/MR exact conduct, merger gates, bounded authority/courts, narrow VD11 and paid continuity.
 
-12. [Work contracts and collective power](C05/12-work-contracts-and-collective-power.md): WL01–WL46 status/terms/fair exit, independent bargaining/councils/action, paid enforcement and bounded public wage advances.
+12. [Work contracts and collective power](C05/12-work-contracts-and-collective-power.md): WL01–WL60 status/terms/fair exit, independent bargaining/councils/action, paid enforcement and bounded public wage advances.
 
-13. [Enterprise and association constitutions](C05/13-enterprise-and-association-constitutions.md): OE01–OE40 plural forms, real capital/liability, worker/member/public governance, courts and lawful succession.
+13. [Enterprise and association constitutions](C05/13-enterprise-and-association-constitutions.md): OE01–OE46 plural forms, real capital/liability, worker/member/public governance, courts and lawful succession.
 
 14. [Ordinary life and household production](C05/14-ordinary-life-and-household-production.md): PB01–PB24 person/age component, explicit occupied homes, selected private-provider work/pay/price and replacement/source cases; no changed benefit or complete-country claim.
 
@@ -33,7 +58,7 @@
 
 17. [Care leave and return](C05/17-care-leave-and-return.md): CL01–CL24 actual arrival/temporary/loss time, portable G replacement, sole/plural carers and protected work return; no assumed source or service substitution.
 
-18. [Technology transition and shared gains](C05/18-technology-transition-and-shared-gains.md) specifies AT01–AT17 for public investment, observed deterioration, protected continuity, realized gain attribution and elected source choice.
+18. [Technology transition and shared gains](C05/18-technology-transition-and-shared-gains.md) specifies AT01–AT39 for public investment, observed deterioration, protected continuity, realized gain attribution and elected source choice.
 
 These topic files form one canonical chapter. The [integrated design](../COUNTRY-DESIGN.md)
 and [status register](../DESIGN-STATUS.md) state cross-chapter decisions and limits.

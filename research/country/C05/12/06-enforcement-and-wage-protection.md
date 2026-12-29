@@ -1,6 +1,6 @@
 # WL31–WL35: there must be a real claim, payer and independent judge
 
-*Part of [C05/12](../12-work-contracts-and-collective-power.md); design 117 candidate.*
+*Part of [C05/12](../12-work-contracts-and-collective-power.md) · Edition 2 working proposal*
 
 **WL31 — Protected careers, elected policy.** Cabinet separately appoints a
 Work Standards Director and Work Relations Registrar through C04 open, qualified
@@ -63,14 +63,14 @@ advance within seven calendar days of a usable assisted request, with I/E earlie
 hardship protection. Formal employer insolvency is not a prerequisite. Eligible
 amount is unpaid accrued ordinary wages/paid leave and due notice pay, not alleged
 damages, redundancy severance or every future salary. At each claim cap it at the
-smaller of eight representative ordinary-pay weeks and sixteen normal-stage weekly
-minimum cash wages (`16 × enacted normal weekly hours × lawful hourly minimum`),
+smaller of eight representative ordinary-pay weeks and sixteen reference weekly
+minimum cash wages (`16 × TW18 benefit reference hours × lawful hourly minimum`),
 less actual general advances received in the previous365 days across employers.
 The receipt window is the365 elapsed days ending at the claim, excluding a
 receipt exactly365 days before it and including prior receipts on the claim day.
 Preserve any established larger advance right or applicable higher prior-period
 cap for this same claim until matched actual receipt; late administration or
-a TW stage change cannot cut that protection. An established unpaid award is
+a change of reference hours cannot cut that protection. An established unpaid award is
 not reduced again by earlier receipts already reconciled when it was decided.
 Match subsequent actual same-item receipts once; no award exceeds its real
 unpaid protected claim merely by renaming a cap. No negative award or retroactive

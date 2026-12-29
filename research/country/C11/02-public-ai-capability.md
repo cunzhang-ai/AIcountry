@@ -1,100 +1,95 @@
-# C11. Knowledge, culture and AI as public capability: AI as a public capability
+# C11. How people and public staff can use AI
 
-*Part of [C11. Knowledge, culture and AI as public capability](../C11-knowledge-culture-and-ai.md); integrated design 55 research, not enacted law.*
+*Edition 2 proposal for [knowledge, culture and AI](../C11-knowledge-culture-and-ai.md).*
 
-[KR](07-knowledge-rights-and-innovation.md) now separates actual human IP,
-autonomous outputs, lawful commercial-training copies, data/privacy and bought
-public audit/continuity rights. An output label grants neither title nor permission.
+## Start with the person's purpose
 
-AI may help people learn, communicate, model alternatives, administer services and draft
-law. Public authority stays with accountable democratic institutions. No provider may
-control eligibility, political information, execution and the only appeal mechanism.
-Public procurement must preserve lawful switching, usable data portability, explanation
-of consequential decisions and continuity during outages. Critical non-AI routes must
-be maintained, with their real costs included.
+A night worker wants to know whether a proposed bus timetable still gets
+them home. They can ask a tool of their choice to read both timetables aloud,
+work backwards from the last connection, show the source rows and draft an
+objection. They can keep their shift and address private by entering only a
+stop and time. They can also walk the route with other passengers and give
+a spoken account of a transfer the map misses.
 
-The selected [public AI capability portfolio](https://github.com/cunzhang-ai/AIcountry/blob/edition-1/research/2026-10-ai-public-capability/decision-record.md)
-gives AI useful but task-limited work across the country. Residents may use
-revocable personal agents for explanation, translation and applications without
-making an AI account the entrance to rights. Public authorities may compare
-budget, workforce, land and ecological options using models that expose source
-facts, assumptions, alternatives, uncertainty and dissent. Clinicians, teachers,
-care workers, inspectors and legal advisers may use appropriate tools to find
-options and reduce paperwork while retaining their professional duties.
-Utilities and hazard services may use forecasts for maintenance and warnings;
-resource allocation, coercive restrictions and force stay with the legally
-competent human authorities. Researchers and communities may use plural tools
-for discovery and expression without a government model certifying conclusions.
+Ordinary lawful inquiry, learning, translation, creation and private drafting
+need no AI permit, registered agent or proof of human authorship to seek help.
+The person decides what to share. Sending an objection on their own behalf
+uses the ordinary channel. Authorizing someone else to act follows the
+[mandate for that act](../C12/02-agent-mandates-and-public-acts.md).
+A public office must accept a valid request even if the tool's explanation
+was wrong. Keep direct help under [person-directed assistance](../C04/07-person-directed-public-assistance.md).
+Its proposed free core covers defined needs. It promises no unlimited model
+access. [Knowledge rights](07-knowledge-rights-and-innovation.md), privacy,
+professional duties and [severe-risk controls](10-general-ai-capability-and-public-control.md)
+still govern their actual subjects.
 
-Each deployment has an enacted purpose, named public owner, permitted data and
-actions, impact class, resource ceiling, expiry, incident rule, challenge and
-funded non-AI or other-provider route. Exploration with no legal effect,
-reversible bounded assistance, and consequential effects require different
-authorization. An unattended AI cannot decide guilt, political standing,
-essential-service deprivation, an election, a new tax or use of force. A
-responsible officer's review of a high-stakes recommendation must include
-time, competence, source access and power to refuse it. Neither a ceremonial
-click nor splitting one harmful process into low-risk tasks changes its
-actual effect. Automation within a narrow prior rule remains possible where
-lawful, reversible and monitored; calling a system a pilot creates no power.
+## Give staff a useful task they can repeat
 
-An agency must compare an AI use with a workable non-AI or simpler-software
-method at comparable quality before scaling it. Report delivered access,
-people's time, errors and reversals, excluded groups, privacy and dignity,
-worker burden, cash and physical inputs, and who controls the information and
-appeal channels. Model or vendor updates preserve exact laws, pending claims,
-source records and correction history; they do not self-approve wider use.
-The shared public layer supports replaceable standards, evaluation and lawful
-interoperability, while sector authorities own decisions and plural providers
-can challenge or replace one another. More model use is not itself progress.
-Public AI procurement also enters the [C05 distribution and power
-account](../C05/04-automation-income-and-power.md): actual public asset
-returns, worker effects, supplier control and tax-base changes must be
-shown before a claimed productivity gain funds another promise.
+Under [DP04](09/01-roles-useful-tasks-and-authority.md), a transport office
+could authorize one recurring task within an existing lawful, funded service.
+Let a tool match stop names across public drafts, line up departures and flag
+possible lost connections with their source rows. Staff can run it again
+for another timetable within the approved scope. They need no new approval
+for each comparison. An ordinary calculation can check the transfer time.
+Staff keep the complete timetables and check every route under the usual
+service standard, including connections the tool missed.
 
-[HC01–HC04](05-retained-human-capability.md) now makes retained learning,
-error detection and independent human review/fallback explicit where the
-deployment relies on them. Assisted throughput/assignment scores alone are
-insufficient. Safe assessment preserves accommodations, professional authority,
-participant protections and existing rights; it creates no general private-AI ban.
+The boundary is what changes for people. A flag that helps find two pages is
+clerical. If only flagged stops get a hearing, the tool now controls access.
+If staff cannot finish the ordinary check without it, the office has become
+dependent. Stop that unqualified use, restore the ordinary review and follow
+[actual reliance](09/12-discover-and-correct-public-reliance.md) to find
+missed cases. Keep objections and filing dates. Bring a proposed change to
+[public presentation](../C12/01-plural-communication-and-mediation.md)
+to the forum responsible for the choice.
 
-[CS16–CS17](../C01/03/07-compulsory-burdens-and-country-disposition.md) requires
-actual paid retained assistance/other-provider capacity; projected digital
-savings cannot be its sole source. A vendor upgrade does not itself retire a
-human route, authorize workforce change or add compulsory disclosure/approval.
-Use the existing competent rule/source/transition decision, with real gains,
-displacement and independent capability measured separately.
+**Constructed test.** A draft bus arrives at 22:58. The last connecting bus
+leaves at 23:01. The tool reports three minutes to spare. A rider demonstrates
+that the accessible transfer takes six minutes. In that scenario the rider
+misses the bus by three minutes. Staff check the route with the rider's
+permission, search other comparisons using the same transfer assumption and
+send the correction to the hearing and service planners. Report any missing
+evidence. Correcting the timetable analysis still leaves the council to
+choose and fund a remedy within its powers. Existing access duties continue.
 
-[Design150 DP01–DP16](09-public-digital-operation-and-continuity.md) now supplies
-the common operating source behind this portfolio: actual career support/
-technical coordinator, optional useful shared tasks, sector-owned admission,
-whole relevant dependence, paid simultaneous alternatives and explicit stop/
-restore scope. Routine lawful favorable/reversible automation remains possible
-under PD07; a model, central host or ceremonial click supplies no protected
-adverse judgment. DP chooses no added compulsory cross-sector command or
-universal manual duplication; actual gains/source/received outcomes remain unknown.
+For one timetable revision, compare staff with a clear table and fixed
+checks against the same staff capacity with optional AI matching. Use the
+same drafts, deadline and independent check of omitted connections. Count
+missed journeys, staff checking and repair time, rider effort, access for
+nonusers and full cost. Keep the simpler method on a tie. Test whether help
+with inconsistent names earns its cost before changing anyone's duties.
+These are proposed tests. No rider participation, advantage or appropriation
+is claimed. New public deployments still need a [separate decision](../../NATIONAL-SETTLEMENT.md).
 
-[Y20 public equality](../C07/04/05-common-factors-and-equal-standing.md) prohibits
-public authorities/AI from using predicted lifetime fiscal worth, care cost or
-lifespan to rank political standing or deny ordinary subsistence/basic age/
-necessary care/remedy. Safe aggregate planning and actual proportionate statutory
-claim proof remain possible; personal explanation is no consent to a life dossier.
+See [repairing occupied homes](../C13/25-repairing-occupied-homes.md)
+for a public construction task where correcting one record can remove
+the need for repeated AI checks.
 
-[AH person-directed public assistance](../C04/07-person-directed-public-assistance.md)
-now chooses a bounded free core service with actual local/national debtor,
-provider and independent conflict receiving. AI is optional support under these
-existing task/DP/HC limits, not an unlimited personal model or a new case authority.
+## Preserve judgment and a way to change course
 
-[GA upstream capability](10-general-ai-capability-and-public-control.md) separately
-covers severe-risk general-model exposure by public/private/community controllers.
-DP/portfolio use does not confer that power or waive that duty; GA permission
-supplies no sector-use authority, benefit proof or sovereign AI mandate.
+The [portfolio](https://github.com/cunzhang-ai/AIcountry/blob/edition-1/research/2026-10-ai-public-capability/decision-record.md)
+also permits professional research, teaching aids, maintenance forecasts
+and comparison of budget, land and ecological proposals. Show sources,
+assumptions, uncertainty and rival accounts. Keep professional judgment
+and time to challenge advice. A shared forecast influencing several
+services needs [independent evidence](09/20-shared-advice-and-policy-feedback.md).
+Public agencies cannot rank standing or basic protection by a person's
+predicted fiscal worth, care costs or lifespan under [equal standing](../C07/04/05-common-factors-and-equal-standing.md).
 
-[DP25–DP32](09/06-procure-a-usable-exit.md) requires a priced and witnessed
-exit at material reliance. Keep independently usable public decisions, safe
-records, ordinary intake and actual review through a supplier change.
+Each public deployment has a lawful purpose, named owner, permitted data
+and actions, impact assessment, resource ceiling, expiry, incident response,
+independent challenge and funded alternative. Narrow favorable or reversible
+automation may proceed under existing authority. No unattended system decides
+guilt, political standing, essential deprivation, an election, new taxation
+or force. Reviewers need source access, skill, time and power to refuse.
+Keep [human capability](05-retained-human-capability.md), critical non-AI
+routes and [tested supplier exit](09/06-procure-a-usable-exit.md). No provider
+may control eligibility, political information, execution and the only appeal.
 
-[DP89–DP94](09/19-public-ai-portfolio-and-common-inputs.md) checks common capacity
-and the effect of easier access on actual public work.
-
-[DP95–DP99](09/20-shared-advice-and-policy-feedback.md) tests shared public inference when later outcomes are affected by several decisions using the same advice. Fund useful independent evidence and retain lawful ownership of each act.
+Before expansion apply [public operating rules](09-public-digital-operation-and-continuity.md),
+[shared resource limits](09/19-public-ai-portfolio-and-common-inputs.md) and
+[burden tests](../C01/03/07-compulsory-burdens-and-country-disposition.md).
+Carry pending claims, source records and corrections through any update.
+Count worker effects, supplier power, physical inputs and [distribution of
+gains](../C05/04-automation-income-and-power.md). Forecast savings cannot
+pay today's staff or remove a working alternative.

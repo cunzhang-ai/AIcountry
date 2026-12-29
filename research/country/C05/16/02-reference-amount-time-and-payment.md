@@ -24,7 +24,7 @@ semantics need disclosed interpretation/proof/help, not silent conversion or an
 I05 denial. No full base from one highly paid day or selecting only paid weeks.
 
 For each reference week i aggregate all actual covered ordinary hours/pay once.
-Let h_i=min(1,combined normal covered hours/the lawful normal week then applicable),
+Let h_i=min(1,combined normal covered hours/TW18 benefit reference hours for week i),
 and g_i be proved ordinary gross personal labor remuneration for that period.
 For EB only, floor each genuinely separate labor-source component at zero after
 actual attributable lawful labor-business expenses, then aggregate once. Exclude
@@ -37,7 +37,7 @@ lawful statistical fallback, not a chosen example or a private score. The explic
 weekly convention is W/52; it is not a claim a civil year has364days. Use W_D
 for all reference-week caps, original nominal qualified g_i without an automatic
 CPI uplift, and actual lawful source-period currency conversion. Only the normal-
-hour denominator follows that reference week's TW stage. Current I05 basket
+hour denominator follows the benefit law for that reference week. Current I05 basket
 protection remains separate. Define
 c_i=min(g_i,(W/52)*h_i), average C0=sum(c_i)/52, and C=min(C0,actual combined
 usual ordinary gross weekly earnings before the underlying job/hour reduction,
@@ -45,7 +45,7 @@ not zero merely because its paid notice ended later).
 All inputs must have compatible units. Proved paid employment absence retains
 its actual normal-hour source; credits alone do not invent hours. Fix C for the
 spell, subject to genuine source correction, not rolling EB receipts/new higher
-wages into it. A shorter TW stage or extra job/account grants no second W cap.
+wages into it. A shorter week or extra job/account grants no second W cap.
 Annual-history weighting intentionally weakens new-entrant/returner smoothing.
 
 **EB06 — Pay80% of the gap below that capped reference.** Fix assessment weeks

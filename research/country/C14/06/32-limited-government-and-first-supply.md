@@ -1,6 +1,6 @@
 # T143–T147. Limit the national programme to what needs public power
 
-*Design543 · Proposed national settlement and opening law under [staged capacity and protection](../06-staged-capacity-and-protection.md).*
+*Edition 2 working proposal · [Starting and funding public services](../06-staged-capacity-and-protection.md)*
 
 **T143 — Begin with free action and accountable government.** People may
 choose how to live, communicate, work, associate, organize a lawful enterprise
@@ -47,12 +47,21 @@ critical upkeep. It votes separately on a short list of demonstrated
 failures in basic services or democratic operation, with named responsible
 people, money, original deadlines and a funded second call. Apply ordinary
 repair first when competent law already permits it. Use the narrowest
-new power where repair cannot work. Keep extraordinary support, sector
-formulas, labour schedules, new tax or currency instruments and new AI
-deployments subject to distinct later decisions unless a specific opening
-dependency requires a lawful, funded measure now. Existing legal duties
+new power where repair cannot work. Keep new taxes, currency changes, broad benefits and public AI deployments
+for separate decisions. Use existing lawful powers for urgent duties.
+The proposed employment floor protects bargaining and safety. There is
+no national timetable for cutting ordinary hours. No local project vote
+can defer paying an existing claim. Existing legal duties
 and rights continue by their own authority. An unfunded due duty remains a
 claim and an obligation for the competent owner, with its remedy.
+
+**Apply the same test to ending a burden.** For each proposed repeal,
+identify who can actually stop the demand, preserve the protected result
+and tell people how to challenge continued enforcement. Count any loss of
+fees, work to change contracts, alternate safety checks and open cases.
+Remove an unlawful demand immediately under existing corrective powers.
+For a lawful requirement, use the competent amendment process. A bill,
+press release or software update alone changes no person's duty.
 
 **T147 — Use AI for bounded help and keep the opening decision finite.**
 Allow authorized, proportionate assistance with analysis, drafting and

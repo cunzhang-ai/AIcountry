@@ -1,12 +1,34 @@
 # C05. Technology transition and shared gains
 
-*Design329–521 · AT01–AT39 · [C05 economy and work](../C05-economy-and-work.md) · Proposed research law.*
+*Edition 2 working proposal · AT01–AT39 · [Economy and work](../C05-economy-and-work.md)*
 
-When new production methods increase useful output or alter work,
-people can still lose income, service access and bargaining power.
-Act on those losses and provider dependence at their actual scope.
-Keep due rights working while elected members decide durable
-sources, transition and the distribution of realized gains.
+**Make it possible to try better methods and bargain over who benefits.**
+Ordinary improvements need no public licence under this proposal.
+Keep safety, privacy, competition and contractual duties. Before a material
+change to conditions, give workers paid access to evidence and bargaining.
+Consequential automated management has [separate safeguards](12/09-workplace-ai-and-effective-worker-control.md).
+Public spending and tax changes remain elected decisions.
+
+**A worked example.** A repair shop completes the same safe work in
+90 paid hours instead of 100. Checking errors takes four more hours
+each week. Once training is over, six hours remain. Workers negotiate
+four paid hours off at unchanged pay and use two hours to clear a queue.
+Verify the payslips, time off and completed repairs. There is no payroll
+saving to spend again. Deduct equipment and training costs before
+claiming a financial return.
+
+If customers now spend six hours correcting orders, the apparent time
+gain disappears. If a contractor loses a shift, report the lost income
+separately. Compare the old method and a simpler repair with workers
+and customers before expanding. These are constructed cases.
+
+**Limits of bargaining.** A profitable lead firm can exclude supplied
+workers from a deal. Enforce existing rights and negotiate with the firm
+that directs their work first. If exclusion persists, compare a limited
+statutory cash trial with stronger bargaining and portable protection.
+A compulsory share could protect leavers but miss workers in loss-making
+firms and displace wages or investment. No national profit formula,
+trial funding or new claim starts with this proposal.
 
 | Part | Governing rule |
 |---|---|

@@ -1,6 +1,6 @@
 # TW14–TW17: shorter working time must not reduce received care
 
-*Part of [C05/10](../10-work-rest-and-paid-capability.md); design90 candidate.*
+*Part of [C05/10](../10-work-rest-and-paid-capability.md) · Edition 2 working proposal*
 
 **TW14 — Derive paid positions from tasks and the actual calendar.** Start
 with service need, received hours, safe grouping, preparation, records, handover,
@@ -77,8 +77,8 @@ sum can fail the first shift; record non-delivery rather than relax protections.
 [WF paid-time comparison](../../C06/58/02-time-capacity-and-conditional-frontier.md)
 now contrasts weekly and fixed-non-task37→36/32 assumptions against a published
 compensation-expense scale. These are matched sensitivities, not actual Danish
-rosters, cash wages, net AI gains or priced TW leave/learning changes. All TW
-stages/dates/pay/rest and qualified peak/service protections remain unchanged.
+rosters, cash wages, net AI gains or priced TW leave/learning changes. The staged
+week here is a comparison. Keep actual pay, rest and safe peak cover.
 
 [NC/WF153](../../C06/58/07-living-bundles-and-early-care.md) adds an explicit
 under6 group/day and wage-only illustration, retaining32-hour pay/task calendars.
@@ -87,6 +87,6 @@ complete source are unknown. No actual wage, employer dues, national saving,
 changed TW date or public-care reduction follows from foreign cash rates.
 
 [WF49–WF52 joint offer](../../C06/58/11-paid-time-joint-capacity-and-net-source.md)
-retains the TW stages and paid cover, while separating old unmet task need,
+models the staged alternative and paid cover, while separating old unmet task need,
 per-task-hour gains, new service and one source used once. A source/payslip or
 wellbeing result cannot double-count gain, qualified staff or old-job receipts.

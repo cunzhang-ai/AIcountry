@@ -1,6 +1,18 @@
 # C08. Everyday law, protection and justice
 
-*Part of the [working country design](../COUNTRY-DESIGN.md), integrated design 202; proposed research, not enacted law.*
+*Edition 2 proposal · [Working country design](../COUNTRY-DESIGN.md)*
+
+## Where to start
+
+- **I need to be safe tonight.** [Get confidential help](C07/12-interpersonal-safety-and-survivor-support.md)
+  without a police report. [Ask the duty judge for protection](C08/10-interpersonal-violence-protection-and-fair-process.md).
+  Police can interrupt immediate danger. Only a judge can bar someone from home.
+- **I have been accused.** [Challenge an emergency restriction](C08/10-interpersonal-violence-protection-and-fair-process.md)
+  immediately. Continued restrictions require a fair hearing and decision within 24 hours.
+  [Criminal defense and release](C08/12/03-investigation-and-liberty.md) have separate grounds and deadlines.
+- **Nobody acted, or the order is wrong.** [Challenge an ignored report](C08/25/11-report-to-investigation-and-review.md),
+  [get urgent civil legal help](C08/25/13-urgent-civil-legal-assistance.md) or
+  [seek actual execution](C08/30-repeated-public-failure-and-remedy.md).
 
 ## Contents
 
@@ -42,7 +54,7 @@
 
 24. [Lawful force and civilian response](C08/24-lawful-force-and-civilian-response.md): LF01–LF16 separate task/force tests, life threshold, public-space/care boundaries, immediate aid and independent correction.
 
-25. [Ordinary justice and public prosecution](C08/25-ordinary-justice-and-public-prosecution.md): OJ01–OJ54 covers ordinary courts, prosecutors, outside-command review, caseflow and protection before a reasonable lead is lost.
+25. [Ordinary justice and public prosecution](C08/25-ordinary-justice-and-public-prosecution.md): OJ01–OJ59 cover ordinary courts, prosecutors, outside-command review, caseflow and protection before a reasonable lead is lost.
 
 26. [Property transfers and secured credit](C08/26-property-transfers-and-secured-credit.md): PT01–PT24 actual ownership/transfer, land lodgment, functional security/public notice, buyer protection, court realization and scoped public record loss.
 
@@ -52,7 +64,7 @@
 
 29. [Civil registration and identity](C08/29-civil-registration-and-identity.md): VR01–VR12 accountable events, usable proof, limited verification and downstream correction.
 
-30. [Repeated public failure and remedy](C08/30-repeated-public-failure-and-remedy.md): SR01–SR22 actual execution and narrow substitution, a paid independent reserve, bounded shared repair, independent verification and continuing claims.
+30. [Repeated public failure and remedy](C08/30-repeated-public-failure-and-remedy.md): SR01–SR27 actual execution and narrow substitution, a paid independent reserve, bounded shared repair, independent verification and continuing claims.
 31. [Protected disclosure and evidence](C08/31-protected-disclosure-and-evidence.md): WB01–WB12 outside reporting, civil retaliation, fair defense and actual correction.
 32. [Fair licensing and portable competence](C08/32-fair-licensing-and-portable-competence.md): PQ01–PQ06 act-specific restrictions, independent review, equivalent competence and paid recognition.
 

@@ -27,7 +27,7 @@ parental employment test governs the publicly guaranteed place.
 provider agree actual accepting days/hours, accessible arrival/departure,
 transport links, holidays, staff closure and backup with the family.40 booked
 hours may cover fewer needed hours if journeys or opening windows differ.
-TW32 does not supply free family care for the remaining period. Existing
+A shorter working week does not supply free family care for the remaining period. Existing
 assessed additional and urgent cover remains; do not choose the cheapest
 care window and call an uncovered job/health/support duty the family's fault.
 Protect private/nonwork time as well as paid employment.

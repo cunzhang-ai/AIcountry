@@ -1,21 +1,24 @@
 # C09. Elected plans, reliable development permission and serviced land
 
-*Design172 ·4November2026 · LU01–LU20 proposed research, not a building permit.*
+*Edition 2 · LU01–LU20 · Proposed development rules*
 
-**Choose enforceable plan-conforming permission, bounded case decisions and
-attributable infrastructure obligations.** Elected councils make lawful local
-plans; qualified existing officers apply them without private-neighbor veto or
-individual political bargaining. Material changes use actual elected law.
-Planning permission, ownership/access, safe construction and safe occupation
-remain distinct. No national density number, land seizure or new planning board.
+**Let people make two homes inside one existing house.** Edition 1 entitled
+a builder to permission if a project met the local plan. That still let
+a council exclude a second household by writing a one-home rule into
+the plan. Faster decisions would leave that barrier intact.
 
-Current C09/H/LA/CB/TD05/LR/AP and the pinned housing manuscript already provide
-planning, clear rules, infrastructure funding and appeals. LU supplies the
-ordinary permission/condition/source/phase settlement, not the first housing law.
+Give this limited conversion a direct right under national law. Remove the
+separate planning decision, its fee and the need to seek a local exception.
+This reduces local control over the number of homes. Keep local decisions
+over new buildings, extensions and wider changes of use. Where planning
+permission is required, officers must grant it when the legal tests are met.
+Owners, tenants and neighbors retain their rights over property, safety and
+harm. A utility must account for real additional demand even if the walls
+stay where they are.
 
 | Canonical part | Positive selection |
 |---|---|
-| [LU01–LU05: rules and entitlement](17/01-elected-plans-and-permission.md) | Elected context-specific plans, equal participation, conforming-project entitlement, no general residential parking quota and separate powers |
+| [LU01–LU05: rules and entitlement](17/01-elected-plans-and-permission.md) | An internal conversion right, elected plans, participation, permission for conforming projects and no general residential parking quota |
 | [LU06–LU10: actual serviced capacity](17/02-capacity-conditions-and-costs.md) | Honest capacity/milestones, attributable works/charges/credits, independent owners/receivers and maintenance/abandonment |
 | [LU11–LU15: decisions and continuity](17/03-decisions-terms-and-change.md) | AP receipt/reply, reasoned source conditions, no negotiated waiver, finite new permissions and protected old claims |
 | [LU16–LU20: remedy and source](17/04-remedies-source-and-succession.md) | Actual courts/receiving, plural evidence, paid prospective migration and genuine rival models |

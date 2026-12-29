@@ -1,6 +1,6 @@
 # OE11–OE15: voice must have a real constituency and an effective decision rule
 
-*Part of [C05/13](../13-enterprise-and-association-constitutions.md); design118 candidate.*
+*Part of [C05/13](../13-enterprise-and-association-constitutions.md) · Edition 2 working proposal*
 
 **Design544 current choice.** Compatible law, charters and collective
 agreements govern ordinary composition and process. Keep existing worker
@@ -48,7 +48,7 @@ have one ballot per actual enterprise constituency, without citizenship, union,
 share purchase or membership conditions. Directors must be adults; workers may
 elect willing qualified worker or independent nominees without a manager/guild
 veto. Work Relations Registrar receives an explicit OE mandate to administer the
-WL proportional-list/person-preference/candidate-capacity method for these seats,
+proportional ballot specified by that separate Act for these seats,
 with original roll/control evidence, safe conflict handling and direct courts.
 A list cannot fill nonexistent people, nor does a user-controlled agent make
 its principal several voters. Different actual employment constituencies remain

@@ -2,18 +2,18 @@
 
 10 November 2026 · Design274 core and Design289 care continuity · WF01–WF116 conditional research comparison
 
-**Retain service-first personal security, essential services, earned rights,
-plural production and the TW36/32-hour transition. Require their combined
-resource comparison to retain paid non-task time, independent remedies and
-old claims. An assumed AI gain cannot finance the country.** No tax rate,
-balanced-budget rule, monetary power or commencement date changes here.
+**Use agreed working hours, protected pay and safe cover in the current budget.**
+The [work chapter](../C05/10-work-rest-and-paid-capability.md) replaces the
+national timetable. All 36- and 32-hour calculations below test alternatives.
+Reprice actual agreements, paid non-task time, independent remedies and old
+claims together. Assumed AI gains cannot finance new services or time off.
 
 | Canonical part | Country consequence |
 |---|---|
 | [WF01–WF04: reference and coverage](58/01-reference-coverage-and-cost-meaning.md) | Published complete general-government purposes/transactions and whole-economy uses; all37 functions/90 predecessor scopes considered without duplicate allocation |
 | [WF05–WF08: paid time and capacity](58/02-time-capacity-and-conditional-frontier.md) | Same-service hours, preserved annual compensation, fixed paid non-task time, actual skills/peaks and explicit productivity sensitivities |
 | [WF09–WF12: sources and continuing claims](58/03-sources-timing-and-real-constraints.md) | Conditional expense room versus cash, public/private ownership, foreign acceptance, capital/legacy and actual taxable sources |
-| [WF13–WF16: choice and further work](58/04-country-choice-transition-and-reopening.md) | Retain/repair, paid TW transition, U/provider/common-provision rivals and a finite next matched income/service/source comparison |
+| [WF13–WF16: choice and further work](58/04-country-choice-transition-and-reopening.md) | Retain/repair, paid changes in hours, U/provider/common-provision rivals and a finite next matched income/service/source comparison |
 
 [The reference and results](../../settlement/country-frontier/README.md) use
 fresh official Denmark2023 observations, not a selected jurisdiction, cloned
@@ -25,7 +25,7 @@ probabilities, a complete reform budget or superiority over another country.
 FP's retirement of130/131 adequacy remains. SG/NS/SC/PF/OP/T and all current
 rights/source laws remain. Reference coverage is not proof of equivalent
 entitlement; missing amounts cannot silently become zero, delayed care,
-unpaid family work or a Treasury veto over due elections and TW dates.
+unpaid family work or a Treasury veto over elections and agreed working terms.
 
 [WF17–WF22: people, income and pensions](58/05-observed-population-income-and-retirement.md)
 adds actual source populations, rounded income/imputed rent, pension meanings,
@@ -63,7 +63,7 @@ close this task unresolved. Next integrated country gap selection, not another
 automatic pension/tax table. All existing source/rights/dates persist.
 
 [WF49–WF52: paid time and joint source](58/11-paid-time-joint-capacity-and-net-source.md)
-retains TW/Y and both-stage funded-law requirement, couples actual baseline
+prices each proposed change separately, couples actual baseline
 need/task gains/new service, and separates G net prior-work/benefit sources
 from restricted S/public redeployment.27 reference/control/conditional checks
 and original intervention evidence establish no complete cost/source or winner.

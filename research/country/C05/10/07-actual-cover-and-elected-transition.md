@@ -1,6 +1,6 @@
 # TW25–TW28. Keep the shorter week and service access feasible together
 
-*Design222 · Part of [work, rest and paid capability](../10-work-rest-and-paid-capability.md).*
+*Edition 2 working proposal · Part of [work, rest and paid capability](../10-work-rest-and-paid-capability.md).*
 
 **TW25 — Match paid capacity to the service windows.** For an essential
 or materially dependent service, the competent owner matches accepted
@@ -15,23 +15,14 @@ alternatives and costs. A provider's duty to meet service hours and a
 worker's rights retain their own clocks. No presumed family substitution
 or projected AI gain can meet the schedule.
 
-**TW26 — Fund the separate stages and useful alternatives.** Before
-enacting the timetable, Cabinet's public programme and budget show
-both TW18 stages with regular hourly and salaried pay, actually
-financed paid overlap, private as well as public worker and price
-effects, and sector receiving under central and credible weaker
-paths. Match each proposed stage to the ordinary and adverse
-recurring funding of the authorities that pay for standing work,
-including services purchased from other employers. Compare the
-second increment against the funded first-stage level and show
-the remaining burden after any temporary support expires. Use actual FB, DB and WF source boundaries. Compare strong
-retain and repair, a funded 36-hour first stage with a later separate
-32-hour choice, and both stages enacted together with accepted capacity.
-Keep the working preference for both stages and TW18's candidate
-dates. The choice of adoption, prospective scope and resources
-belongs to the competent elected body. An enacted stage binds
-without a fresh technical permission. A forecast deficit or missing
-review does not amend or suspend it.
+**TW26 — Fund the chosen change.** Compare the current roster with
+a negotiated change and any proposed wider rule. Include recruitment,
+retained pay, paid overlap, private prices and the burden after any
+temporary financing ends. An employer pays its lawful costs. The
+elected body decides new public duties and recurring sources. If the
+36-hour and 32-hour stages return as a proposal, price each increment
+separately against actual cover. Neither stage is presumed. A funding
+gap cannot suspend an existing right.
 
 **TW27 — Give the failure a named, lawful remedy.** A worker may seek
 ordinary independent correction of wrongful pay, hours, intensity,

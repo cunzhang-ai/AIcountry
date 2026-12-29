@@ -4,7 +4,7 @@ Design181 ·4November2026 · Whole-offer accounting interpretation, no new law
 
 **WF65 — Identify the existing service before adding a production shock.**
 Retain the selected service-first/plural country, optional care, clinical and
-ordinary support, TW36/32, CL/Y and democratic/legal duties. For a free-at-use
+ordinary support, negotiated hours, CL/Y and democratic/legal duties. For a free-at-use
 change distinguish who finances actual existing episodes from new quantity,
 quality, access, staff/space and paid transition. A higher government final-
 consumption entry alone is no new physical service. A cheaper household bill

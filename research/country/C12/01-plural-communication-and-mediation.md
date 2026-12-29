@@ -1,18 +1,80 @@
-# C12. Plural communication and mediator power
+# C12. Who controls the first view of a public choice?
 
-*Part of [C12 future collaboration](../C12-future-collaboration.md); integrated design 55 research, not enacted law.*
+*Edition 2 proposal in [future collaboration](../C12-future-collaboration.md).*
 
-People can cooperate through conversation, shared activity, demonstrations, supported
-communication, personal agents or future media. These channels do not have to collapse
-into text forms or one national platform. Local and professional communities can maintain
-different practices while honoring common rights and shared obligations.
-In the [C14 national-form test](../C14/05-scale-and-national-form.md), remote
-deliberation may reduce distance and translation cost but must be tested
-against actual voting, opposition, legal receipt and remedy. Faster agent
-coordination cannot choose a constituency, multiply a mandate or settle a
-shared resource claim.
+## Work together without appointing a representative
 
-Future civic channels must be tested for who owns their identity, discovery,
+Continue [the last bus home](../C11/02-public-ai-capability.md). Riders and
+drivers could walk a transfer together, move a departure in a shared model
+and listen to a replay of the trip. An assistant could show who gains time,
+which transfer fails and which assumptions about staffing remain unchecked.
+A rider can point out a barrier the model cannot represent. Keep that account
+in the rider's chosen medium or a protected agreed record. Ask what was
+missed. A group may leave two interpretations unresolved.
+
+Exploring a change takes no formal mandate. The group may ask an agent to
+draft alternatives and choose a spokesperson under its own rules. If asked
+to represent the group, the speaker needs [authority for that purpose](02-agent-mandates-and-public-acts.md).
+An association may endorse a proposal under its charter despite dissent.
+Record the scope of the endorsement and material dissent. It gives no
+member's personal assent, commits no outside workers and casts no public
+votes. The council still has to decide the service and fund any change.
+Other towns sharing the driver must settle their own commitments before
+any joint promise. A common model cannot book the same shift twice.
+
+## Give each qualified option an equally usable starting point
+
+Even when every description is accurate, the setting people encounter
+first can decide which alternatives they discover. For an official
+comparison, the elected body sets scope, prior presentation rules and
+funding under existing law. A designated officer independent of the
+sponsor applies the rules locally. The [process team](03/03-mediation-and-closure.md)
+does so in covered national consultations. The sponsor, supplier and
+governing party cannot tailor the initial set of options to each audience.
+People remain free to order their own discussions and personal tools.
+
+Before the official route recommends a plan, identify all alternatives
+qualified for that decision and the effect of keeping current arrangements.
+Give comparable access to each, including through speech and staffed help.
+Use short labels and a common question for each option. Disclose why they
+appear in that order. Leave every endorsement blank. People can immediately
+choose a language, format or personal comparison, skip explanations and
+return to the common choices. No one has to finish a presentation to file,
+object or exercise a right. Local hearing procedures still govern the bus
+example. The [national consultation limits](03-finite-attention-and-lawful-closure.md)
+apply only in their own scope.
+
+**Constructed failure.** The map, voice guide and meeting script all start
+with a daytime plan. They accurately describe an eligible night service
+only when someone asks for it by name. A single supplier's ranking shapes
+all three. A recorded interaction with the daytime plan proves no support.
+This defect warrants review even if no platform changed and every description
+survived translation.
+
+A rider or opposition member can reach a reviewer outside the sponsor and
+process team directly. Compare the actual starting views with the qualified
+choices, using protected examples without collecting everyone's activity.
+The receiver restores the omitted option through a separately staffed route,
+checks who could still respond and repairs materially impaired choices
+under the [existing correction rules](05-civic-media-and-democratic-replacement.md).
+Preserve valid earlier choices. If the window closes, report the lost chance
+and use the governing review or closure procedure. An unfunded alternative
+or a corrected screen alone cannot restore a missed hearing.
+
+A single guided recommendation may take less time. Giving equal initial
+access costs attention but limits hidden control of the agenda. For one
+lawfully funded comparison, test whether people can find the night plan,
+explain the tradeoff and object in time using either the proposed view or
+a direct staffed discussion. Count interpreter time, effort and exclusion
+on the same budget and deadline. Prefer the direct route if it works as
+well with less burden. No new platform, spending or demonstrated result
+follows from this exercise.
+
+## Keep the public route replaceable
+
+[Remote participation](../C14/05-scale-and-national-form.md) must preserve
+effective opposition, actual voting rights and timely remedies. Test who
+controls each channel's identity, discovery,
 translation, payment and record layers. Apparent competing agents may all depend on
 one operator or funder. Public bodies must retain tested ways to publish, receive,
 authenticate and challenge consequential civic acts across replaceable providers and
@@ -20,19 +82,6 @@ offline routes. Interoperability and exit rights must protect privacy and securi
 an export file alone is not a usable exit if relationships, mandates or public records
 cannot lawfully continue. No provider may condition participation in lawful politics
 on accepting its preferred mediator.
-
-Shared translation, scheduling, records exchange and other support can make
-separate institutions easier to reach, but their operators can also control
-which needs are recognized and which objections move forward. People and the
-authorized public institutions must be able to contest that framing, choose
-and replace the coordination method, and use a staffed alternate path when a
-shared system fails. A common receipt or matching data does not transfer a
-person's consent, a professional judgment or an elected body's authority.
-
-Keep expression, interpretation, delegation and consent distinct. A model's summary is
-challengeable; a prediction is not permission; a simulated consensus is not a public
-decision. People can replace intermediaries and act without them. No universal life log,
-social-credit score or public archive of sensitive testimony is required.
 
 Separate local experimentation from changes to common rights, shared resources and
 national authority. Experiments need lawful scope, meaningful participation, exit and
@@ -42,49 +91,28 @@ are legitimate choices; redesign speed is not a national success measure.
 
 ## Civic attention when agents can speak without limit
 
-The formal public agenda and consultation process cannot infer consent,
-independence or representativeness from message volume. A wealthy sponsor
-may deploy many agents with different names, and a state agency may summarize
-them through one favored model. The responsible office preserves the bounded
-accepted issue/source record and material disagreements within the declared
-[FA finite process](03-finite-attention-and-lawful-closure.md), discloses organized
-sponsorship/grouping and permits correction of lost meaning. It cannot promise
-substantive review or storage of unlimited genuinely novel submissions. Copies
-need not consume repeated hearing time; a lone novel claim deserves accessible
-receipt/selection and challenge, not automatic substantive examination.
+A wealthy sponsor can send many agents through a single platform. Their
+messages may share one source. Copies earn no extra vote or hearing time.
+A lone unfamiliar objection still deserves a way in and a way to challenge
+its omission. No forum can guarantee full examination of unlimited submissions.
 
-The office allocates limited formal response and hearing capacity by affected
-scope, legal stakes, urgency and distinct reasons under published, reviewable
-rules. It maintains direct, assisted, collective and privacy-protecting routes
-for people without agents or stable connectivity, including people who never
-entered an existing service. Lawful speech outside the formal docket remains
-free; triage determines a public institution's duty to examine and answer,
-not which opinion may exist. A person need not publish a universal identity
-or private life log merely to criticize policy. Where legal standing or a
-binding instruction matters, the authorized decision-maker verifies that
-specific mandate through a proportionate, challengeable method.
+For covered consultations, the responsible office explains the limited
+selection by affected scope, legal stakes, urgency and distinct reasons.
+Keep direct, assisted, collective and confidential routes for people without
+agents or stable connections, including people outside existing services.
+Private criticism requires no universal identity or personal history.
+No social score, inferred preference or simulation can establish consent.
 
-No official or model gets final power to decide that a disagreement is only
-duplicate wording. The responsible office publishes the material claims it
-grouped, why it treated sources as shared, whose interests were not heard and
-what remains disputed; privacy and safe testimony limit disclosure. An
-independent route can require reconsideration before an irreversible public
-decision when a material objection was suppressed. The Assembly or competent
-local elected body retains policy authority. More tokens, agents, fluent
-speech or faster negotiation may improve inquiry, but do not expand a
-principal's vote, allocate more public resources or shorten other people's
-lawful response time.
+Publish safe grouping reasons, sponsorship, shared sources, coverage gaps
+and unresolved disagreements. Anyone affected can contest a grouping.
+An independent reviewer can require lawful reconsideration of a suppressed
+material objection in time to matter. The competent elected body retains
+policy authority. Protect speech outside the formal agenda. Faster drafting
+cannot shorten anyone else's lawful response time.
 
-**Design146 public-media join.** [PM17–PM18](../C11/08/03-funding-reach-and-future-media.md)
-protects plural accessible news representations, disputed meanings, source versus
-reconstruction and a nonprofiled/direct route. An assistant's selected context is
-neither shared understanding nor popular/editorial consent; private alternatives
-and lawful criticism remain without a public-newsroom licence or universal schema.
-
-[LX17–LX23](../C11/12/05-public-standards-and-replaceable-implementation.md)
-protects unfamiliar meaning and usable equivalent evidence when a public
-interface binds. The person retains a direct human route and choice of medium.
-
-[DP70–DP77](../C11/09/15-assisted-communication-and-public-receipt.md)
-implements protected receipt and qualified meaning in public services,
-with actual correction at the lawful receiving office.
+[Public media](../C11/08/03-funding-reach-and-future-media.md) distinguish
+original accounts from reconstructions and retain a direct route without
+profiling. [Public standards](../C11/12/05-public-standards-and-replaceable-implementation.md)
+protect unfamiliar meaning and equivalent evidence.
+[Assisted communication](../C11/09/15-assisted-communication-and-public-receipt.md)
+preserves receipt and requires correction at the responsible office.

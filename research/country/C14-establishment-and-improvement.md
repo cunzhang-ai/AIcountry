@@ -1,6 +1,13 @@
 # C14. Establishment and continual improvement
 
-*Part of the [working country design](../COUNTRY-DESIGN.md), integrated design 179; proposed research, not enacted law.*
+*Edition 2 working proposal · [Country design](../COUNTRY-DESIGN.md)*
+
+A community can adopt individual repairs without accepting the whole design.
+Protect [the next contest](C14/08-democratic-repair-without-self-authorization.md)
+from rule changes by those in office. Let people decide an affordable
+[local improvement](C14/03/03-local-project-ballot.md) under prior law.
+Use [the first programme](C14/06/32-limited-government-and-first-supply.md)
+to separate immediate duties from changes that still require a vote.
 
 ## Contents
 
@@ -17,29 +24,8 @@
 
 10. [Country context, continuing claims and commencement comparison](C14/10-context-and-commencement-comparison.md).
 
-11. [Finite country closure and current priorities](C14/11-country-closure-and-current-priorities.md): scoped 14 chapter/12 requirement audit, active RR/EL consumer repairs, current lived paths and the bounded current operating/source task.
+11. [What would change the design](C14/11-country-closure-and-current-priorities.md).
 
 The [legal proposal](../AUTHORITY-AND-TRANSITION.md) gives candidate wording,
 and the [founding exercises](../FOUNDING-AND-STRESS.md) probe combined failures.
 Neither document establishes a lawful founding public or actual readiness.
-
-[Design155–156 source transition](C06/59/05-country-package-and-source-continuity.md)
-retains actual recurring retrofit sources until express prospective replacement
-and obligation-specific paid successors; no new universal clock/readiness veto.
-
-[WF53–WF56 material/source continuity](C06/58/12-joined-material-scope-and-owned-imports.md)
-retains unmatched ordinary goods/services and narrows transferred power passes.
-Actual owner-specific resources and paid old/new transition remain unproved.
-
-[WF57–WF60 production/source](C06/58/13-public-offer-production-and-source.md)
-links retained national use, public production/fiscal accounts and one declared
-change; supplier requirements are not extra budgets or money owned.
-
-[PI public-decision integrity](C03/17-public-decision-influence-and-interests.md)
-adds explicit records/conflict/public-interest/constitutional candidate duties
-through existing actual roles; [current status](../DESIGN-STATUS.md) separates
-active country choices from historical queues without adopting procedures.
-
-[FB fiscal durability](C06/62-lasting-services-and-fiscal-shocks.md) joins
-continuing sources and finite shock authority to actual successors, old
-claims, due dates and paid transition. The planning path confers no transfer.

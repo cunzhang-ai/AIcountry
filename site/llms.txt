@@ -1,6 +1,6 @@
 # AIcountry
 
-> A research design for a constitutional parliamentary democracy with dependable essential services, local self-government, and accountable AI assistance.
+> Edition 2 working proposal for a future country. A research design for a constitutional parliamentary democracy with dependable essential services, local self-government, and accountable AI assistance.
 
 ## Read
 
@@ -11,7 +11,11 @@
 - [First governing programme](research/settlement/first-round-mandate/01-decisions-and-conditions.md)
 - [National commitments by subject](research/settlement/commitments/README.md)
 - [Document index](index.json)
-- [Edition 2 docket](research/edition/NEXT-EDITION.md)
+- [Current choices and objections](research/DESIGN-STATUS.md)
+- [The last bus home](research/country/C13/24-the-last-bus.md)
+- [First government and budget](research/OPERATING-BLUEPRINT.md)
+- [Frozen Edition 1](research/edition/README.md)
+- [Outstanding evidence](research/edition/NEXT-EDITION.md)
 
 ## Contribute
 

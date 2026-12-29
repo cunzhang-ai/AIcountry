@@ -19,6 +19,13 @@ against. Preserve criminal defense and stronger specialized rights under
 their own law. Ordinary litigation and full representation retain
 their separately enacted scope.
 
+For [interpersonal protection](../10-interpersonal-violence-protection-and-fair-process.md)
+expressly cover both applicant and respondent. Offer each free, independent
+advice and separate counsel through the urgent hearing and any immediate
+challenge or enforcement. Reserve conflict cover at first request and before
+service. Keep the protected location out of the other party's file.
+Continuing representation follows the ordinary rules below.
+
 **UCL02 — Authorize timely representation when a fair chance requires it.**
 A qualified, conflict-free assistance officer may approve the least scope
 needed to preserve a meaningful chance to seek urgent lawful relief.

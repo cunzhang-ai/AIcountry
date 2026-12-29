@@ -1,6 +1,14 @@
 # C03. Democratic government and the ability to remove it: Opposition, courts and peaceful handover
 
-*Part of [C03. Democratic government and the ability to remove it](../C03-democratic-government.md); integrated design 80 research, not enacted law.*
+*Edition 2 working proposal · [Democratic government](../C03-democratic-government.md)*
+
+**Opposition rights travel with the people who need them.** Independents
+and members who break with a governing party retain their mandates,
+[evidence rights](21-parliamentary-evidence-and-independent-access.md)
+and access to the chamber. When parties change places, the former governing
+side has the same protection. A majority can [secure a public confidence vote](05/01-legislative-continuity-and-quorum.md)
+over obstruction. Even a majority cannot hold it behind closed doors or
+bar opponents from speaking.
 
 Opposition receives practical agenda access, public information, questioning rights,
 fair campaigning conditions and leadership of public-accounts scrutiny. Residents can

@@ -43,7 +43,21 @@ decides and explains material departures. No AI-only ranking, exclusion or
 award; absence of competent evaluators prevents a new award, not existing care.
 Cost and staff for this work are an explicit window charge, never free overhead.
 
-**IC10 — Use an instrument that matches the purpose.** Procurement buys
+**IC10 — Require a public reason for aid.** First compare doing nothing,
+removing a barrier to entry and buying the service on open terms. Reject
+a subsidy if a supplier will deliver the same public benefit on those
+terms. A loss, a threatened closure or a promise of jobs alone cannot
+qualify. Pay only for the extra benefit justified against those options.
+Publish who bears the downside, when support ends and how a competitor
+can challenge the award. Honor binding contracts through expiry.
+
+For example, if two carriers can meet a rural route obligation on ordinary
+terms, decline the incumbent's rescue request. If neither can serve the
+last village commercially, compare paying for those trips with direct
+public service. Keep due transport running while deciding. Protect
+drivers' wages and riders' access under either outcome.
+
+Procurement buys
 defined outputs; public construction creates a public asset; a grant purchases
 a specified public benefit/access or knowledge obligation; a loan needs a
 credible repayment basis; equity purchases paid title, voting, return and

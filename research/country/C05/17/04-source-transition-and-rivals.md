@@ -18,7 +18,7 @@ courts/execution. Count each once, separately by owner/currency/due date.
 Cash replacement and production of the substitute service are different uses;
 a tax on new pay, forgone old pay, internal G transfers and an unpaid recovery
 cannot all be new outside finance. No assumed nursery saving or public job yields
-free national resources. Retain TW's BOTH36/32 stages, regular pay/rest/learning,
+free national resources. Retain agreed hours, lawful pay, rest and learning,
 Y and care/clinical/democratic/legal duties; repricing CL cannot silently cancel
 them. A whole different offer needs an explicit legitimate prospective choice.
 
@@ -53,7 +53,7 @@ of CL, tax/I05/EB/Y source joins and paid receiving duties; state the actual dat
 and pending-arrival/rolling-period treatment in the Act. This is not a readiness
 certificate, minister's deferral or activation by research. Existing more
 protective lawful leave/pay, medical/care/office rights and earlier dates remain.
-No retroactive duplicate claim, extinction of old rights or resetting TW stages.
+No retroactive duplicate claim, extinction of old rights or resetting existing dates.
 For an arrival before commencement but within its24month window, preserve actual
 used/committed/earned old rights and allow only a prospectively defined unmatched
 CL remainder; no full fresh52 on top of matching old leave. Actual old/new

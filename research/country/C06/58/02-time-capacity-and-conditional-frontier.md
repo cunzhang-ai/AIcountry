@@ -1,7 +1,7 @@
 # WF05–WF08. Shorter working time needs paid service capacity
 
-*Part of [WF](../58-country-source-and-capacity-frontier.md); preserve TW's
-existing36/32-hour stages, dates, rest, leave, learning, pay and remedies.*
+*Part of [WF](../58-country-source-and-capacity-frontier.md). The staged hours
+below are hypothetical. Actual agreements and protections govern the budget.*
 
 **WF05 — Compare matched time.** Official Danish guidance describes37 normal
 hours in most areas by agreement, not a universal statute, public roster or

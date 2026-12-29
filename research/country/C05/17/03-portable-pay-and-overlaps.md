@@ -4,7 +4,7 @@
 existing social-protection authority pays100% of actual unreplaced usual gross
 personal labor earnings lost for qualifying CL time, with the public annual
 rate capped at independently defined Y05 full-time median W times
-`min(1,combined usual covered normal hours/enacted normal week)`.
+`min(1,combined usual covered normal hours/TW18 benefit reference hours)`.
 For a weekly fraction f, public maximum is that annual rate times f/52;
 pay no more than actual qualified same-hour loss. Aggregate all jobs/businesses
 for one person. This caps the public component, not stronger lawful employer

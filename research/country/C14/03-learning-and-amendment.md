@@ -64,7 +64,7 @@ shared area exists. An overloaded agenda alone does not enact a new tier,
 extend executive power or erase a pending claim.
 
 Separately, this **research project** maintains one current country design with
-stable C01–C14 identities and an explicit change record. Contributions identify
+stable C01–C14 identities. Explain material changes in the pull request. Contributions identify
 the affected choice, reasons, conflicting commitments, resource effects and transition.
 Research supports a consequential choice; it must end in integration, a bounded
 open issue or reasoned no-change. Do not let a
@@ -116,3 +116,11 @@ paid interim access for people who must wait.
 makes independent evidence and express renewal part of the term for
 new material delegations. Preserve underlying services and pending remedies
 through expiry. The Assembly retains the policy decision.
+
+## A decision residents can make directly
+
+An elected council may put [one local improvement](03/03-local-project-ballot.md)
+to a binding ballot after voting the conditional budget. The electorate
+then controls the choice to activate it. The council retains decisions on
+other spending, general law and any later expansion. This specific power
+requires explicit enabling law. A consultation or a trial alone grants none.

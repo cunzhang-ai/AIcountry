@@ -1,6 +1,6 @@
 # CS16–CS18: justify compulsory burdens and keep the country revisable
 
-*Design 141 · Part of [the country case](../03-country-case-and-competing-designs.md); future-country candidate, not an adopted research procedure.*
+*Edition 2 working proposal · [The country case](../03-country-case-and-competing-designs.md)*
 
 **CS16 — Repair and simplify before adding a compulsory institutional step.**
 For a consequential generally binding change adding a required application,
@@ -59,18 +59,29 @@ source law, independent affected participation, adoption, paid readiness and
 observed better lives remain separate unfinished facts. Earlier studies retain
 only their inspected historical scope, not renewed approval of the package.
 
-The next identified positive-rule gap is voluntary funded-pension tax treatment:
-resolve contribution, return, withdrawal and basis together with PA/TA/NF/NB/Y
-and I05, comparing ordinary treatment and genuine special-regime alternatives.
-Do not infer a licence-created relief, foreign asset levy or new public guarantee.
-This follows the country gap review after the whole comparison, not the latest
-source's research tail. Complete that finite legal/design choice while actual
-finance/qualified review stay unverified. Urgent harm, capture/exclusion,
-compulsory burden, source failures or a stronger whole rival can reprioritize
-or reopen the current bargain. A justified no-change choice is legitimate.
+## When separate rules together take away a choice
 
-**Design142 follow-through:** [PF01–PF16](../../C06/57-private-retirement-tax-and-personal-capital.md)
-now supplies the identified private-plan written tax choice. It preserves CS16's
-proportionate existing-role approach, qualified actual costs and competing values.
-Its PF16 legal-spine review supersedes the private-tax next task here; no new
-common procedure, actual law or automatic source/final review is adopted.
+Apply CS16 to the combined effect of conditions imposed by public bodies
+and their contractors. The person can contest the condition at the point
+of service even when each agency calls its own step optional. An oral
+account of the blocked route suffices to start review. The office demanding
+the condition must show its legal basis, necessity and a usable way to
+satisfy it. The person need not reconstruct the chain of contracts.
+
+For example, a council accepts paper requests but issues the only booking
+code through an employer account. The bus operator accepts cash but needs
+the same code to reserve a wheelchair space. Both routes leave a departing
+worker dependent on the employer. The mobility authority must arrange
+direct booking through its own staff, using the same available places
+and priority rules. Reserve no extra seats for complainants. If the agency
+lacks the authority to change a statutory restriction, use urgent independent
+review and any available lawful interim transport. A missed trip remains
+a failure even if the form is fixed tomorrow.
+
+A necessary safety check survives. A qualified vehicle and safe boarding
+cannot be waived to cut paperwork. Remove the unrelated employer condition
+and retain the needed facts. Fund the booking work under the responsible
+service, including the next trip. Reviewers can order a lawful correction
+and follow [execution](../../C08/30-repeated-public-failure-and-remedy.md).
+Compare the cost of a staffed booking with accepting an ordinary ticket
+directly. Prefer the latter when it gives the same dependable access.

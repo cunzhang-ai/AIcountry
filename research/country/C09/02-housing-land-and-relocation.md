@@ -36,8 +36,10 @@ actual replacement, tax/debt/tenure, court/deposit and safe housing/access dutie
 must be met before taking. No actual title, payment or receiving is qualified.
 
 [LU development permission](17-development-permission-and-serviced-land.md)
-adds ordinary conforming-project decisions, no general residential parking
-minimum, real serviced phases and lawful attributable infrastructure costs.
+lets a qualifying house become two homes without a planning application
+or fee. Other projects retain enforceable decisions under published rules.
+No general minimum number of parking spaces applies to new residential
+permissions. Service limits and attributable infrastructure charges remain.
 H/LA/CB/WS and independently necessary accessible journeys/old rights remain;
 a permission, grant or higher site value is no completed affordable home.
 

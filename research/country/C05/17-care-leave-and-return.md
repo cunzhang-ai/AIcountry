@@ -15,7 +15,7 @@ different jobs. A pension credit or nursery place supplies no job-protected leav
 | [CL19–CL24: source and whole-country choice](17/04-source-transition-and-rivals.md) | Explicit G source, tax/credit/cover/old-law matching, serious leave/service rivals, prospective start and continuing rights |
 
 This closes the deferred portable care-leave promise in [C05/02](02-work-time-and-care.md)
-and [TW12](10/03-leave-learning-and-income.md). It retains TW36/32, S/NC/AS,
+and [TW12](10/03-leave-learning-and-income.md). It retains binding work protections, S/NC/AS,
 medical recovery and the public's ability to choose a materially different whole
 bargain. [CS14](../C01/03/06-current-country-and-strong-alternatives.md) distinguishes
 common fundamental protections and actual due rights from unadopted candidate

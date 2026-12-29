@@ -1,5 +1,7 @@
 # Whole-country production, time and the source behind essential capacity
 
+*Hours in this calculation are a comparison. For the current proposal use [agreed schedules and statutory protections](../../country/C05/10-work-rest-and-paid-capability.md).*
+
 Design 188 · [Country choice](../demand-and-work/README.md)
 
 WF73–WF76 selects needs-protecting joint production/time rebalancing within

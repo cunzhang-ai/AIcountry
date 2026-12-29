@@ -2,17 +2,14 @@
 
 *Design548 · Frozen English research edition · 14 November 2026*
 
-AIcountry is a limited constitutional parliamentary democracy with
-enforceable rights, funded common guarantees, elected local self-government
-and a plural economy. AI assists under accountable public authority.
-People retain ordinary choices about their lives and associations.
+The [public release](https://github.com/cunzhang-ai/AIcountry/releases/tag/edition-1)
+preserves the first proposal. These links open the texts as published.
 
-- [Read the national settlement](../NATIONAL-SETTLEMENT.md)
-- [Read the operating blueprint](../OPERATING-BLUEPRINT.md) and [fourteen chapter entrances](../country/README.md)
-- [Read the three opening instruments](../settlement/first-round-mandate/01-decisions-and-conditions.md)
-- [Browse or download the public snapshot](https://github.com/cunzhang-ai/AIcountry/releases/tag/edition-1)
-- [Next edition docket](NEXT-EDITION.md)
+- [National settlement](https://github.com/cunzhang-ai/AIcountry/blob/edition-1/research/NATIONAL-SETTLEMENT.md)
+- [Country design](https://github.com/cunzhang-ai/AIcountry/blob/edition-1/research/COUNTRY-DESIGN.md)
+- [Operating blueprint](https://github.com/cunzhang-ai/AIcountry/blob/edition-1/research/OPERATING-BLUEPRINT.md)
+- [Fourteen chapters](https://github.com/cunzhang-ai/AIcountry/blob/edition-1/research/country/README.md)
+- [First programme](https://github.com/cunzhang-ai/AIcountry/blob/edition-1/research/settlement/first-round-mandate/01-decisions-and-conditions.md)
 
-The selected design and opening programme are fixed in the Edition 1 release.
-The working documents linked above show the current proposal. Adoption,
-appropriations, and observed results depend on a competent public and jurisdiction.
+For current choices, read the [Edition 2 working proposal](../COUNTRY-DESIGN.md)
+and [its outstanding evidence](NEXT-EDITION.md). Neither edition has legal authority.

@@ -1,10 +1,24 @@
 # C10. Safety, defense and international responsibility
 
-*Part of the [working country design](../COUNTRY-DESIGN.md), integrated design 187; proposed research, not enacted law.*
+*Edition 2 proposal · [Working country design](../COUNTRY-DESIGN.md)*
+
+**Rescue starts under ordinary law.** Local crews can warn people, provide
+accessible transport and shelter, and act against immediate danger without
+waiting for Cabinet. A declaration coordinates preassigned work. It gives
+no one power to compel treatment, disperse dissent or use lethal force.
+Each intervention needs its own legal grounds. Help continues after the
+exceptional command ends.
+
+A government can silence a meeting by closing one route after another.
+[Repeated closures](C10/01/02-declaration-expiry-and-ordinary-law.md#when-closures-block-public-dissent)
+now put the burden on officials to bring the combined loss before a judge
+while people can still be heard. Local staff must help people reach a safe
+alternative at the same time. A real danger at one site can still require
+immediate evacuation.
 
 ## Contents
 
-1. [Ordinary public safety, disaster response and emergency limits](C10/01-public-safety-and-emergencies.md): RX01–RX21 covers no domestic derogation, right-specific and earlier clocks, paid remedies, and an exact handoff when exceptional authority ends. Design166 retains its prospective backup-source access qualification subject to A8/RR.
+1. [Ordinary public safety, disaster response and emergency limits](C10/01-public-safety-and-emergencies.md): RX01–RX26 covers rights, expiry, ordinary services, independent review and delivery of remedies.
 2. [Diplomacy, treaties, trade, migration and external responsibility](C10/02-external-relations-and-migration.md).
 3. [Defense, intelligence and war authorization](C10/03-defense-intelligence-and-war.md).
 4. [Cyber incidents and recovery](C10/04-cyber-incident-and-recovery.md).

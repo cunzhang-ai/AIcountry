@@ -1,6 +1,6 @@
 # LCQ01–LCQ06. Restore an Assembly without transferring its power
 
-*Design359 · Part of [legislative capacity](../05-assembly-capacity-and-scope.md).*
+*Edition 2 working proposal · [Legislative capacity](../05-assembly-capacity-and-scope.md)*
 
 **LCQ01 — Preserve the legal denominator and distinguish the failure.**
 Keep the statutory full seat count and each act's quorum, assent and
@@ -73,6 +73,57 @@ dates through handover. AI may reconcile schedules and discrepancies.
 It cannot certify mandates, participation or assent. Reopen on
 selective access, prolonged deadlock, unsustainable alternate cost
 or a better equally democratic route.
+
+## If the Speaker and deputy block a confidence vote
+
+The [ordinary route](../06-government-formation-and-caretaker.md) relies on a
+deputy or urgent judicial relief. A court can order a sitting and still find
+both presiders unwilling. For these motions, let the Assembly convene
+under prior law. Keep all existing routes open to smaller groups.
+
+1. **Members call the vote.** More than half of the full Assembly can file
+   one signed motion to dismiss the prime minister or elect a named,
+   eligible and willing successor. File with the Clerk or the independently
+   staffed alternate records office. Either verifies personal sponsorship
+   against original mandates, gives a dated receipt and immediately sends
+   all members and the public the same motion, sponsors, time and venue.
+   Papers and assisted filing must remain usable. Duplicate filings share
+   the original time. Hear rival motions in receipt order while the named
+   incumbent still holds office. A signer remains free to vote either way.
+2. **The time and chair are settled in advance.** The law sets the sitting
+   at 72 elapsed hours from first valid receipt, including during recess.
+   Give every member at least 48 hours of accessible notice. Preserve longer
+   legal minima and earlier lawful routes. If notice fails, restore access
+   and meet at the first lawful time. Record the original breach. Use the
+   Speaker, then deputy, then a reserve member drawn publicly by lot from
+   other eligible willing members at the start of the term. The Clerk or
+   alternate publishes the draw and records any refusal. On documented refusal
+   or absence the next presider takes only this item. Use the same sitting
+   and independent record, including at the alternate chamber. No private
+   gathering of sponsors can act for the Assembly.
+3. **Members decide in person or at supervised sites.** Hear both sides,
+   verify quorum and record each member’s actual vote. A majority of all
+   seats must vote yes. Members can seek [urgent independent relief](../22/02-review-remedy-and-case-continuity.md)
+   against a withheld filing, a false claim of refusal or selective exclusion.
+   Keep the access and tally checks above. If every presider refuses or
+   access fails, report the blocked vote and enforce lawful remedies.
+   Nobody takes office by default. A valid change triggers [actual transfer](../19/02-cutover-and-recovery.md).
+
+**Test case, not an observed result.** In a 101-seat Assembly, 51 members
+file with the alternate after the Clerk refuses. Both presiders stay away.
+The reserve opens the sitting but blocks the governing side’s interpreter.
+Pause for effective access and independent review even if the sponsors
+claim to have won. If a lawful vote then records 50 in favor and one
+sponsor abstains, the motion fails. With 51 in favor of a named successor,
+career officers must transfer control even if the old cabinet refuses.
+
+Adopt prospectively through the competent constitutional route. Keep the
+current term and pending motions under prior law. Charge the alternate
+office, reserve, access and review to the protected Assembly and court
+budgets above. Test the proposed hours with independent members, both sides
+and interpreters during a simultaneous budget sitting. Reconsider if the
+same controller can block both offices, if members cannot attend in time
+or if the ordinary deputy and court can deliver equally reliably for less.
 
 [Quorum, assent and budget comparison](../../../settlement/legislative-continuity-and-quorum/01-two-sittings-and-the-original-clock.md)
 · [Decision and migration](https://github.com/cunzhang-ai/AIcountry/blob/edition-1/research/2026-11-legislative-continuity-and-quorum/decision-record.md).

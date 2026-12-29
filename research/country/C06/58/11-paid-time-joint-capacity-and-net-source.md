@@ -2,22 +2,18 @@
 
 *Design171 ·4November2026 · Part of [country frontier](../58-country-source-and-capacity-frontier.md); proposed research, not a funding certificate.*
 
-**WF49 — Retain the real time choice and fund the whole staged offer.** Retain
-TW's36/32 retained-pay proposal, rest/leave/learning, essential services and Y's
-actual earned/basic/credit protections. TW18 already requires an elected funded
-calendar and qualified paid cover; research never activates it. Unknown country
-sources or a partial expense proxy alone do not prove that32hours is worse or
-justify quietly substituting a weaker promise. A36-only/repair-first or separate
-later32Act remains a genuine rival with less time release and different risks,
-not a free way to declare the existing offer funded.
+**WF49 — Cost agreed hours and the service people still need.** Start from
+[negotiated schedules and protected pay](../../C05/10-work-rest-and-paid-capability.md).
+Keep rest, leave, learning, essential services and earned rights. Price changes
+against actual rosters and pay for qualified cover where a shift would be lost.
+An agreement in one workplace releases no hours or tax receipts elsewhere.
 
-For a proposed Act choosing both stages, show BOTH dated stages and the continuing
-whole offer: retained/extra public and private work, qualified peaks/replacements,
-training, source/pay/price/tax/I05/Y/old claims, capital/foreign inputs and paid
-transition. First-stage cash or a future model gain cannot finance the second
-stage by implication. This clarifies TW18, adds no separate readiness approval
-or second-Act requirement, and changes no enacted date/more protective right.
-Actual source failure remains E/NP/DB/RF protection and elected correction.
+The former 36- and 32-hour national stages remain a comparison. A future
+proposal to adopt both must price both dates, including public and private
+work, replacement shifts, training, pay, taxes, benefits, capital, imports
+and continuing claims. Funding the first cannot finance the second by
+implication. Protect existing terms and seek lawful correction if a source
+fails. This exercise cannot activate or postpone a legal duty.
 
 **WF50 — Allocate one real task gain among time and services once.** For a
 matched affected segment, let a(h) be actual qualified task availability per
@@ -113,7 +109,7 @@ Original import/duty/ownership boundaries and unpriced actual sources persist.
 [CL01–CL24](../../C05/17-care-leave-and-return.md) now makes the formerly generic
 care-leave promise concrete. Add actual lost schedules/replacement cash, retained
 salary/reimbursement counterparts, qualified cover, tax/I05/EB/Y and paid transition
-once to both TW stages. No assumed uptake, freed nursery place, public payroll
+once per affected schedule. No assumed uptake, freed nursery place, public payroll
 tax or AI gain funds it. CL's proposed weeks are not a national annual roster/price.
 
 [WF69–WF72 whole-work join](16-whole-economy-work-and-source.md) now carries
@@ -124,6 +120,6 @@ public-corporate production, wages/taxes/imports and qualified replacements stay
 in the national bargain. It changes no TW stage, source power or actual right.
 
 [TW25–TW28](../../C05/10/07-actual-cover-and-elected-transition.md)
-adds the window-specific roster and pay comparison to both stage sources.
+tests the roster and pay for each proposed schedule.
 An eligible shorter roster with surplus hours can still miss an actual
 service window. Count only the lawful accepted replacement.

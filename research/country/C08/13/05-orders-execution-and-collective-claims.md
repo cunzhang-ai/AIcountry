@@ -2,18 +2,18 @@
 
 *B17–B20; part of [C08 civil core](../13-civil-obligations-and-executed-remedies.md).*
 
-**B17 — Timely independent relief.** Accessible courts use published lawful
-allocation/recusal, competent paid judges, clerks, counsel and records.
-Urgent consideration occurs before useful protection is lost; for this
-candidate, a lawfully assigned duty judge must consider the request within 24 hours
-at the latest, with shorter liberty/clinical rules prevailing. That is not
-a guaranteed favorable decision, lawful waiting allowance or finding of
-actual capacity. Interim orders need specific grounds, minimum effective
-scope, notice, evidence and fair respondent/third-party protection. Ex parte
-relief gets a prompt meaningful hearing opportunity no later than 72 hours, with at
-most one further 72-hour necessity extension; no serial reset. Underlying
-claims/duties survive lapse. These clocks explicitly propose broader civil
-application; earlier E13–E15 review is not silently transferred to it.
+**B17 — Timely independent relief.** Courts use published assignment and
+recusal rules and paid judges, clerks, counsel and records staff. The duty
+judge must consider urgent requests before useful protection is lost and
+within 24 hours at the latest. Earlier deadlines prevail. Interim orders
+require evidence, reasons, the narrowest effective terms, notice and fair
+protection for all affected. For orders without prior hearing, give a prompt,
+meaningful chance to answer within 72 hours. Allow one necessary extension
+of up to 72 hours and no reset. Claims and duties survive expiry.
+[Interpersonal restrictions](../10-interpersonal-violence-protection-and-fair-process.md)
+require a fair decision on continuation within 24 elapsed hours of the first
+restriction, without extension. These civil rules need their own review
+and adoption independently of E13–E15.
 
 A court may preserve specified assets/evidence or prevent an imminent
 irreparable wrong, but cannot freeze every worker's subsistence or an

@@ -1,6 +1,6 @@
 # Design coverage and evidence
 
-The [Edition 1 design](edition/README.md) specifies a constitutional
+The [Edition 2 proposal](COUNTRY-DESIGN.md) specifies a constitutional
 parliamentary democracy with protected local choices, common guarantees,
 and accountable AI. The first governing programme covers democratic
 authority, continuity of lawful obligations, and repairs for documented
@@ -14,4 +14,4 @@ failures. Each prospective act needs its applicable authority and resources.
 | AI assistance and future revisions | [Knowledge and AI](country/C11-knowledge-culture-and-ai.md) and [collaboration](country/C12-future-collaboration.md) | Independent evidence of incremental benefit, usable alternatives, and meaningful participation |
 
 See the [full objective and evidence requirements](status/completion/01-objective-and-proof.md)
-and the [next edition docket](edition/NEXT-EDITION.md).
+and the [remaining evidence priorities](edition/NEXT-EDITION.md).

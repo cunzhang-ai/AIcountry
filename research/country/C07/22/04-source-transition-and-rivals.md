@@ -45,7 +45,7 @@ pension/contract/security/creditor/record/foreign obligations and actual hold/
 constitutional/software/contribution permissions retain lawful successors.
 
 No automatic national takeover, mass reappointment, invalidation of prior
-qualifications or reset of TW36/32, Y, source, election, AP/court and existing
+qualifications or reset of agreed hours and statutory rest, Y, source, election, AP/court and existing
 service clocks. A missed enacted start remains breach/actual interim receiving,
 not a minister's readiness veto, vanished right or unqualified substitute.
 Historic education.education-act v8 requires adult schedules; retain its full

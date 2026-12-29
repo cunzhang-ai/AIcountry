@@ -70,6 +70,35 @@ alongside enduring service and independent scrutiny. Keep residual
 asset estimates and restricted capital cash out of the recurring
 funding account.
 
+**How the vote can settle optional starts.**
+
+For a lasting gap use the [order for national budgets](../01-revenue-and-budget.md)
+in the government's proposal. Within a single programme the Assembly can
+rank separable optional starts under [DB06–DB10](../60/02-appropriations-commitments-and-payment.md).
+After any required separate votes, specify each purpose, maximum commitment
+and payment, source, deadline, proof of available staff and inputs, and
+the order of release in the appropriation. Expressly require execution
+when the conditions hold. An ordinary ceiling alone creates no such duty.
+Protect due work, paid backup and existing liabilities before counting spare
+capacity. Price the full cost of keeping an option open.
+
+At the stated cutoff the service owner applies that order to verified
+cash, authorized commitments and confirmed capacity. Start each complete
+item that fits. Skip an unavailable item only where the vote expressly
+allows it and preserves any prior reservation. Otherwise stop at that item.
+Record the reason, resources used and effect on people left waiting.
+Publish the decision in time for [independent challenge](../60/07-independent-fiscal-forecast-and-budget-release.md).
+The ordinary booking and payment rules then apply without another vote
+per trip or person. No official can reorder projects, divert a council's
+funds or rank individual rights under this power.
+
+Use [conditional budget procedures](../60/09-conditional-budgets-and-protected-fallback.md)
+where another approval or commencement condition is outstanding. A new
+purpose, altered priority or higher ceiling needs fresh elected authority.
+An unspent balance follows ordinary expiry rules. Report repeated exclusion
+by district to the next budget hearing and reconsider the order if the
+assumed alternative service fails.
+
 **FB58 — Close the repayment and second-call schedules together.**
 Before relying on a funded response, reconcile each lawful payer's
 ordinary settlement, reserve use, debt maturity, independent

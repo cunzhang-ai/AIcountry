@@ -10,9 +10,9 @@ provides a lawful route out of unpayable debt; poverty is not a crime.
 
 The selected [production arrangement](https://github.com/cunzhang-ai/AIcountry/blob/edition-1/research/2026-10-material-and-resilience/production-work.md)
 gives firms and cooperatives ordinary investment decisions and commercial risk within
-labor, consumer, competition and ecological law. The Assembly separately funds a
-bounded public-capability portfolio for essential networks, service capacity,
-training, maintenance and supplier diversity. Cabinet proposes costed alternatives;
+labor, consumer, competition and ecological law. The Assembly can separately fund
+essential networks, service capacity, training, maintenance and supplier
+diversity. Cabinet proposes costed alternatives;
 responsible agencies and public enterprises execute explicit mandates. Each public
 enterprise reports its commercial account separately from funded noncommercial
 duties, with professional management, worker voice, public audit and independent
@@ -101,6 +101,6 @@ It supplies no GDP residual, unallocated skilled workers or automatic AI exports
 
 [OE01–OE40](13-enterprise-and-association-constitutions.md) now supplies positive
 enterprise/association forms and compatible public-owner governance: actual
-capital/liability, worker board power, member freedom, direct remedies and exit.
+capital and liability, lawful board choice, member freedom, remedies and exit.
 Neither public/private/cooperative title nor AI assistance proves effective
 control, sufficient production or consent. IC paid acquisition/source remains.

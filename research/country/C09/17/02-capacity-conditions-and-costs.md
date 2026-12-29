@@ -18,6 +18,44 @@ site/source constraints even through a credible authorized route, state actual
 reasons/refusal and alternatives under AP. Missing public finance cannot be hidden
 as an unrelated developer payment or a cancellation of existing essential access.
 
+**How this works for a house divided in two.** The owner uses published
+service limits and existing connection records. If the work stays within
+the lawful service already secured for the site, require no fresh capacity
+reservation. If additional capacity is needed or coverage is uncertain,
+the owner requests confirmation from the operator before relying on it.
+Apply the ordinary public decision deadline or any earlier service duty.
+Offer help obtaining records. Silence cannot reserve capacity. Check peak demand, seasonal supply, discharge limits and other
+commitments together. Apply published priorities and explain any hold,
+the evidence behind it, feasible lower-demand options and the next date
+for review. Protect present service while the added demand is unresolved.
+
+Charge the owner for necessary site work and mitigation and only the
+attributable net share of added network capital under LU08–09. A second
+address alone triggers no duplicate connection charge. Keep normal service
+tariffs and affordability support. Where a shared expansion needs money
+beyond the lawful project share, the operator must secure the balance
+through authorized tariffs, grants or other beneficiaries before relying
+on the expansion. A funding gap can delay extra use.
+
+**Illustration.** A sewer can safely take three more units of peak flow
+after existing commitments and protected downstream limits. Two owners
+each need two extra units. Each conversion fits alone. Together they need
+four. Even if both houses have safe exits, the operator cannot promise
+both connections. Respect prior commitments and service priorities.
+For equally ready projects still tied under those rules, adopt a public
+draw by the operator under the elected service rules. Let both parties
+check eligibility and challenge errors before capacity is committed.
+Give the other owner the next review date. A larger payment earns no
+priority. Where the draw lacks legal authority, the competent elected
+body must settle the allocation rule first.
+
+Suppose work costing 90 would resolve the problem. Of that, 60 replaces
+a failing pipe already due for renewal. The operator pays that part from
+its renewal budget. If the two projects benefit equally from the remaining
+30 and the elected schedule divides it equally, each owes 15 before credits.
+If one withdraws, recalculate the need for expansion before charging
+anyone. The other owner cannot simply inherit the bill.
+
 **LU07 — Conditions require authority, purpose and a real connection.** Impose
 only precise prior-law conditions necessary and proportionate to the proposal's
 actual land-use/source/physical effects, within published rules. Link each to

@@ -21,12 +21,12 @@ Do not infer assent, full-time availability or private money pooling from a job,
 relationship, household group or replicated account. Preserve chosen informal
 cooperation without assigning it an unpaid public balancing duty.
 
-**PA03 — Resolve the low-wage reference honestly.** In the55,000-worker fixture,
-15,000 people earn12,000CU/year with unspecified hours. At the authored median
-and TW32-hour minimum, full-time ordinary cash pay must reach18,000:90m extra
-gross employer pay. Alternatively, consented part-time contracts can retain12,000,
-with lower paid-hour supply. Neither choice occurs automatically; existing hours/
-salary, notice, bargaining, minimum-pay dates and remedies retain their source law.
+**PA03 — Price the low-wage example.** In this 55,000-worker scenario,
+15,000 people earn 12,000 units a year with unspecified hours. Under the
+hypothetical 32-hour week and assumed median wage, full-time minimum pay
+would be 18,000. Employers would pay an extra 90 million in gross wages.
+Consensual part-time terms could retain 12,000 with fewer paid hours.
+Actual agreed hours, pay, notice, bargaining and remedies remain binding.
 
 At two-thirds hours, five shorter days yield806.4 annual task hours, while three
 longer days yield747 because paid-break incidence differs. Half-time yields604.8.

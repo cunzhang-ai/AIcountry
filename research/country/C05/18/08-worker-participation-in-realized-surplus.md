@@ -2,7 +2,8 @@
 
 *Design521 · Proposed prospective ordinary law · First test in a defined sector*
 
-**AT34 — Set a participation floor before the accounting period.** Select a
+**AT34 — A conditional option.** Only if the [ordinary route](../18-technology-transition-and-shared-gains.md)
+fails and a separate legislative vote authorizes a funded trial, apply a
 statutory cash floor for a bounded first trial of sufficiently large controlling
 enterprise groups in a named domestic sector. A separately enacted schedule
 defines covered activities, size and phase-in, participating group entities,

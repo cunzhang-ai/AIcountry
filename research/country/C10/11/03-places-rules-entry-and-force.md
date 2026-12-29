@@ -38,6 +38,14 @@ permanent land plan follows. An expired HP order does not make an independently
 unfit plant safe; actual distinct technical-safety duties retain their own source,
 not an expired order disguised as routine operation. Broad effects invoke HP16/RX.
 
+**Repeated closures and public assembly.** Apply the
+[combined review duty](../01/02-declaration-expiry-and-ordinary-law.md#when-closures-block-public-dissent)
+even when each order names a different place. A change of issuer or boundary
+cannot restart the 72 hours for a continuing exclusion. A newly dangerous
+site needs its own evidence and clock. The original deadline for restoring
+public access still governs. A place order gives no power over a gathering
+outside the hazard.
+
 **HP15 — Entry is not a bodily test or a fishing search.** Ordinary nonconsensual health/
 hazard inspection entry needs an express person/place/purpose-specific ordinary
 civil warrant, actual evidence/necessity, scope/method, source protection and a

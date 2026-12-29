@@ -1,19 +1,25 @@
 # C05. Time to live, fair pay and the people who keep services running
 
-9 November 2026 · Design222 · TW01–TW28 candidate, not enacted law
+*Edition 2 working proposal · TW01–TW28 · [Economy and work](../C05-economy-and-work.md)*
 
-**Select a staged normal paid week of 36 hours, then 32 hours, six weeks of paid annual leave, two
-normal working weeks of paid public/flexible holidays, protected rest and
-learning, and an individual cash minimum wage linked to median hourly pay.**
-The purpose is usable time and independence alongside reliable care and public
-services. Shorter hours must not become compulsory unpaid family work, concealed
-availability or an automatic cut in existing regular weekly pay.
+**Protect time people can use. Let workers and employers agree on the
+length and pattern of ordinary work within binding safety limits.**
+Keep existing law and agreements at opening. The proposed continuing
+floor covers paid work including controlled waiting, predictable terms,
+minimum pay, voluntary overtime, breaks, recovery, paid leave, organizing
+and independent correction. No one has to sell all available hours.
 
-The old design selected bounded time/rest but left numerical rules provisional.
-This candidate now makes that country choice explicit. It does not infer law
-from QE's 1,080 task-hours, enact the September labor draft or qualify a funded
-national launch. Thirty-two hours and the pay/leave amounts are normative
-hypotheses; no study identifies them as universally optimal.
+A national reduction could reach people unable to negotiate on their own.
+But five shorter days can leave a carer without the one full day they need.
+Choose enforceable bargaining and the right to request a different
+pattern, with reasons and review, before imposing one timetable. Give
+unrepresented workers direct access to the same protections.
+
+**Change from Edition 1.** Withdraw the national 36-to-32-hour timetable
+and the power to place a reduction without agreement. Keep the safety ceilings and rest rules
+in TW03–TW05. Specific schedules, premiums, leave, learning and wage
+formulas illustrate possible legislation. No individual or firm can waive
+an applicable limit, minimum, accrued claim or stronger agreement.
 
 | Country choice | Canonical rules |
 |---|---|
@@ -25,17 +31,13 @@ hypotheses; no study identifies them as universally optimal.
 | Usable release and regular weekly cash pay | [TW21–TW24: time and payroll at commencement](10/06-usable-time-and-pay-at-commencement.md) |
 | Matched rosters, elected sources and actual remedies | [TW25–TW28: cover and staged transition](10/07-actual-cover-and-elected-transition.md) |
 
-Select a staged 36-hour then 32-hour normal week, with no automatic reduction
-of existing regular weekly/annual pay. Bargaining may improve terms and make
-lawful genuine changes; it cannot waive the common floor. Public procurement
-and services budget actual replacements, paid training and absence. Private
-employers bear their lawful labor obligations; there is no public guarantee
-of unchanged profit or every existing job.
-
-Select employer-paid initial sickness protection and a bounded general-revenue
-wage-replacement entitlement thereafter, with I05/long-term protection continuing.
-It is a new explicitly sourced requirement, not money taken from Y contributions
-or an unexplained zero-cost leave rule. Its actual claims and source are unpriced.
+For actual budgets use the applicable contract, safety limits, service
+hours, absences and accepted cover. Tables using the staged week in
+[public finance](../C06/58/11-paid-time-joint-capacity-and-net-source.md)
+or [national work](../C06/58/19-matched-national-work-and-first-budget.md)
+price a rival policy. Recalculate before relying on them for another
+schedule. The public sickness payment in TW11 also needs its own vote
+and durable source.
 
 The [reference](../../settlement/work-time/README.md) holds the children's
 40-hour service offer fixed. With explicitly paid breaks, the 32-hour five-day
@@ -54,24 +56,5 @@ participation, safe rosters, actual financing or proof of better lives.
 [Country design](../../COUNTRY-DESIGN.md) · [Status](../../DESIGN-STATUS.md) ·
 [Decision, sources and dissent](https://github.com/cunzhang-ai/AIcountry/blob/edition-1/research/2026-11-work-time-and-paid-capability/decision-record.md)
 
-[WF49–WF52 joined offer](../C06/58/11-paid-time-joint-capacity-and-net-source.md)
-retains these stages/parameters/rights; TW18 now makes both dated stages
-explicit in the source schedule. Qualified time/wellbeing benefits are not
-automatic national task gains or free public-payroll tax/foreign resources.
-
-[WF73–WF76 whole-demand comparison](../C06/58/17-whole-country-demand-and-work.md)
-retains both stages and stronger actual rights. Its source-hour scalar is not
-TW coverage/calendar or an actual roster forecast. Essential-worker autonomy,
-paid voluntary staffing/training, private/household/foreign burdens and real
-source remain; no sector waiver, compulsory career or commencement reset.
-
-[Design222](../../settlement/usable-work-time/README.md) adds an operating
-rule for disputed time placement, regular pay across pay methods and paid
-actual coverage, with both candidate stages and earlier protections retained.
-
-[WF81–WF84](../C06/58/19-matched-national-work-and-first-budget.md)
-compares retained repair, a separate funded stage and combined
-commencement on the same 2025 scope. Keep the two working stages.
-
-[SSR01–SSR08](10/08-shared-staffing-and-protected-rest.md) specifies compatible shared
-staffing, paid holds and actual receiving while preserving worker choice and rest.
+[Shared staffing](10/08-shared-staffing-and-protected-rest.md) applies
+rest and paid cover to people working across providers.

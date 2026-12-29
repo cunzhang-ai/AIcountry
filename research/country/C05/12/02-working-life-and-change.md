@@ -1,6 +1,6 @@
 # WL06–WL12: daily work does not place the whole person under the employer
 
-*Part of [C05/12](../12-work-contracts-and-collective-power.md); design 117 candidate.*
+*Part of [C05/12](../12-work-contracts-and-collective-power.md) · Edition 2 working proposal*
 
 **WL06 — Predictable paid hours.** State guaranteed ordinary hours and actual
 availability limits. After13 complete weeks of a sustained ordinary pattern,
@@ -90,11 +90,9 @@ adds direct outside access, a civil retaliation test and timely remedies.
 Keep existing stronger labour duties, safe-work refusal and other
 contract and employment claims on their own terms.
 
-[TW21–TW28](../10/06-usable-time-and-pay-at-commencement.md) adds a
-no-agreement roster default, actual released time and pay protection at
-each statutory hours reduction. TW22 proposes a narrow temporary
-placement exception to WL07, limited to the shorter schedule. WL06
-and the other WL07 protections keep their scope.
+[TW21–TW28](../10/06-usable-time-and-pay-at-commencement.md) protects
+requests for different hours, independent review and pay. TW22 leaves
+WL07 intact even if talks fail.
 
 [WL47–WL53](09-workplace-ai-and-effective-worker-control.md) qualifies
 material workplace automation before reliance and verifies independent

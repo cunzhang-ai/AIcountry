@@ -1,6 +1,22 @@
 # C09. Land, ecology, infrastructure and resilience
 
-*Part of the [working country design](../COUNTRY-DESIGN.md), integrated design 194; proposed research, not enacted law.*
+*Edition 2 · [Working country design](../COUNTRY-DESIGN.md) · Research proposal*
+
+## What can a resident change at home?
+
+When a house is the only home on a residential parcel, an owner with
+the right to alter it can [divide it into two homes](C09/17/01-elected-plans-and-permission.md)
+inside its existing walls
+without applying for planning permission or paying a planning fee. Neither
+household has to be related to the owner. A tenant can refuse to surrender
+part of a rented home. Both homes must have safe exits and usable services.
+
+The project pays for [additional work it causes](C09/17/02-capacity-conditions-and-costs.md).
+If a sewer can serve only one of two conversions, the operator must
+show the constraint and apply the published allocation rules. A resident
+or builder can [challenge the decision in court](C09/17/04-remedies-source-and-succession.md).
+Councils retain control over wider development within the common protections
+for people, land and water.
 
 ## Contents
 
@@ -27,7 +43,7 @@
 
 16. [Water allocation and service](C09/16-water-allocation-and-service.md): WS01–WS25 public roles, connected permissions, ordinary seasonal sharing, accountable service, paid succession and coincident water and electricity limits.
 
-17. [Development permission and serviced land](C09/17-development-permission-and-serviced-land.md): LU01–LU20 elected plans, enforceable conforming decisions, no general residential parking minimum, attributable capacity costs, finite new grants and protected reliance.
+17. [Development permission and serviced land](C09/17-development-permission-and-serviced-land.md): LU01–LU20 cover internal conversions, elected plans, enforceable decisions, parking, infrastructure costs and existing rights.
 
 18. [Private rents, practical tenure and housing entry](C09/18-private-rents-tenure-and-housing-entry.md): RT01–RT20 genuine initial rent, continuing signed CPI ceiling, limited court exceptions, newcomer/supply tradeoffs and paid prospective migration; separate from H cost rental.
 

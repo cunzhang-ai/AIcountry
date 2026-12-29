@@ -1,6 +1,6 @@
 # C05. Work contracts, fair exit and collective power
 
-2 November 2026 · Design 117 · WL01–WL60 research candidate, not enacted law
+Edition 2 working proposal · WL01–WL60
 
 **Select enforceable work relations based on actual dependence and control,
 valid-reason dismissal from entry, independent collective organization and
@@ -21,7 +21,7 @@ Neither a private contract, public employer nor AI may erase the common floor.
 | [Worker control of consequential automation](12/09-workplace-ai-and-effective-worker-control.md) | WL47–WL53: prior decision, private life, timely remedy and shared gains |
 | [Paid safety leave](12/10-paid-safety-leave-and-confidential-receipt.md) | WL54–WL60: protected time, confidential pay and independent correction |
 
-TW's hours/pay/leave/rest and actual separate source dates continue. AS's higher
+Keep the [work and rest floor](10-work-rest-and-paid-capability.md) and existing dates. AS's higher
 28-day assistance notice floor, full defined dues backing, consent and public
 receiving survive; WL's general advance is neither a cap on them nor general
 insurance of all wages, severance or business losses. Constitutional office
@@ -30,7 +30,7 @@ appointment/removal, police/defense command and current software remain distinct
 Numbers are contestable authored choices: three-month probation; 24-month/two-
 renewal ordinary fixed-term boundary with narrowly proved exceptions; ordinary
 employer notice14/28/56/84 days by service; redundancy two weeks per service year,
-up to26; majority recognition without turnout veto; councils from20 workers;
+up to26; majority recognition without turnout veto; worker-chosen councils at any size;
 and a limited general-revenue wage advance. No primary source establishes them
 as optimal or this package as superior.
 

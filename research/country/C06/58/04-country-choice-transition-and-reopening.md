@@ -5,7 +5,7 @@ qualify result, not a newly sourced operating country or adopted procedure.*
 
 **WF13 — Retain the country, qualify the affordability claim.** Keep SG's
 individual I05/SD05 plus essential services and earned rights, NS diversified
-retrofit, TW36/32 and the selected mixed-source/Y/bounded-debt architecture;
+retrofit, negotiated hours, mixed sources, earned insurance and bounded debt.
 NF/PA numerical replacements retain TN's benchmark-only status. The fresh
 reference and conditional frontier displace neither their value reasons nor
 FP's retirement of130/131 adequacy. They reject the claim that a large
@@ -29,7 +29,7 @@ time, tax, care, asset control and risk; no scalar exchanges away public power.
 budgets/source laws, protected independent institutions and courts retain
 their actual powers. WF is a research constraint, not an extra approval body,
 per-request dossier, central source allocator or operational authority. This
-comparison retains TW's candidate36/32 calendar, not a claim of actual enactment.
+comparison keeps the earlier 36/32 calendar solely as a cost scenario.
 CS14 permits different unadopted rival schedules. Actually enacted duties retain
 their dates until their own lawful prospective amendment, with due/accrued claims
 protected and no Treasury readiness extension. Missing source/capacity calls for lawful elected correction under

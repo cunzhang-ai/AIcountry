@@ -7,8 +7,8 @@ links to the specification in three parts:
 2. [Financing, shortages and reference scenarios](02-financing-and-scenarios.md).
 3. [Common-account results and research selection](03-results-and-selection.md).
 
-The [design-56 commitment inventory](commitments/README.md) reconciles all
-currently named functions and selections, exposes missing allocations and
+The [commitment inventory](commitments/README.md) reconciles all
+37 audited functions and 61 baseline selections, exposes missing allocations and
 tests a combined shortage. It does not replace the preserved September
 scenario's assumptions or certify the expanded country design.
 

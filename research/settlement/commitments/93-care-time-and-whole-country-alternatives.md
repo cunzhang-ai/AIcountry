@@ -1,5 +1,7 @@
 # A promised care leave now has time, pay, return and source
 
+*Hours in this calculation are a comparison. For the current proposal use [agreed schedules and statutory protections](../../country/C05/10-work-rest-and-paid-capability.md).*
+
 Design180 · [Canonical CL](../../country/C05/17-care-leave-and-return.md)
 
 Specify arrival52weeks/shared-reserved time, temporary six weeks/26week episode,

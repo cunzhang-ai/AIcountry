@@ -1,6 +1,6 @@
 # WL21–WL25: people who work must be able to act together
 
-*Part of [C05/12](../12-work-contracts-and-collective-power.md); design 117 candidate.*
+*Part of [C05/12](../12-work-contracts-and-collective-power.md) · Edition 2 working proposal*
 
 **WL21 — Independent association.** Workers may form/join/leave plural unions
 and employers their own associations without employer/ministry permission.
@@ -50,40 +50,29 @@ and stronger individual rights remain. Ordinary collective peace commitments
 need exact scope; they cannot waive immediate safety refusal or enforce new work
 by force. A different actual mandate can be chosen through lawful procedures.
 
-**WL24 — Elected workplace councils with limited binding power.** From20 actual
-workers offer a council elected by all eligible unit workers; smaller units can
-choose a representative voluntarily. Seats: one for20–49, three for50–199, five
-for200–999, seven from1000; two-year terms. Use one secret list/individual vote,
-one optional person preference on the chosen list and highest averages1,3,5…
-across lists, skipping lists with no remaining willing eligible candidate. A
-quotient tie uses higher original list votes, then a disclosed prior neutral
-lot. Within-list seats go by person preferences, then prior neutral lot, not
-management's slate order. Actual proportional
-minority access matters; no state party list or copied mandate. More than half of the full
-statutory seats must affirm; vacancies do not lower that denominator.
-Vacancies go to the next willing eligible candidate on the original list;
-if none, an assisted by-election fills the remainder of the term. No candidate
-is compelled to serve and an unfilled body gains no fictitious quorum. Recall
-needs20% petition and majority valid secret votes; ordinary recall at most once
-per six months, without blocking urgent independent correction of abuse.
+**WL24 — Workers choose the form of representation.** At any size,
+workers can elect a council, use an existing independent representative
+within its mandate or decline both. Offer a confidential ballot on
+request under WL22. Workers choose the council's size, term, recall
+and decision rules through that vote. Require fair access for minority
+candidates, a real route to replacement and independent challenge.
+Keep existing mandates until lawfully changed. No headcount creates
+a body or gives management a vote in choosing one.
 
-Councils get timely information/consultation and consent power over new general
-rating/disciplinary procedures, intrusive monitoring proposals and collective
-ordinary roster rules within actual competence. They cannot waive PD/TW/equality,
-clinical judgment, individual contracts or determine sovereign policy. Binding
-pay agreements use WL23; business investment/closure remains lawful with WL13–18.
-On deadlock retain lawful arrangements, negotiate/mediate or use jointly accepted
-arbitration, never an employer/council self-approved waiver or invented agreement.
-A court can correct unlawful existing rules; no perpetual permission for a harmful
-legacy follows. This veto can delay useful change and is a retained value/cost
-tradeoff. Statutory emergency safety powers remain their own narrow sources.
+Give representatives the information, paid time and safe cover needed
+for meaningful consultation. The employer pays and may challenge disputed costs independently.
+Require good-faith
+bargaining under WL23. Preserve any binding consent rights under law
+or agreement, including [special safeguards for automated management](09-workplace-ai-and-effective-worker-control.md).
+A council has no general veto over ordinary scheduling or investment.
+It cannot waive individual rights, take over a union mandate or approve
+unlawful monitoring. Workers without representatives keep direct access
+to evidence, protected complaints and independent interim relief.
 
-Provide at least two paid ordinary-duty hours per representative per week and
-reasonable necessary additional access/time where proved, with qualified task
-cover; no unpaid administrative reserve or enlargement of TW hours. Employer
-funds the minimum and relevant actual replacement, not a union-selection fee.
-Union bargaining and council scope are distinct; neither replaces the other's
-mandate. Actual overlapping tasks/time are counted once.
+A standing council can protect isolated workers who fear being first
+to organize. Reopen the case for a required offer where confidential
+access and enforcement fail in practice. Check whether temporary workers
+can initiate a ballot without losing their next assignment.
 
 **WL25 — Wider bargaining and ownership remain real choices.** Permit voluntary
 sector/multi-employer bargaining and worker cooperatives with free independent
@@ -95,12 +84,9 @@ worker seats or decide all enterprise forms. Worker board co-determination,
 worker ownership and more extensive sector bargaining remain structural rivals
 for the next company/association design, not presumed equivalent to consultation.
 
-Design118 [OE11–OE20](../13-enterprise-and-association-constitutions.md) now
-supplies the separate enterprise-board/member/public-owner choice. WL council
-consent/terms remain; a four-year OE board mandate is not the two-year council
-mandate. Work Relations Registrar gains board-ballot powers only by the express
-OE Act. No worker seat transfers private equity, political franchise or an
-association's doctrine/member authority. Existing stronger terms continue.
+[Enterprise board representation](../13-enterprise-and-association-constitutions.md)
+has its own mandate. Election to a workplace council grants no board
+seat, ownership or public power.
 
 [WL41–WL46](08-sector-floors-and-paid-continuity.md) supplies the later candidate
 for an enacted minimum in in-home personal assistance. It preserves voluntary

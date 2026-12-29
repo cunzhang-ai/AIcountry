@@ -1,16 +1,16 @@
 # C04. A state that must hear, decide and answer for delay
 
-3 November 2026 · Design 140 core and Design446 access path · AP01–AP28 research candidate, not enacted law
+*Edition 2 working proposal · AP01–AP28*
 
-**Retain separate competent decisions, but end the ordinary clock that starts
-only when an office calls a file complete.** A person needs a reachable duty
-to act, not merely the right to appeal an adverse decision that never arrives.
-This changes the common B16 default, not substantive eligibility, political
-authority, professional judgment or a shorter/special source-law procedure.
+**A person can start with the problem.** The first authorized office
+protects the date and follows the request until the responsible office
+accepts it. That office must justify any demand to prove an established
+fact again. Each decision stays with the competent authority under its
+own eligibility, professional and hearing rules.
 
 | Canonical part | Country choice |
 |---|---|
-| [AP01–AP04: receipt and proof](06/01-receipt-proof-and-public-responsibility.md) | Ordinary determinations; usable first receipt, necessary evidence and help without a universal dossier |
+| [AP01–AP04: receipt and proof](06/01-receipt-proof-and-public-responsibility.md) | First request, limits on repeat proof, staffed alternatives and direct challenge |
 | [AP05–AP08: decision and omission](06/02-finite-decisions-and-reviewable-omission.md) | First-receipt clock, reasoned disposition, fair reply and direct delay review; no approval by silence |
 | [AP09–AP12: execution and succession](06/03-paid-operation-media-and-succession.md) | Existing career/court/payer roles, future media, honest delay account and paid lawful migration |
 | [AP13–AP18: essential service responsibility](06/06-essential-service-duty-while-responsibility-is-disputed.md) | Assigned interim receiving, dated finance and separate liability |

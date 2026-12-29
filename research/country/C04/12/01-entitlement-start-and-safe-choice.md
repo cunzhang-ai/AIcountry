@@ -6,9 +6,11 @@
 covered income or in-kind benefit, the Assembly identifies the sector
 authority, the receipt test, the effective-date rule, and the funded
 entry, delivery and correction duties. Use existing local first
-receivers and person-directed help under AP/AH. Before adding a
-matching process, ask whether the programme can remove a repeated
-claim, annual re-proof or immaterial eligibility test. Compare a
+receivers and person-directed help under AP/AH. Apply the [ordinary proof rule](../06/01-receipt-proof-and-public-responsibility.md).
+Remove routine reapplications for continuing awards and repeat checks
+of established facts. Preserve legally required updates and fixed terms.
+Before adding a matching process, ask which eligibility tests the
+legislature could remove. Compare a
 simple entitlement, a direct service and a means-tested alternative
 where relevant, including who pays and who may be excluded. A
 public schedule names the legal grounds and full scope of each

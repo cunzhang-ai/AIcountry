@@ -1,21 +1,21 @@
 # TW18–TW20: workers and residents retain control during change
 
-*Part of [C05/10](../10-work-rest-and-paid-capability.md); design90 candidate.*
+*Part of [C05/10](../10-work-rest-and-paid-capability.md) · Edition 2 working proposal*
 
-**TW18 — Use exact prospective law and paid transition.** The Assembly enacts
-hours, pay, leave, source, liability, coverage and commencement through ordinary
-law after usable worker/employer/affected-service participation. The candidate
-default is the first 1January at least 12 months after enactment for the 36-hour
-stage and new pay/rest/leave/learning duties; the first 1January at least 24 months
-for 32 hours. The Act states exact dates and any protected split periods.
-For an Act choosing both stages, its source/delivery schedule must identify both
-dated stages and the continuing joint service/retirement/old-claim/transition
-burden. First-stage money or an assumed productivity gain does not fund the
-second by implication. [WF49–WF52](../../C06/58/11-paid-time-joint-capacity-and-net-source.md)
-clarifies joint capacity/net-source matching; no new readiness certificate,
-separate second-Act prerequisite or change to the selected dates follows.
-Earlier due or more protective source-law/contract rights remain; this notice
-does not suspend them or automatically enact the research candidate.
+**TW18 — Separate the work agreement from public authority.** Workers
+and employers may agree to shorter schedules under existing law. No
+national start date or public grant follows. A wider legal change needs
+the Assembly to decide scope, protections, funding and dates after
+hearing workers, employers and service users. Preserve any enacted
+dates and pending claims.
+
+For public benefit calculations keep each law's full-time reference
+hours for the period. Where a new programme needs that figure, its
+legislature must specify and price it before introduction. Use one
+reference across jobs for the same person, programme and period.
+It sets a cap in TW11, WL34, EB05 and CL13. It confers no power to
+change a contract. Keep the original reference for accrued claims.
+Use 36 or 32 hours only in the corresponding comparisons.
 
 Price actual public replacement posts, recruitment/learning, premises, medical
 income, records, labor inspection, independent remedies and paid overlap. Show
@@ -48,37 +48,13 @@ They cannot waive others' rights or choose the electorate. New numbers or an
 inspection register do not grant governing authority. Current software,
 constitutional holds, contribution permissions and research method remain.
 
-**TW20 — Preserve the actual tradeoff and the next task.** Select 32 hours
-for more scope to care, participate, associate, learn and rest, with paid
-replacement and retained regular pay. The 40-hour rival can deliver more paid
-coverage at the same headcount/wage bill; shorter hours can raise prices,
-staffing shortages, informality or job losses. More leisure on paper need not
-be usable time. Minimum pay may improve independence and can also change hiring
-and classification. These are distributional choices and uncertain effects,
-not conclusions settled by AI agreement or a green aggregate.
-
-No actual affected public has chosen these terms; no qualified national labor/
-care/medical-insurance study or full source package exists. Reopen on actual
-time/pay/access, safety, behavior, sources, care burden, capture or stronger
-alternatives. Monitoring absence leaves operation and superiority unproved.
-
-Next finish the national material operating alternative under this time/pay
-choice: independent household/space/tenure, repair and qualified replacement,
-water/energy/food/trade tasks, wage/job matches, existing claims and paid
-sources. The unallocated 55,000-worker remainder, fixed 2.28 bn wage bill,
-assessed resource groups, nominal GVA and forecast exports are not physical
-capacity. Context parameters need bounds, lawful selectors and transition;
-they must not postpone every desk choice or be invented as observation.
-
-Design116 [AS](../../C07/18-person-directed-assistance.md) now adds assistance
-employer/recipient control, paid exit and prospective public ordinary-dues
-backing. It retains TW's hours/pay/rest and actual worker consent. Neither a
-care-route change nor refusal of home contact proves worker fault; source and
-nonduplicate wage receipt remain explicit. This is not general wage insurance
-or completed ordinary employment-contract/dismissal/collective-action law.
-
-[WL](../12-work-contracts-and-collective-power.md) now supplies ordinary status,
-contracts, exit and collective power, two protected work careers and direct courts.
-Its180-day new-law date does not restart TW stages. New public wage advances,
-paid representation/cover and inspection/ballot/aid source remain explicit costs;
-WL is no automatic expansion of AS backing or change to constitutional offices.
+**TW20 — Check who can actually secure time.** Compare a negotiated
+reduction with keeping the roster and increasing pay, and with a sector
+limit on the same service and budget. Ask temporary workers, carers,
+new entrants and service users separately. Examine payroll, unpaid
+spillover, actual rest, vacancies and missed service across ordinary
+and busy periods. Reopen the case for a binding sector limit if
+workers cannot safely refuse extra hours despite enforcement, or if a
+common limit secures usable time with less exclusion. A uniform rule
+could protect the least organized while reducing hiring or service.
+These are competing hypotheses. No affected public has chosen them.

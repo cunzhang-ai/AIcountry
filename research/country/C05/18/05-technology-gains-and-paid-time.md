@@ -69,6 +69,6 @@ representative bargaining, staffing and outcomes require separate evidence.
 the prior workplace deployment decision for covered consequential uses.
 The gain, its lawful allocation and actual receipt keep separate proof.
 
-[AT34–AT39](08-worker-participation-in-realized-surplus.md) select a separately
-authorized participation floor. Any paid-time election and verified service
+[AT34–AT39](08-worker-participation-in-realized-surplus.md) describe a possible
+sector trial requiring separate legislation. Any paid-time election and verified service
 cover remain subject to AT20.

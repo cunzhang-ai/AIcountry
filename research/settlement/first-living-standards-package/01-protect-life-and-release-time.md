@@ -1,5 +1,7 @@
 # The first living-standards budget
 
+*The numerical workweek below is a competing policy. The [current approach](../../country/C05/10-work-rest-and-paid-capability.md) uses negotiated schedules with protected pay and rest.*
+
 *Design496 · National policy choice with observed comparative inputs and a constructed first-budget decision.*
 
 Choose **direct repair of missed essential protection and paid preparation for a separately votable 36-hour stage**. The 32-hour stage remains the proposed longer-term standard. Give priority in the opening proposal to making lawful care, a safe home or warmth, and payable income work for the same residents. Preserve workers' released time as a distinct public outcome. A shorter week that transfers the missing shift to unpaid relatives defeats part of the case for reform. A system that always gives scarce resources to the present delivery pattern also gives existing employers and providers too much power over future time.

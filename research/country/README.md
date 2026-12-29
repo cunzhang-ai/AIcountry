@@ -1,6 +1,6 @@
 # Country design: chapter map
 
-Edition 1 · Research proposal
+Edition 2 · Working proposal
 
 The [integrated country design](../COUNTRY-DESIGN.md) explains how the
 institutions fit together. The [authority table](AUTHORITY.md) states who makes each kind of decision. The [four system maps](systems/README.md) organize

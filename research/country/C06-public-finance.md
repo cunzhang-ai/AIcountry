@@ -1,6 +1,20 @@
 # C06. Taxes, money and a budget that connects the country
 
-*Part of the [working country design](../COUNTRY-DESIGN.md), integrated design 205; proposed research, not enacted law.*
+*Edition 2 proposal · [Working country design](../COUNTRY-DESIGN.md) · [Current choices](../DESIGN-STATUS.md)*
+
+**Who pays when the country cannot afford everything?** Keep lawful revenue
+in place. Pay existing obligations and repair gaps in essential access before
+offering new tax breaks to high earners or starting optional projects. For a
+lasting shortfall, ask people with the highest combined earnings and realized
+capital income to pay more on the portion above a public threshold. Protect
+people who need services regardless of how much tax they can pay.
+
+The Assembly decides taxes and spending. It can rank and fund optional
+projects in advance, so a missing crew need not force a new vote on every
+trip. [Follow the money and the drivers](C06/01-revenue-and-budget.md).
+Earlier 36- and 32-hour schedules are comparisons. Budget for the hours
+people [actually agree to work](C05/10-work-rest-and-paid-capability.md),
+including protected pay, rest and qualified cover.
 
 ## Contents
 1. [Revenue, tax powers and consolidated public budget](C06/01-revenue-and-budget.md). 2. [Money, bank liquidity and resolution, credit, payments and foreign exchange](C06/02-money-credit-and-payments.md).
@@ -43,9 +57,6 @@
 39. [Bank failure and protected payment](C06/39-bank-failure-and-protected-payment.md): BF/RA/BR separate insured payout/critical resolution, fixed panel/court, drawn-debt headroom and actual receiving.
 40. [Personal tax law and accountable revenue](C06/40-tax-law-and-accountable-revenue.md): TA/RG/TX source/base, protected career administration, full merits, actual refunds and finite collection.
 
-The [integrated overview](../COUNTRY-DESIGN.md) states how these fiscal choices
-connect to services, production, local power and ecology. The
-[decision register](../DESIGN-STATUS.md) records open conditions and conflicts.
 41. [Money and financial public control](C06/41-money-and-financial-public-control.md): MC01–MC32 fixed leadership/votes, distinct monetary operations and banking rules, finite risk, solvency/source, losses and executed public scrutiny.
 42. [Recurring taxes and noncash work](C06/42-recurring-tax-and-noncash-work.md): NF01–NF40 company/VAT/site/transfer law, actual local capacity/grants and fully funded noncash labor tax/Y without invented receipts.
 43. [Country source and delivery](C06/43-country-source-and-delivery.md): SD01–SD32 paired I05/U/source choices, same-person production-price-work/credit/FX consequences, paid delivery and rejected launch/source shortcuts.

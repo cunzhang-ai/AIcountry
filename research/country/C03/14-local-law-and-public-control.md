@@ -39,3 +39,9 @@ remain; this research procedure does not adopt itself.
 general plans/amendments to this elected route, applying decisions to existing
 qualified officers and actual legality/remedy to courts. No compliant-project
 Council favor, individual uncodified waiver or new sovereign region follows.
+
+**Local project ballot.** The proposed [local spending choice](../C14/03/03-local-project-ballot.md)
+allows residents to trigger an exact, preapproved project. Keep LR input
+and full council approval for the instrument before the poll. An elector
+can vote separately on the project and the council. Neither vote creates
+new tax powers or allows the executive to substitute another project.

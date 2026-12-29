@@ -27,6 +27,13 @@ home-loss or seizure operation names a lawful safe receiver, private-property sa
 review; if safe execution fails, preserve the judgment and report non-delivery rather than
 invent a debtors' police.
 
+Under the [interpersonal protection proposal](../10-interpersonal-violence-protection-and-fair-process.md)
+only sworn civilian police could use minimum physical contact for immediate
+separation at the scene or to execute a judge's specific exclusion after
+verified notice. Apply LF02–LF04 again at the moment of action. Stop when
+the authorized separation is complete. No compulsory transport, forced entry,
+custody or independent power to exclude someone from home follows.
+
 **LF07 — Assemblies and political equality.** Peaceful assembly, reporting, union activity,
 opposition and lawful civil disobedience remain protected against violence. A disputed or
 procedurally unlawful but nonviolent event does not by itself justify a weapon or indiscriminate

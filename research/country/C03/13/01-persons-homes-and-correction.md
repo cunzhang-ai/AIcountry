@@ -1,6 +1,6 @@
 # EL01–EL04: one person, the actual franchise and a usable correction
 
-*Part of [C03/13](../13-equal-franchise-and-usable-elections.md); design111 candidate.*
+*Edition 2 working proposal · [Equal franchise](../13-equal-franchise-and-usable-elections.md)*
 
 **EL01 — Specify the date without narrowing the person.** Preserve C02/MB:
 citizens including citizens abroad, and noncitizens with one continuous habitual
@@ -75,6 +75,32 @@ A timely eligibility dispute may use EL17's sealed conditional ballot; missing
 proof stays unresolved, not an AI guess or blanket rejection of other lawful votes.
 If remedy fails, expose the actual lost opportunity, source/capacity and claim;
 no term extension, constitutional shortcut or declaration of equality by deadline.
+
+### A shared error on the roll
+
+A credible indication of a common registration error triggers an immediate
+check by the [local career electoral officer](../09/01-mandate-and-career-functions.md).
+Preserve original intake, including rejected filings, and compare the affected
+decisions with independently held records. If the officer is implicated,
+the preassigned career alternate acts. The national secretariat alerts other
+offices using the same faulty rule. Limit the search to its actual scope.
+Apply [equal standing](../../C02/03-political-membership.md) to every side.
+
+Once the fault is verified, stop using that faulty reason. Correct each
+established entitlement, preserve the first filing time and send safe
+notice through a channel the person can use. Check acceptance at the
+registration, nomination and polling desks before each applicable deadline.
+Keep assistance available in person. No party receives a list of those
+affected. A mass challenge alone cannot suspend anyone's entry.
+
+Fund these checks from protected election operations alongside ordinary
+intake. Use [direct judicial review](../09/04-funding-finance-and-review.md)
+for delay or a contested correction. Earlier deadlines still govern.
+Keep [sealed timely ballots and result remedies](05-receipt-count-and-vacancies.md)
+for unresolved cases. Report safe totals for access restored, missed and
+still unknown. Reopen if selective searches, unsafe contact or delays
+deprive people of a real choice. Adopt only for future contests under
+[the existing transition rules](06-rivals-migration-and-reopening.md).
 
 **Design143 referendum scope.** This part's called-P anticipation is the ordinary
 Assembly/local election reference. A9/RR06 constitutional and TS final status

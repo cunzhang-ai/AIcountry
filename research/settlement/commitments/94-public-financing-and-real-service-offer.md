@@ -1,5 +1,7 @@
 # Count existing-service financing separately from new real production
 
+*Hours in this calculation are a comparison. For the current proposal use [agreed schedules and statutory protections](../../country/C05/10-work-rest-and-paid-capability.md).*
+
 Design181 · [WF65–WF68](../../country/C06/58/15-public-financing-and-real-service-offer.md)
 
 For the same actual nonmarket public episode, replacing a household fee raises

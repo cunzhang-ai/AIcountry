@@ -34,7 +34,7 @@ Actual uncertainty may be bounded rather than filled with invented records.
 
 **WF26 — Retain the selected country with the cost disagreement intact.**
 Keep service-first individual protection, practical human/AI-assisted access,
-TW36/32, earned Y, plural production and mixed sources. Strong retain/repair,
+negotiated hours, earned Y, plural production and mixed sources. Strong retain/repair,
 rights-preserving U+C2, longer-hours and direct/plural/mutual/regional provision
 remain materially different alternatives. U can reduce assessment dependence
 while costing more or displacing other uses; targeting can consume privacy,

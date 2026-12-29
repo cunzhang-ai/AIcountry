@@ -32,7 +32,40 @@ is no fictitious extra franchise, property-weighted poll or automatic consent.
 Public evidence/meaning and conflicting values remain visible, not settled by
 an AI's density/supply score. No compulsory shared household or relocation.
 
-**LU03 — A conforming project has an enforceable applying entitlement.** Under
+**LU03 — Divide an existing house without a planning application.**
+Where the only dwelling on a residential parcel is a lawful house, the
+holder of the right to alter it may divide it into two independent homes
+inside the existing building. Apply the [local autonomy guarantee](../../C04/01/04-protected-local-competence.md).
+A blanket one-household limit can exclude prospective neighbors who have no
+local vote. Where a funded local rule already gives equivalent freedom,
+keep it. Where the barrier persists, the national legislature must establish
+the shared rights or access need, show why narrower means fail and use the
+protected charter procedure if the local core would be impaired. Until
+valid adoption the proposed exception has no effect.
+
+Within that scope the national rule overrides local dwelling
+caps, minimum land per home and occupancy tests based on kinship or owner
+residence for that conversion. It requires no rezoning, planning application,
+planning fee, separate exemption certificate or neighbor vote. More generous
+local permissions remain available. Keep ordinary sharing and lodgers free
+of any new requirements.
+
+The two homes must each meet the applicable habitability, access, sanitation
+and safety standards. Keep [building checks](../../C08/22/10-built-and-industrial-duties.md),
+[service limits](02-capacity-conditions-and-costs.md), protected sites,
+required notices, title, collective rights and shared-building duties.
+The rule confers no right to subdivide land or alter common property.
+Assess any exterior work on its own terms. Count linked works together
+when testing risks and the two-home limit. A third home or extension
+goes through the ordinary rules for that work.
+
+A landlord cannot take back rooms, displace an occupant or reset a continuing
+rent by declaring a conversion. Preserve the [existing tenancy](../12/01-home-tenure-and-repair.md)
+and all applicable rights of return. A tenant may refuse an amendment.
+Any independent claim for possession still needs its own grounds and court
+order. The prospect of a second rent supplies no such ground.
+
+**Projects that still require permission.** Under
 operative exact rules, grant the planning component when its defined tests are
 met, with only LU07's lawful necessary conditions. A case officer has bounded
 qualified judgment about actual facts, not an extra undefined 'public interest'

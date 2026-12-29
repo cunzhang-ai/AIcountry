@@ -96,6 +96,11 @@ Assembly unless a legitimately founded elected regional authority has the
 defined competence. A transferred duty carries a lawful funding and claims
 transition; a boundary or funding change cannot erase pending local obligations.
 
+A law may permit a council to offer a [binding local project ballot](../country/C14/03/03-local-project-ballot.md)
+within its own voted discretionary budget. It must protect both outcomes,
+ordinary service, neutral administration, equal local voting and judicial
+review. No project vote may impose a tax or diminish a right.
+
 **A13 — Express change and continuing claims.** A framework statute may
 change a future service or institutional method by a prospective Assembly
 decision within constitutional rights. A material change states which people,

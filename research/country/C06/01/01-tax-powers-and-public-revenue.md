@@ -1,7 +1,34 @@
 # C06. Revenue and tax powers
 
-*Part of [C06 revenue and budget](../01-revenue-and-budget.md); design121
-organization preserves current scoped provisions, not new tax/source authority.*
+*Edition 2 proposal · [Revenue and budget](../01-revenue-and-budget.md)*
+
+## Who pays the next recurring increment
+
+Keep [existing lawful sources](../59/05-country-package-and-source-continuity.md)
+through the opening budget. If a lasting gap in essential provision survives
+lawful repair, propose a higher marginal rate on the portion of each person's
+combined taxable earnings, net business income and realized capital income
+above a high threshold. Count each receipt once. Protect the same portion
+below the threshold for everyone, irrespective of marriage or job type.
+Someone just above it pays the increment only on the excess. No existing
+liability below it changes through this measure.
+
+This asks more of people with greater means while keeping the cost of
+ordinary purchases down. A broad consumption increase could reach a wider
+base, including spending out of accumulated wealth. It also burdens people
+whose relief arrives late. The preferred choice risks volatile collections,
+delayed realizations and a heavy charge on a single exceptional gain.
+Show the effect on low regular incomes with one large receipt, and on
+workers if owners change wages or distributions. Reconsider the source
+if it cannot support the service in weaker years or a broader source
+with proven advance relief protects access at lower overall cost.
+
+The Assembly sets the threshold, rate and prospective start after comparing
+net collections, timing and household effects. Keep prior tax periods,
+credits, lawful losses, refunds and appeals intact. Earlier numerical
+packages remain comparisons. The choice supplies no opening revenue.
+
+## The longer-term mix
 
 The reference revenue architecture combines progressive **individual** taxation
 of labor and realized capital income; coordinated corporate-profit taxation;

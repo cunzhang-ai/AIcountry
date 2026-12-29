@@ -9,6 +9,9 @@ help, a finite reasoned disposition, usable notice and independent omission
 review under AP/B16. Completeness, referral or software queues do not restart
 the clock; silence grants neither approval nor final denial. Special/earlier
 rights and fair adverse reply retain their actual law.
+A public office seeking [repeat proof](../../country/C04/06/01-receipt-proof-and-public-responsibility.md)
+must justify the request. An ordinary review cannot itself terminate an
+ongoing award. Declining optional data sharing carries no adverse inference.
 Adverse decisions identify authority,
 facts, evidence, reasons, decision-maker and independent remedy. Urgent protection
 and basic-service duties begin when a competent receiving service learns of the need;

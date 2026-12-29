@@ -1,6 +1,6 @@
 # First mandate and first supply decisions
 
-*Design518 · Companion to the [first-round settlement](../../FIRST-ROUND-SETTLEMENT.md).*
+*Opening programme retained in the [Edition 2 proposal](../../COUNTRY-DESIGN.md). The [first-round settlement](../../FIRST-ROUND-SETTLEMENT.md) is an earlier comparison.*
 
 The proposal is a constitutional parliamentary democracy with funded local self-government and a service-first plural economy. Start by adapting an existing lawful polity. Review these decisions as a package and vote each instrument through its own competent route. Record any material commitment that survives a failed vote or delayed start.
 

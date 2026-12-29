@@ -10,7 +10,7 @@ each require separate evidence.
 | Basic personal security | Individual I05/SD05 need-based protection with universal essential services and earned rights is the continuing preference | Means/privacy/nonclaim dependence remains; rights-preserving U+C2 is a real alternative, no presumed destination; [SG](../../country/C05/15-service-first-personal-security.md) |
 | Income transitions | EB finite person-paid earnings smoothing alongside basic support, wages/credits and retirement | Insider/history/asset/privacy and source costs remain; I05/WL-only, employer retention or real paid work/learning can win; [EB](../../country/C05/16-portable-earnings-and-work-transition.md) |
 | Work and ownership | Plural enterprise, actual bargaining/exit, worker/user voice and defined labor protections | More ownership/public regulation can improve independence or concentrate power; [economy/work](../../country/C05-economy-and-work.md) |
-| Usable time | Retain TW36/32, rest and learning, with [actual released time and protected pay](../../country/C05/10/06-usable-time-and-pay-at-commencement.md) and paid continuing cover | Gains, new care/service demand and private work compete for real time/source; different hours remain a genuine rival, not a covert cut; [joint time/source](../../country/C06/58/11-paid-time-joint-capacity-and-net-source.md) |
+| Usable time | Protect negotiated hours, rest and learning, with [actual released time and protected pay](../../country/C05/10/06-usable-time-and-pay-at-commencement.md) and paid continuing cover | Gains, new care/service demand and private work compete for real time/source; different hours remain a genuine rival, not a covert cut; [joint time/source](../../country/C06/58/11-paid-time-joint-capacity-and-net-source.md) |
 | Clinical and personal support | NCS public responsibility/clinical judgment and usable patient choice, distinct voluntary care/assistance and legal agency | Ratios/nominal budgets do not prove qualified receiving; direct/plural/common delivery must carry own costs/capture; [services](../../country/C07-social-floor.md) |
 | Childhood care | Optional work-independent S10, NC stable small groups/actual competent presence; additional/holiday/school-age needs remain |178 full-normal-offer exposure is no actual uptake, roster, hiring increment or price; [NC](../../country/C07/20-early-care-relationships-and-staffing.md), [resource scope](../../settlement/early-care-capacity/README.md) |
 | Learning across life | [ED foundational learning](../../country/C07/21-public-learning-and-school-power.md) includes actual teaching and outside review through interruptions. AL adds continuing access and supported academic/worker/learner control | Actual instruction/qualification/support/independent receiving and price remain; employer-only and other models have different freedom/source; [AL](../../country/C07/22-lifelong-learning-and-renewal.md) |
@@ -25,7 +25,7 @@ previously generic promise:52 arrival person-weeks with personal reserved shares
 six temporary weeks/26week episode, two loss-transition weeks,100%-to-W actual
 loss replacement, public source and protected return. Sole/plural carers and
 self-employed/short-service workers retain actual access. Medical recovery,
-S/NC/AS, actual salary, EB/I05/Y and both TW stages remain distinct. More public
+S/NC/AS, actual salary, EB/I05/Y and agreed hours remain distinct. More public
 care/less leave and stronger retain/repair remain genuine rivals; qualified
 cover/price/source and actual affected choice remain absent.
 
