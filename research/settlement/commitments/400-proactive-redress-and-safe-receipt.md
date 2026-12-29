@@ -1,4 +1,4 @@
-# Design487 continuing commitments
+# Proactive redress and safe receipt
 
 [Restore established claims without a new application](../proactive-redress-and-safe-receipt/01-repair-without-a-new-application.md).
 Keep authorized receipt, disputed cases, safe contact and independent

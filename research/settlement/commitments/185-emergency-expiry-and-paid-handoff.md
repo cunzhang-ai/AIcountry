@@ -1,4 +1,4 @@
-# Commitment extension 185. Emergency expiry and paid handoff
+# Emergency expiry and paid handoff
 
 [RX17–RX21](../../country/C10/01/05-expiry-and-paid-handoff.md) keeps expiry, the
 ordinary successor, accrued claims and independent review distinct.

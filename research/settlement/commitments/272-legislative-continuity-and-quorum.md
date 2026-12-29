@@ -1,4 +1,4 @@
-# Design359. Fund an alternate sitting, scrutiny and continuing payments
+# Fund an alternate sitting, scrutiny and continuing payments
 
 [LCQ01–LCQ06](../../country/C03/05/01-legislative-continuity-and-quorum.md)
 requires accessible alternate sites, actual presiders, paid evidence custody,

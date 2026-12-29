@@ -1,4 +1,4 @@
-# Commitment extension 146. Contestable list nominations
+# Contestable list nominations
 
 [NM01–NM12](../../country/C03/23-contestable-list-nominations.md) assigns the selectors' choice, paid
 neutral receipt, protected original custody and actual execution.

@@ -1,4 +1,4 @@
-# Commitment extension 151. Scoped credentials and public access
+# Scoped credentials and public access
 
 [CRD01–CRD12](../../country/C11/13-scoped-credentials-and-public-access.md) assigns scoped acceptance, actual
 independent proof and recovery. Keep source facts, service decisions,

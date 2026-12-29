@@ -1,4 +1,4 @@
-# Design395 commitment. Fund timely qualified communication and delivered correction
+# Fund timely qualified communication and delivered correction
 
 [DP70–DP77](../../country/C11/09/15-assisted-communication-and-public-receipt.md)
 requires funded ordinary and independent support, original receipt,

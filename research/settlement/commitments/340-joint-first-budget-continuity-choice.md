@@ -1,4 +1,4 @@
-# Design427 commitment. Make the first protected package jointly operable
+# Make the first protected package jointly operable
 
 [T43–T48](../../country/C14/06/12-joint-first-budget-continuity-choice.md)
 requires one dated resource account, distinct lawful payers, a complete

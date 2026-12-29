@@ -1,4 +1,4 @@
-# Commitment extension 192. Prevention across public budgets
+# Prevention across public budgets
 
 [FB31–FB35](../../country/C06/62/06-prevention-across-public-budgets.md) connects a shared service offer to dated
 elected contributions and maintains distinct duties and remedies.

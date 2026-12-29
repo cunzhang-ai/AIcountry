@@ -1,4 +1,4 @@
-# Commitment extension 169. Essential-service exit and recovery
+# Essential-service exit and recovery
 
 [SC33–SC37](../../country/C04/05/09-essential-service-exit-and-recovery.md)
 carries exclusive release, due claims, lawful worker and provider

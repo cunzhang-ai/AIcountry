@@ -1,4 +1,4 @@
-# Commitment extension 204. Joint AI purchasing and public fallback
+# Joint AI purchasing and public fallback
 
 [DP48–DP52](../../country/C11/09/11-joint-ai-purchasing-and-public-fallback.md)
 matches material shared purchases to actually independent service,

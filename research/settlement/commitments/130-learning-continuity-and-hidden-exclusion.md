@@ -1,4 +1,4 @@
-# Commitment extension 130. Learning continuity and hidden exclusion
+# Learning continuity and hidden exclusion
 
 [ED21–ED28](../../country/C07/21-public-learning-and-school-power.md)
 gives learners a direct route to help, preserves original dates and

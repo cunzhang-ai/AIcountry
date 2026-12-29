@@ -1,4 +1,4 @@
-# Design320. Ecological loss and verified replacement
+# Ecological loss and verified replacement
 
 [ER01–ER05](../../country/C09/04/01-ecological-loss-and-replacement.md)
 requires additional secured function in the relevant scope and window

@@ -1,4 +1,4 @@
-# Design464 continuing commitments
+# Budget renewal and local continuity
 
 [BLC06–BLC10](../../country/C06/66/01-budget-renewal-and-local-continuity.md)
 carry original claims, protected independent execution and distinct

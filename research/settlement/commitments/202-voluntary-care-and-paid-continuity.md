@@ -1,4 +1,4 @@
-# Commitment extension 202. Voluntary care and paid continuity
+# Voluntary care and paid continuity
 
 [HS14–HS18](../../country/C07/25/04-voluntary-care-and-paid-continuity.md)
 keeps care need, separate consent and timely receiving on the original

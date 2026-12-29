@@ -1,4 +1,4 @@
-# Design312. Democratic joint-service authority
+# Democratic joint-service authority
 
 [JS01–JS05](../../country/C04/01/01-democratic-joint-service-authority.md)
 requires the same exact lawful compact, recorded council approvals,

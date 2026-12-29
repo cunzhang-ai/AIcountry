@@ -1,4 +1,4 @@
-# Design468 continuing commitments
+# Democratic safeguards in a shared budget
 
 [RR18–RR21](../../country/C14/08/05-democratic-safeguards-in-a-shared-budget.md)
 carry protected opposition, ordinary court work, effective execution and

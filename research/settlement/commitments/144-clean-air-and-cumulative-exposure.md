@@ -1,4 +1,4 @@
-# Commitment extension 144. Clean air and cumulative exposure
+# Clean air and cumulative exposure
 
 [AQ01–AQ10](../../country/C09/24-clean-air-and-cumulative-exposure.md) joins national standards, affected
 places, accountable source controls and funded protection.

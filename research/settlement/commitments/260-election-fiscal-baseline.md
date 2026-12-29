@@ -1,4 +1,4 @@
-# Design347. Fund independent fiscal evidence through a change of government
+# Fund independent fiscal evidence through a change of government
 
 [HT18–HT23](../../country/C03/19/05-election-fiscal-baseline-and-first-week.md)
 pays analysts, secure evidence access, usable publication and actual

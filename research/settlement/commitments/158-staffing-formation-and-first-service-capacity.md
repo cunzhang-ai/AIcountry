@@ -1,4 +1,4 @@
-# Commitment extension 158. Staffing formation and first service capacity
+# Staffing formation and first service capacity
 
 [WF85–WF89](../../country/C06/58/20-staffing-formation-and-first-service-capacity.md)
 requires comparison of retention, transfer and paid training on common

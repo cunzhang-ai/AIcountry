@@ -1,4 +1,4 @@
-# Design342. Fund the search, decision and actual receipt of redress
+# Fund the search, decision and actual receipt of redress
 
 [LX11–LX16](../../country/C11/12/04-proactive-redress-and-missing-cases.md)
 assigns the ordinary programme, executing payer and independent review.

@@ -1,4 +1,4 @@
-# Design369 commitment. Pay for the people who can carry the next duty
+# Pay for the people who can carry the next duty
 
 [HC05–HC10](../../country/C11/05/01-ai-and-succession-of-public-competence.md)
 requires the operator and lawful budget owner to show qualified decision,

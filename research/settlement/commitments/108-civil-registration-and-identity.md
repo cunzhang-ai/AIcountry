@@ -1,4 +1,4 @@
-# Commitment 108. Give the person usable civil proof and a real correction
+# Give the person usable civil proof and a real correction
 
 [VR01–VR12](../../country/C08/29-civil-registration-and-identity.md)
 assigns accountable registry intake, qualified event evidence, free proof

@@ -1,4 +1,4 @@
-# Design319. Resident franchise and secure status
+# Resident franchise and secure status
 
 [RFV01–RFV05](../../country/C02/03/01-resident-franchise-and-secure-status.md)
 changes the prospective national electoral period, keeping legal

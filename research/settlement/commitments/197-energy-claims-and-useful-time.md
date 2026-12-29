@@ -1,4 +1,4 @@
-# Commitment extension 197. Energy claims and useful-time protection
+# Energy claims and useful-time protection
 
 [MS22–MS26](../../country/C06/61/06-energy-claims-and-useful-time.md) separates the earliest bill and
 safety needs from public settlement and funds usable local protection.

@@ -1,4 +1,4 @@
-# Commitment extension 128. Court capacity and timely remedy
+# Court capacity and timely remedy
 
 [OJ41–OJ48](../../country/C08/25-ordinary-justice-and-public-prosecution.md)
 assigns comparable case flow, original dates, paid joint capacity and

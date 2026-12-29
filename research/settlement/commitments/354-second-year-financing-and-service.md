@@ -1,4 +1,4 @@
-# Design441 commitment. Price renewal through repayment
+# Price renewal through repayment
 
 [T91–T94](../../country/C14/06/20-second-year-financing-and-service.md)
 checks the early service window and the next lawful cash balance.

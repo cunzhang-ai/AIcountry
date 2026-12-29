@@ -1,4 +1,4 @@
-# Design476 continuing commitments
+# Portable services and host capacity
 
 Carry accepted local and cross-local services on their original dates
 and sources. [Portable receiving](../portable-services-and-host-capacity/01-pay-for-receiving-before-visits.md)

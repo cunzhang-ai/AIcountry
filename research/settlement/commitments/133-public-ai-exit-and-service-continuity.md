@@ -1,4 +1,4 @@
-# Commitment extension 133. Public AI exit and service continuity
+# Public AI exit and service continuity
 
 [DP25–DP32](../../country/C11/09-public-digital-operation-and-continuity.md)
 requires a defined service, paid and testable supplier exit, lawful

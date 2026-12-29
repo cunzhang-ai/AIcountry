@@ -1,4 +1,4 @@
-# Design387 commitment. Fund inspectable paid distribution and actual correction
+# Fund inspectable paid distribution and actual correction
 
 [PC25–PC31](../../country/C03/12/06-political-advertising-and-private-choice.md)
 requires safe version and delivery records, independent source access,

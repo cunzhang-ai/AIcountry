@@ -1,4 +1,4 @@
-# Commitment 105. Fund the common early-care floor where it is due
+# Fund the common early-care floor where it is due
 
 [FC01–FC08](../../country/C07/23-funded-local-early-care.md) assigns the
 ordinary care duty to local authorities and the assessed finance gap and

@@ -1,4 +1,4 @@
-# Design482 continuing commitments
+# Monetary commencement
 
 Preserve wages, deposits, debt, assistive access and original remedies
 through [each monetary arrangement](../monetary-commencement/01-one-budget-three-currency-arrangements.md).

@@ -1,4 +1,4 @@
-# Commitment extension 149. Technology transition and shared gains
+# Technology transition and shared gains
 
 [AT01–AT12](../../country/C05/18-technology-transition-and-shared-gains.md) assigns trigger receipt, a timed
 elected disposition and actual continuity. Keep dated Treasury

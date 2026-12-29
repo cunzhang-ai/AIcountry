@@ -1,4 +1,4 @@
-# Design408 commitment. Pay for independent public decisions and usable correction
+# Pay for independent public decisions and usable correction
 
 [ASI01–ASI08](../../country/C11/09/16-public-scoring-and-purpose-limits.md)
 requires a lawful receiving purpose, independent evidence and separate

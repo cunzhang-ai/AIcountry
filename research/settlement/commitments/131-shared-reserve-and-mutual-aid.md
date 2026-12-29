@@ -1,4 +1,4 @@
-# Commitment extension 131. Shared reserves and mutual aid
+# Shared reserves and mutual aid
 
 [RC21–RC28](../../country/C10/13-civil-rescue-and-incident-command.md)
 requires a funded and tested shared path with protected donor duties,

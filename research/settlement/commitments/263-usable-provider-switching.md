@@ -1,4 +1,4 @@
-# Design350. Pay for actual transfer, verification and lawful fallback
+# Pay for actual transfer, verification and lawful fallback
 
 [MP21–MP26](../../country/C05/11/10-usable-switching-and-continuity.md)
 requires funded safe transfer, independent review and separate

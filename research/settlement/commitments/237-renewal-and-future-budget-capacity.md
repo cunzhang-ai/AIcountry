@@ -1,4 +1,4 @@
-# Design324. Renewal and future budget capacity
+# Renewal and future budget capacity
 
 [IV28–IV32](../../country/C06/63/07-renewal-and-future-budget-capacity.md)
 carries protected windows and signed obligations across budgets. Before

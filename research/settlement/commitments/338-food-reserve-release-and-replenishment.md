@@ -1,4 +1,4 @@
-# Design425 commitment. Count safe food that actually reaches people
+# Count safe food that actually reaches people
 
 [FM06–FM11](../../country/C09/09/02-food-reserve-release-and-replenishment.md)
 requires dated usable stock, a funded and accepted release, an

@@ -1,4 +1,4 @@
-# Design490 continuing commitments
+# Standing care workforce
 
 [Count current and new care together](../standing-care-workforce/01-pay-for-net-new-care-capacity.md).
 Preserve worker mobility, paid teaching, clinical scope, resident

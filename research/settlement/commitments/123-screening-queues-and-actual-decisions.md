@@ -1,4 +1,4 @@
-# Commitment extension 123. Public screening and queues
+# Public screening and queues
 
 Design210 extends the public operation and knowledge functions through
 [DP17–DP24](../../country/C11/09/05-screening-queues-and-actual-decisions.md).

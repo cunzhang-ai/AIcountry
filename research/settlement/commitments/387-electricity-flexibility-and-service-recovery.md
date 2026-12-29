@@ -1,4 +1,4 @@
-# Design474 continuing commitments
+# Electricity flexibility and service recovery
 
 Preserve [protected heat, pending work and gross due payments](../electricity-flexibility-and-service-recovery/01-a-cheaper-hour-and-a-busier-connection.md)
 through an interrupted optional task. Keep independently

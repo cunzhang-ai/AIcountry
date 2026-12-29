@@ -1,4 +1,4 @@
-# Knowledge rights and usable discovery: commitments added by design 95
+# Knowledge rights and usable discovery
 
 Companion to the [inventory](README.md); research mapping, not appropriation
 

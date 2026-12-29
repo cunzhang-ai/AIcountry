@@ -1,4 +1,4 @@
-# Design372 commitment. Pay for complete local protection on the due dates
+# Pay for complete local protection on the due dates
 
 [MF25–MF30](../../country/C04/08/06-local-fiscal-shocks-and-service-reserves.md)
 requires a voted source, cutoff, independent priority, paid qualified

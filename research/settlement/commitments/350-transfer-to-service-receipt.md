@@ -1,4 +1,4 @@
-# Design437 commitment. Follow material transfers to actual receipt
+# Follow material transfers to actual receipt
 
 [T67–T72](../../country/C14/06/16-transfer-to-service-receipt.md)
 requires evidence of scheduled settlement, usable cash, recipient

@@ -1,4 +1,4 @@
-# Design348. Fund meaningful choice and independent correction
+# Fund meaningful choice and independent correction
 
 [DP58–DP63](../../country/C11/09/13-meaningful-choice-and-valid-assent.md)
 requires paid alternative access, valid choice evidence and independent

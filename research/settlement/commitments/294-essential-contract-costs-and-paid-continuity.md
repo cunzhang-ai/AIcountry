@@ -1,4 +1,4 @@
-# Design381 commitment. Price the common risk before releasing the margin
+# Price the common risk before releasing the margin
 
 [SC44–SC49](../../country/C04/05/11-essential-contract-costs-and-paid-continuity.md)
 requires independent evidence, originally disclosed component terms,

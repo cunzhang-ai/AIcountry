@@ -1,4 +1,4 @@
-# Design484 continuing commitments
+# Persistent essential prices
 
 During a [transition from temporary relief](../persistent-essential-prices/01-protecting-the-basket-after-payments-recover.md),
 keep the lawful income update, personal choice, separately due

@@ -1,4 +1,4 @@
-# Design357. Fund an affected-area decision and its continuing duties
+# Fund an affected-area decision and its continuing duties
 
 [CLX01–CLX06](../../country/C04/01/02-cross-local-effects-and-residual-decisions.md)
 prices assisted first receipt, shared evidence, local participation, timely

@@ -1,4 +1,4 @@
-# Design314. Discovering public AI reliance
+# Discovering public AI reliance
 
 [DP53–DP57](../../country/C11/09/12-discover-and-correct-public-reliance.md)
 checks material effects against the recorded scope and existing lawful

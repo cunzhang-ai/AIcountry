@@ -5,7 +5,7 @@ this is not a prerequisite for reporting a problem. Unknown is a valid answer.
 
 ## Identity and requested decision
 
-- Record/revision, predecessor, authors/assistance, controllers, sponsors and interests:
+- Proposal, baseline link, authors or AI assistance, controllers, sponsors and interests:
 - Actual baseline, context, affected people, period, units and applicable procedure:
 - Decision requested now; who can make it; actual authority or missing authority:
 

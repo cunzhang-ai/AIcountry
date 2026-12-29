@@ -1,4 +1,4 @@
-# Commitment extension 143. Public rules and verifiable implementation
+# Public rules and verifiable implementation
 
 [LX01–LX10](../../country/C11/12-public-rules-and-verifiable-implementation.md) joins operative legal text, covered
 facts, independently tested implementations and executed repair.

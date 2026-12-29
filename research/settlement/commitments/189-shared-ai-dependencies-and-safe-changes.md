@@ -1,4 +1,4 @@
-# Commitment extension 189. Shared software and AI changes
+# Shared software and AI changes
 
 [DP38–DP42](../../country/C11/09/09-shared-dependencies-and-safe-changes.md) preserves an independent
 service route under common release and recovery loss. Keep

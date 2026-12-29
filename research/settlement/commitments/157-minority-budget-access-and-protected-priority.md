@@ -1,4 +1,4 @@
-# Commitment extension 157. Minority budget access and protected priority
+# Minority budget access and protected priority
 
 [BCV06–BCV10](../../country/C06/60/06-minority-access-and-floor-recovery.md)
 adds one possible priority vote for a timely exact alternative below the

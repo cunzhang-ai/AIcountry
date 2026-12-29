@@ -1,4 +1,4 @@
-# Commitment extension 125. Whole-budget continuity
+# Whole-budget continuity
 
 Design212 adds [FB13–FB20](../../country/C06/62-lasting-services-and-fiscal-shocks.md).
 Separate the legal and voted path from maintaining real services in a

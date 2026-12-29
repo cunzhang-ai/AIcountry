@@ -1,4 +1,4 @@
-# Design367. Finance the first independent act and the next protected receipt
+# Finance the first independent act and the next protected receipt
 
 [JC33–JC38](../../country/C06/65/08-joint-restoration-and-independent-start.md)
 counts starting capacity, ordinary service, independent review and the next

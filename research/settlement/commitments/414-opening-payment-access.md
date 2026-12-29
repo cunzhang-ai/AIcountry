@@ -1,4 +1,4 @@
-# Design501 continuing commitments
+# Opening payment access
 
 [Opening payment access](../opening-payment-access/01-fund-receipt-before-changing-currency.md).
 Preserve original wages, client assets, insured claims, public debt

@@ -1,4 +1,4 @@
-# Design308. Comparative budget priority and separate enactment
+# Comparative budget priority and separate enactment
 
 [BCV11–BCV15](../../country/C06/60/08-majority-comparison-and-final-budget.md)
 uses recorded individual comparative preferences and the full-seat

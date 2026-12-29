@@ -1,4 +1,4 @@
-# Design358. Pay for source access, judgment and timely alternatives
+# Pay for source access, judgment and timely alternatives
 
 [DP64–DP69](../../country/C11/09/14-independent-judgment-before-adverse-action.md)
 joins original evidence, qualified first consideration, verification of material

@@ -1,4 +1,4 @@
-# Design311. Recurring places and portable support
+# Recurring places and portable support
 
 [XR11–XR15](../../country/C04/09/03-recurring-places-and-portable-support.md)
 preserves the active award and original obligations while public

@@ -1,4 +1,4 @@
-# Commitment extension 211. Public investment and realized technology returns
+# Public investment and realized technology returns
 
 [AT13–AT17](../../country/C05/18/04-public-investment-and-realized-technology-returns.md)
 separates gross public investment, accepted service, protected

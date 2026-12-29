@@ -27,7 +27,7 @@ A consequential qualification needs fresh review sufficient for its stated claim
 unexamined potentially defeating objections require narrower qualification,
 additional bounded work, deferral or an expressly reasoned provisional selection,
 never a claim of resolved objection. Preserve dissent, explanations and reopening.
-This is a proposed scoped research-method clarification with an exact [predecessor](https://github.com/cunzhang-ai/AIcountry/blob/edition-1/research/2026-10-democratic-repair-and-finite-attention/predecessor-design-82/method/03-consistency-and-learning.md).
+This clarification applies to research.
 It does not adopt national FA as a project gate, waive independently required
 review, change publication permissions or let a procedure approve itself.
 Actual legal claims and mandatory hearings retain their own due consideration
@@ -101,8 +101,8 @@ records remain authoritative evidence of what their authors claimed at the time;
 this guide is a current working synthesis, not a retroactive correction of their
 status. Its selection does not adopt a community procedure or change national law.
 
-Future edits to this entry point preserve its previous snapshot, identify changed
-meaning and reasons, and link actual evaluation and unresolved questions. An amended
+Use the existing Git commit as the baseline. Explain changed meaning, reasons,
+evaluation and unresolved questions in the pull request. An amended
 research method may help compare models; it must also permit its current preferred
 model to lose. Keep the mission, empirical claims and institutional preferences
 separately reviewable.

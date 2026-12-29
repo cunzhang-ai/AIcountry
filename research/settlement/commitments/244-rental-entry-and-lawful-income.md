@@ -1,4 +1,4 @@
-# Design331. Rental entry and lawful income
+# Rental entry and lawful income
 
 [RT21–RT25](../../country/C09/18/05-rental-entry-and-lawful-income.md)
 funds timely proof, inspection, payment and independent correction.

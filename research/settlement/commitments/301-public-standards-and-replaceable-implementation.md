@@ -1,4 +1,4 @@
-# Design388 commitment. Fund the interface, independent receiving and the transition
+# Fund the interface, independent receiving and the transition
 
 [LX17–LX23](../../country/C11/12/05-public-standards-and-replaceable-implementation.md)
 requires lawful exact versions, dated overlap, preserved originals,

@@ -1,4 +1,4 @@
-# Commitment extension 210. Parallel local trials and shared obligations
+# Parallel local trials and shared obligations
 
 [LT01–LT05](../../country/C14/03/01-parallel-local-trials-and-shared-obligations.md)
 retains independent choices, exact authority and a shared resource limit

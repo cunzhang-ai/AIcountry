@@ -1,4 +1,4 @@
-# Design466 continuing commitments
+# National continuity and material capacity
 
 [T125–T128](../../country/C14/06/28-national-continuity-and-material-capacity.md)
 preserves prior duties, independent access and actual service dates

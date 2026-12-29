@@ -1,4 +1,4 @@
-# 217. Earnings records and portable correction
+# Earnings records and portable correction
 
 | Owner | Bounded obligation | Acceptance and failure |
 | --- | --- | --- |

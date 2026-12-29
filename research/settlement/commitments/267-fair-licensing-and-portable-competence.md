@@ -1,4 +1,4 @@
-# Design354. Pay for open entry and safe recognition
+# Pay for open entry and safe recognition
 
 [PQ01–PQ06](../../country/C08/32-fair-licensing-and-portable-competence.md)
 assigns separately funded rule appraisal, qualified case assessment, independent

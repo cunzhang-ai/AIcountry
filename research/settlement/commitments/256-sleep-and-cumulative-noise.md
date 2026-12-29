@@ -1,4 +1,4 @@
-# Design343. Fund environmental noise correction and independent verification
+# Fund environmental noise correction and independent verification
 
 [NSE01–NSE06](../../country/C09/28-sleep-and-cumulative-noise.md)
 pays for attributable source changes, shared environmental duties and

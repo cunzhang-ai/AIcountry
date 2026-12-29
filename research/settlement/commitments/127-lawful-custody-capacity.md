@@ -1,4 +1,4 @@
-# Commitment extension 127. Lawful custody capacity
+# Lawful custody capacity
 
 [PO25–PO32](../../country/C08/27-civilian-enforcement-and-public-control.md)
 reconciles general justice policy, occupied places, paid compatible

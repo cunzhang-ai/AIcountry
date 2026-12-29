@@ -1,4 +1,4 @@
-# Design486 continuing commitments
+# Shared fiscal error and remedy
 
 [Carry one correction to each affected duty](../shared-fiscal-error-and-remedy/01-one-error-three-deadlines.md).
 Keep independent review, private evidence, original dates, lawful

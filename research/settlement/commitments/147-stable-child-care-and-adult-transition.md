@@ -1,4 +1,4 @@
-# Commitment extension 147. Stable child care and adult transition
+# Stable child care and adult transition
 
 [YC01–YC12](../../country/C07/27-stable-child-care-and-adult-transition.md) assigns accepted placements, paid
 reserve, cross-local duties and voluntary adult transition. Keep

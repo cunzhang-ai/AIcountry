@@ -1,4 +1,4 @@
-# Design495 continuing commitments
+# Opening resilience and public choice
 
 [Opening resilience and public choice](../opening-resilience-and-public-choice/01-govern-and-deliver-without-the-common-channel.md)
 keeps original care, receipt, opposition, adjudication and handover

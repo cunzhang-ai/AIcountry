@@ -1,4 +1,4 @@
-# 220. Copenhagen emergency funding and usable restoration
+# Copenhagen emergency funding and usable restoration
 
 | Owner | Continuing or new duty | Acceptance or failure |
 | --- | --- | --- |

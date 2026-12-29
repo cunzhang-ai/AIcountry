@@ -1,4 +1,4 @@
-# Commitment extension 195. Affordable housing and reimbursement exposure
+# Affordable housing and reimbursement exposure
 
 [HL13–HL17](../../country/C09/25/04-affordable-receiving-and-refund-exposure.md) preserves first safe receiving and
 continuing tenure while qualifying the next matched cohort and

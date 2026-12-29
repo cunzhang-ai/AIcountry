@@ -1,4 +1,4 @@
-# Commitment extension 170. Fiscal adjustment and paid rights
+# Fiscal adjustment and paid rights
 
 [FB21–FB25](../../country/C06/62/04-fiscal-adjustment-and-authorized-execution.md)
 preserves standing rights and enabling work under a lawful adjustment.

@@ -1,4 +1,4 @@
-# Design477 continuing commitments
+# Supplier finance and ordinary repair
 
 Keep the [working cash and standing care schedules](../earlier-public-project-commitments/01-signed-offers-and-one-credit-line.md)
 with original dates, payers, lawful sector supervision and

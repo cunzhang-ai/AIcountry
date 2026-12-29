@@ -1,4 +1,4 @@
-# Design309. Conditional budget and fallback
+# Conditional budget and fallback
 
 The [budget rules](../../country/C06/60/09-conditional-budgets-and-protected-fallback.md)
 carry separate competent decisions into the exact final schedule.

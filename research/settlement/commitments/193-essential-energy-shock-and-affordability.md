@@ -1,4 +1,4 @@
-# Commitment extension 193. Essential energy shock and affordability
+# Essential energy shock and affordability
 
 [MS17–MS21](../../country/C06/61/05-essential-energy-shock-and-affordability.md) connects physical energy, a dated
 household bridge and existing essential duties in one elected choice.

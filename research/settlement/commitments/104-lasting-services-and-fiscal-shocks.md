@@ -1,4 +1,4 @@
-# Commitment 104. Fund continuing obligations across fiscal conditions
+# Fund continuing obligations across fiscal conditions
 
 Design191 selects [FB01–FB08](../../country/C06/62-lasting-services-and-fiscal-shocks.md).
 Its ordinary four-year path includes post-horizon commitments, weaker

@@ -1,4 +1,4 @@
-# Design330. Household arrears and essential continuity
+# Household arrears and essential continuity
 
 [HL18–HL22](../../country/C09/25/05-household-arrears-and-essential-continuity.md)
 reconciles current rent and utilities, old arrears, available cash and

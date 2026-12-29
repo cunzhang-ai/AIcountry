@@ -1,4 +1,4 @@
-# Commitment extension 191. Resident deliberation and elected response
+# Resident deliberation and elected response
 
 [RD01–RD05](../../country/C03/24-resident-deliberation-and-elected-response.md) joins actual resident access and a protected
 elected disposition to continuing deadlines, appropriations and delivery.

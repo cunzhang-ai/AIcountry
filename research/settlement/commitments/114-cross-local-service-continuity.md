@@ -1,4 +1,4 @@
-# Commitment 114. Keep duties through a domestic move
+# Keep duties through a domestic move
 
 [XR01–XR10](../../country/C04/09-cross-local-service-continuity.md)
 separates lawful origin responsibility, host interim action, accepted

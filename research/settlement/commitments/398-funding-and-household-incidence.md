@@ -1,4 +1,4 @@
-# Design485 continuing commitments
+# Funding and household incidence
 
 [Compare source and benefit together](../funding-and-household-incidence/01-when-the-source-undoes-the-benefit.md)
 without counting cash or burdens twice. Preserve original benefit claims,

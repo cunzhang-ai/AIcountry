@@ -1,4 +1,4 @@
-# Commitment 121. Protect continuing local duties when finance fails
+# Protect continuing local duties when finance fails
 
 [LD01–LD08](../../country/C04/10-local-fiscal-recovery-and-debt.md)
 assigns a dated source and service account, ongoing payments, elected

@@ -1,4 +1,4 @@
-# Design322. Public record loss and essential rights
+# Public record loss and essential rights
 
 [RLW01–RLW05](../../country/C04/06/04-public-record-loss-and-rights.md)
 protects a credible procedural date subject to rebuttal and a lawful

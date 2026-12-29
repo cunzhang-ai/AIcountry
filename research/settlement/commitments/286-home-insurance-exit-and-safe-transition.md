@@ -1,4 +1,4 @@
-# Design373 commitment. Qualify coverage, safe housing and loss finance separately
+# Qualify coverage, safe housing and loss finance separately
 
 [FR20–FR25](../../country/C09/07/05-home-insurance-exit-and-safe-transition.md)
 requires a dated notice, actual cover, deductible and funded protection,

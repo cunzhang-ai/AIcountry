@@ -1,4 +1,4 @@
-# Design461 continuing commitments
+# Cross-sector obligation ownership
 
 [AP24–AP28](../../country/C04/06/10-cross-sector-obligation-ownership.md)
 carry original intake, lawful service and binding claims while

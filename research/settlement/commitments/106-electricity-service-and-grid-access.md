@@ -1,4 +1,4 @@
-# Commitment 106. Keep an electricity promise through physical or seller failure
+# Keep an electricity promise through physical or seller failure
 
 [EG01–EG12](../../country/C09/19-electricity-service-and-grid-access.md) joins
 public dispatch, authorized distribution, plural sellers and independently

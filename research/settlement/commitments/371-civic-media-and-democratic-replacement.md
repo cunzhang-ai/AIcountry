@@ -1,4 +1,4 @@
-# Design458 continuing commitments
+# Civic media and democratic replacement
 
 [CM01–CM05](../../country/C12/05-civic-media-and-democratic-replacement.md)
 preserves original civic receipts, valid designations, authorship,

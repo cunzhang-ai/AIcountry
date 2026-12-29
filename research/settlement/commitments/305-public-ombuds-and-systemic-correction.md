@@ -1,4 +1,4 @@
-# Design392 commitment. Keep independent inquiry and due individual remedies funded
+# Keep independent inquiry and due individual remedies funded
 
 [OM01–OM12](../../country/C04/13-public-ombuds-and-systemic-correction.md)
 requires paid independent intake, investigation, protected evidence,

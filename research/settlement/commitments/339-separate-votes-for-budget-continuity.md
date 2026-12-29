@@ -1,4 +1,4 @@
-# Design426 commitment. Vote separately on a funded continuity need
+# Vote separately on a funded continuity need
 
 [BCV21–BCV26](../../country/C06/60/12-separate-votes-for-budget-continuity.md)
 requires an exact elected decision, stated scope and expiry, and

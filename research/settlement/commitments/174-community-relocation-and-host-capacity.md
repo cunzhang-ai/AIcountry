@@ -1,4 +1,4 @@
-# Commitment extension 174. Community relocation and host capacity
+# Community relocation and host capacity
 
 [FR09–FR13](../../country/C09/07/03-community-relocation-and-host-capacity.md) separates shared site and facility
 commitments from each housing choice. Preserve old dates, paid host

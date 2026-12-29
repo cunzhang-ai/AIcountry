@@ -1,4 +1,4 @@
-# Design508 continuing commitments
+# Territorial competence
 
 [Protected local competence](../../country/C04/01/04-protected-local-competence.md).
 Carry lawful local methods, existing due transfers, claims, service

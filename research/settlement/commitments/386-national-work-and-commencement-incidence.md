@@ -1,4 +1,4 @@
-# Design473 continuing commitments
+# National work and commencement incidence
 
 Carry the [public payers, work and service clocks](../matched-national-work/03-who-pays-for-the-shorter-week.md)
 through each proposed national labour standard. Price the second

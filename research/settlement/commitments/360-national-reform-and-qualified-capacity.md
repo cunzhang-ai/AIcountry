@@ -1,4 +1,4 @@
-# Design447 commitment. Keep the earlier and later routes payable
+# Keep the earlier and later routes payable
 
 [T100–T104](../../country/C14/06/22-national-reform-and-qualified-capacity.md)
 carries prior duties, dated payments, protected review and source work

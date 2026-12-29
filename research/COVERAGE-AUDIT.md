@@ -21,10 +21,8 @@ hide a failed handoff.
 
 Each function has one finding in the linked file. The [integrated country
 design](COUNTRY-DESIGN.md) and [C01–C14 chapters](country/README.md) own the
-proposed institutions; this audit only checks coverage. The [design
-history](https://github.com/cunzhang-ai/AIcountry/blob/edition-1/research/DESIGN-HISTORY.md) and [support map](SUPPORT-MAP.md) retain why these
-functions were added and which studies bear on them. No chronology is
-maintained inside this audit.
+proposed institutions. The [support map](SUPPORT-MAP.md) connects them to
+the evidence and its limitations.
 
 The [commitment inventory](settlement/commitments/README.md) connects all
 37 named functions and 61 selections to proposed owners, resources and

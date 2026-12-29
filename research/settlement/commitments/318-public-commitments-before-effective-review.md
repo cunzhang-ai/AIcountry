@@ -1,4 +1,4 @@
-# Design405 commitment. Fund review before the last reversible public act
+# Fund review before the last reversible public act
 
 [PCR01–PCR08](../../country/C03/01/02-public-commitments-before-effective-review.md)
 assigns usable notice, independent review, release checks and an alternate

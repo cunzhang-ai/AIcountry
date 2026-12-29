@@ -1,4 +1,4 @@
-# Commitment extension 161. Territorial capital and basic access
+# Territorial capital and basic access
 
 [IV13–IV17](../../country/C06/63/04-territorial-capital-and-basic-access.md)
 links the common floor to attributed national and local capital, usable

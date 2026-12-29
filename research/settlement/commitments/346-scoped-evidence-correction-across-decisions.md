@@ -1,4 +1,4 @@
-# Design433 commitment. Review the use and preserve the obligation
+# Review the use and preserve the obligation
 
 [EV25–EV30](../../country/C11/11/03-scoped-evidence-correction-across-decisions.md)
 requires accountable disposition for material dependence, supported

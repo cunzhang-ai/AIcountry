@@ -2,7 +2,7 @@
 
 Design179 scope clarification · Inherited research identities, not enacted law
 
-The61 original selections are preserved with their initial scope and unresolved
+The 61 original selections are preserved with their initial scope and unresolved
 dependencies. They are not a closed census of current country choices, automatic
 renewed approval or complete price/authority for later duties. Current active
 preferences and supersessions are in [design status](../DESIGN-STATUS.md) and
@@ -17,7 +17,6 @@ its four subject registers; canonical C01–C14 topics own the detailed choices.
 
 Later SG/TN/FP/PI and other canonical changes have their own scope and reasons.
 An old U/tax/source preference here cannot override the current disposition.
-The complete original37 functions/61 selection objects remain unchanged in the
-[commitment inventory](../settlement/commitments/README.md); no row count prices
-new obligations, grants authority or proves better lives. [Legacy conflicts](02-legacy-conflicts.md)
-remain unresolved until their actual competent migration; indexing adopts nothing.
+The [commitment inventory](../settlement/commitments/README.md) maps the 61 baseline
+selections to 37 functions. The [conflicts with existing rules](02-legacy-conflicts.md)
+require separate resolution by the competent authorities.

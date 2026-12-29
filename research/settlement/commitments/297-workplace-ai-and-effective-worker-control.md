@@ -1,4 +1,4 @@
-# Design384 commitment. Fund worker participation, independent judgment and actual pay
+# Fund worker participation, independent judgment and actual pay
 
 [WL47–WL53](../../country/C05/12/09-workplace-ai-and-effective-worker-control.md)
 requires paid worker review, meaningful alternatives, inspectable

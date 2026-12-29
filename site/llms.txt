@@ -9,6 +9,7 @@
 - [Chapter map](research/country/README.md)
 - [Authority by chapter](research/country/AUTHORITY.md)
 - [First governing programme](research/settlement/first-round-mandate/01-decisions-and-conditions.md)
+- [National commitments by subject](research/settlement/commitments/README.md)
 - [Document index](index.json)
 - [Edition 2 docket](research/edition/NEXT-EDITION.md)
 

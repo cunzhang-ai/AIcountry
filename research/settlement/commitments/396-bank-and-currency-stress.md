@@ -1,4 +1,4 @@
-# Design483 continuing commitments
+# Bank and currency stress
 
 Preserve original claims, currency and remedy dates through
 [concurrent bank and settlement failure](../bank-and-currency-stress/01-one-month-under-three-regimes.md).

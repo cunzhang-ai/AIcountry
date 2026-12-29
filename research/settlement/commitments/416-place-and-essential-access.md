@@ -1,4 +1,4 @@
-# Design503 continuing commitments
+# Place and essential access
 
 [Remote-access comparison](../place-and-essential-access/01-a-floor-that-reaches-remote-places.md).
 Preserve standing local rights and deadlines, original ballot and

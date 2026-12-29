@@ -1,4 +1,4 @@
-# Design480 continuing commitments
+# Recurring finance and incidence
 
 Carry standing services, ecological objectives, costs and
 [claims after source erosion](../recurring-finance-and-incidence/01-success-and-the-next-budget.md)

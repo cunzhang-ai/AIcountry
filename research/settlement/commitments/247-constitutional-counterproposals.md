@@ -1,4 +1,4 @@
-# Design334. Constitutional counterproposals
+# Constitutional counterproposals
 
 [CRV06–CRV10](../../country/C14/01/05-constitutional-counterproposals.md)
 protects the initiative's exact text and lawful date. Give each

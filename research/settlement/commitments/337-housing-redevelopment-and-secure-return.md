@@ -1,4 +1,4 @@
-# Design424 commitment. Keep return enforceable while adding suitable homes
+# Keep return enforceable while adding suitable homes
 
 [H26–H31](../../country/C09/12/06-housing-redevelopment-and-secure-return.md)
 requires actual qualified receiving before a discretionary displacement,

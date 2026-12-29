@@ -1,4 +1,4 @@
-# Design352. Protect minimum services and independent remedies in fiscal adjustment
+# Protect minimum services and independent remedies in fiscal adjustment
 
 [FB36–FB41](../../country/C06/62/07-rights-and-distribution-during-adjustment.md)
 keeps dated funds, paid review and service receipt in the same budget.

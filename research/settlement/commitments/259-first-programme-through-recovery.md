@@ -1,4 +1,4 @@
-# Design346. Pay for current obligations and recovery on the same calendar
+# Pay for current obligations and recovery on the same calendar
 
 [T31–T36](../../country/C14/06/10-first-programme-through-recovery.md)
 assigns dated ordinary resources, qualified recovery work, paid review

@@ -1,4 +1,4 @@
-# Commitment 117. Select, maintain and receive public investments as a portfolio
+# Select, maintain and receive public investments as a portfolio
 
 [IV01–IV08](../../country/C06/63-public-investment-and-asset-renewal.md)
 assigns the asset and service owners condition, dependencies and actual

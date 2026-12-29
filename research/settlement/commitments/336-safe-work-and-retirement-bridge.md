@@ -1,4 +1,4 @@
-# Design423 commitment. Fund safe exit and preserve the later pension choice
+# Fund safe exit and preserve the later pension choice
 
 [Y36–Y41](../../country/C07/04/09-safe-work-and-retirement-bridge.md)
 requires an independent work assessment, separately paid replacement

@@ -1,4 +1,4 @@
-# Commitment extension 152. Climate budgets and essential continuity
+# Climate budgets and essential continuity
 
 [CBG01–CBG12](../../country/C09/27-climate-budgets-and-essential-continuity.md) joins actual emissions, cumulative
 headroom, firm power and dated correction. Keep sector powers,

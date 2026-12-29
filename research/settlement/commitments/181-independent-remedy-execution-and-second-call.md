@@ -1,4 +1,4 @@
-# Commitment extension 181. Independent remedy execution and the second call
+# Independent remedy execution and the second call
 
 [SR13–SR17](../../country/C08/30/04-independent-remedy-execution-and-second-call.md) preserves first receipt, remedy,
 cash, staff and accepted execution, and separately tracks later

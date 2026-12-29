@@ -1,4 +1,4 @@
-# Design406 commitment. Carry physical water and the next protected duties
+# Carry physical water and the next protected duties
 
 [WSR01–WSR08](../../country/C09/16/07-multi-season-water-reserves.md)
 requires qualified carryover, dated supply and separate adjustment funds.

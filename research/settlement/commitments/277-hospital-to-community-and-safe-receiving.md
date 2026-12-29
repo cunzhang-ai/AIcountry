@@ -1,4 +1,4 @@
-# Design364. Fund the handoff and the next staffed bed
+# Fund the handoff and the next staffed bed
 
 [HDC01–HDC06](../../country/C07/05/06-hospital-to-community-and-safe-receiving.md)
 assigns distinct clinical, community and local decisions. Price transport,

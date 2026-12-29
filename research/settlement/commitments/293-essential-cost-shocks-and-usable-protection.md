@@ -1,4 +1,4 @@
-# Design380 commitment. Price actual access on the due dates
+# Price actual access on the due dates
 
 [I36–I41](../../country/C05/06/10-essential-cost-shocks-and-usable-protection.md)
 requires named components and eligible recipients, a separately funded

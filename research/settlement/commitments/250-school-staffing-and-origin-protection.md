@@ -1,4 +1,4 @@
-# Design337. Protect qualified teaching in the receiving and origin schools
+# Protect qualified teaching in the receiving and origin schools
 
 [ED39–ED43](../../country/C07/21/09-school-staffing-and-origin-protection.md)
 funds ordinary teaching through elected local budgets and verified gaps

@@ -1,4 +1,4 @@
-# Commitment 110. Enforce the order and address a proved recurring public breach
+# Enforce the order and address a proved recurring public breach
 
 [SR01–SR12](../../country/C08/30-repeated-public-failure-and-remedy.md)
 requires accountable actual delivery, disaggregated shortfall and, where

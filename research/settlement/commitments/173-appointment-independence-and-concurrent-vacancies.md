@@ -1,4 +1,4 @@
-# Commitment extension 173. Appointment independence and concurrent vacancies
+# Appointment independence and concurrent vacancies
 
 [OJ55–OJ59](../../country/C08/25/12-appointment-independence-and-concurrent-vacancies.md) carries ordinary judicial selection,
 protected claims, pay, cases and evidence into a separately staffed

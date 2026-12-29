@@ -1,4 +1,4 @@
-# Commitment 111. Assign a budget balance by its actual cause
+# Assign a budget balance by its actual cause
 
 [FB09–FB12](../../country/C06/62/01-underspending-and-released-capacity.md)
 pairs actual delivery and remaining claims with budget, expense, payment

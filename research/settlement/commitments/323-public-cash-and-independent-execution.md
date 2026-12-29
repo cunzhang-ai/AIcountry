@@ -1,4 +1,4 @@
-# Design410 commitment. Preserve funded, exclusive payment execution
+# Preserve funded, exclusive payment execution
 
 [TPE01–TPE08](../../country/C06/60/11-public-cash-and-independent-execution.md)
 requires actual accessible balances, authorized independent execution and

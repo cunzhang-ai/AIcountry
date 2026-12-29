@@ -1,4 +1,4 @@
-# Commitment extension 138. Safe home temperatures and continuity
+# Safe home temperatures and continuity
 
 [TH01–TH12](../../country/C09/23-safe-home-temperatures-and-continuity.md) joins building performance, ordinary
 repair, affordability and interim safety. Name the case owner and

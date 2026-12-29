@@ -1,4 +1,4 @@
-# Commitment extension 126. Observed baseline and lawful capacity
+# Observed baseline and lawful capacity
 
 [WF77–WF80](../../country/C06/58/18-observed-government-and-lawful-capacity.md)
 selects Denmark 2025 as a historical national reference. Reconcile

@@ -1,4 +1,4 @@
-# Commitment extension 167. Public payment and independent receipt
+# Public payment and independent receipt
 
 [TU13–TU17](../../country/C04/12/04-independent-payment-and-receipt.md)
 keeps the original cash award and deadline while the payer changes the

@@ -1,4 +1,4 @@
-# Commitment 107. Preserve useful service through an electricity outage
+# Preserve useful service through an electricity outage
 
 [OC01–OC08](../../country/C09/20-essential-service-outage-continuity.md)
 joins a named sector duty, last safe start time, independently accepted

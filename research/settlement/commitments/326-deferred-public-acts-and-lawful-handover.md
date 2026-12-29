@@ -1,4 +1,4 @@
-# Design413 commitment. Keep continuing duties executable without expired power
+# Keep continuing duties executable without expired power
 
 [DPA01–DPA08](../../country/C03/19/07-deferred-public-acts-and-lawful-handover.md)
 requires independently available originals, qualified successors, exclusive

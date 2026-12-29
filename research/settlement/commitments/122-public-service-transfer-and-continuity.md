@@ -1,4 +1,4 @@
-# Commitment 122. Keep public duties funded when the legal owner changes
+# Keep public duties funded when the legal owner changes
 
 [FT01–FT08](../../country/C04/11-public-service-transfer-and-continuity.md)
 assigns each transferred task, operator and payer separately. Reconcile

@@ -1,4 +1,4 @@
-# Commitment extension 148. Housing loss and secure receiving
+# Housing loss and secure receiving
 
 [HL01–HL12](../../country/C09/25-housing-loss-and-secure-receiving.md) assigns actual prevention, interim
 receiving and a secure housing route. Keep protected places,

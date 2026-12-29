@@ -1,4 +1,4 @@
-# Design391 commitment. Fund essential purchase access through a second outage
+# Fund essential purchase access through a second outage
 
 [SF11–SF17](../../country/C06/25/06-cash-access-and-essential-payment-continuity.md)
 requires separately usable cash logistics, private deferred-settlement

@@ -1,4 +1,4 @@
-# Design326. Income shifts and public finance
+# Income shifts and public finance
 
 [TN21–TN25](../../country/C06/59/06-income-shift-and-public-finance.md)
 carries general and restricted budgets through an income-source

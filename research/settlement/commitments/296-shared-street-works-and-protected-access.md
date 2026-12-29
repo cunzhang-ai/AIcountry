@@ -1,4 +1,4 @@
-# Design383 commitment. Pay for access and independent reopening
+# Pay for access and independent reopening
 
 [SW01–SW06](../../country/C09/11/01-shared-street-works-and-protected-access.md)
 requires a compatible schedule, accepted accessible routes, actual

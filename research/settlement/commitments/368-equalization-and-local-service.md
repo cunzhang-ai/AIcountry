@@ -1,4 +1,4 @@
-# Design455 continuing commitments
+# Equalization and local service
 
 [MF37–MF40](../../country/C04/08/09-equalization-and-local-service.md)
 carries retained and transferred duties, ordinary and interim sources

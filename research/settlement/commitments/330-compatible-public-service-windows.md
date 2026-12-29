@@ -1,4 +1,4 @@
-# Design417 commitment. Make public-service times work together
+# Make public-service times work together
 
 [PSW01–PSW06](../../country/C04/06/08-compatible-public-service-windows.md)
 requires a lawful offer the resident can use, confirmed providers,

@@ -1,4 +1,4 @@
-# Design450 commitment. Keep the award, useful date and independent receipt together
+# Keep the award, useful date and independent receipt together
 
 [SG13–SG16](../../country/C05/15/04-cash-alternatives-and-actual-receipt.md)
 preserves due cash, added needs, earned rights and remedy through a

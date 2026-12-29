@@ -1,4 +1,4 @@
-# Commitment extension 164. Payment fraud recovery and protected funds
+# Payment fraud recovery and protected funds
 
 [PFR01–PFR05](../../country/C06/67-payment-scam-recovery-and-protected-funds.md)
 preserves specific scam funds only for lawful time and scope. Keep

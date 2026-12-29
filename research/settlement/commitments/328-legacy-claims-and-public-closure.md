@@ -1,4 +1,4 @@
-# Design415 commitment. Carry public obligations through closure
+# Carry public obligations through closure
 
 [LPC01–LPC08](../../country/C14/02/06-legacy-claims-and-public-closure.md)
 assigns accrued, disputed and later identified claims to a legally

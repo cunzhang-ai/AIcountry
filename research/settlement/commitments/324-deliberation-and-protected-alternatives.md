@@ -1,4 +1,4 @@
-# Design411 commitment. Fund independent consideration of one qualified alternative
+# Fund independent consideration of one qualified alternative
 
 [RDA01–RDA08](../../country/C03/24/01-deliberation-and-protected-alternatives.md)
 requires paid comparison, exact support, separate elected dispositions and

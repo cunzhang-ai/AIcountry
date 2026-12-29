@@ -1,4 +1,4 @@
-# Design470 continuing commitments
+# Opening budget and continuing services
 
 Keep the [source service and original assessment access](../opening-budget-and-public-choice/02-source-service-before-release.md)
 through a proposed cash reallocation. Preserve water and care during

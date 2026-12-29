@@ -1,4 +1,4 @@
-# Design420 commitment. Keep public AI qualification independent and reusable
+# Keep public AI qualification independent and reusable
 
 [DP78–DP83](../../country/C11/09/17-independent-public-ai-evaluation.md)
 separates the assessment, award, lawful reliance and actual service.

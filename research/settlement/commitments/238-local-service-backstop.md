@@ -1,4 +1,4 @@
-# Design325. Local service backstop
+# Local service backstop
 
 [LD14–LD18](../../country/C04/10/04-local-service-backstop.md)
 limits activation to named national common-service work that cannot

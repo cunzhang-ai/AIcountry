@@ -1,4 +1,4 @@
-# Design416 commitment. Carry public services through a lawful change of policy
+# Carry public services through a lawful change of policy
 
 [PSV01–PSV07](../../country/C04/03/05-career-service-and-democratic-direction.md)
 assigns accountable ministerial direction, open career competition and

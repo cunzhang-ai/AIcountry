@@ -1,4 +1,4 @@
-# Design402 commitment. Execute remedies for decisions based on a wrong fact
+# Execute remedies for decisions based on a wrong fact
 
 [RUC01–RUC08](../../country/C04/06/07-public-record-correction-and-restored-rights.md)
 assigns lawful trace, timely receiving, independent disposition and delivery.

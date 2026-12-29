@@ -1,4 +1,4 @@
-# Commitment 116. Account for people affected by a public evidence correction
+# Account for people affected by a public evidence correction
 
 [EV17–EV24](../../country/C11/11-evidence-corrections-and-public-reliance.md)
 assigns material-use review to existing programme owners. Evidence custodians

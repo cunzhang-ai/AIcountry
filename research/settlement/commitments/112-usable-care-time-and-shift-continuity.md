@@ -1,4 +1,4 @@
-# Commitment 112. A care offer fits a child's actual day
+# A care offer fits a child's actual day
 
 [CW01–CW08](../../country/C07/24-usable-care-time-and-shift-continuity.md)
 joins the safe interval and journey with accepted staff, prior ordinary

@@ -1,4 +1,4 @@
-# Design499 continuing commitments
+# Durable climate settlement
 
 [Durable climate settlement](../durable-climate-settlement/01-keep-the-floor-when-pollution-falls.md).
 Keep original service and earned claims, local financing and independent

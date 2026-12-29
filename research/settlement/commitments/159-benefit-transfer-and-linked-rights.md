@@ -1,4 +1,4 @@
-# Commitment extension 159. Benefit transfer and linked rights
+# Benefit transfer and linked rights
 
 [LRT01–LRT05](../../country/C14/02/04-award-transfer-and-linked-rights.md)
 keeps ordinary awards, first receipts, pending decisions and usable

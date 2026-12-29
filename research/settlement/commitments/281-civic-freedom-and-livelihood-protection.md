@@ -1,4 +1,4 @@
-# Design368 commitment. Protect livelihoods and political opportunity together
+# Protect livelihoods and political opportunity together
 
 [CI01–CI06](../../country/C03/04/01-political-freedom-and-livelihood-protection.md)
 joins direct court access, safe assistance, source records, an

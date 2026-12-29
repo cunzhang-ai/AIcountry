@@ -1,4 +1,4 @@
-# Design335. Local council recall
+# Local council recall
 
 [LRC01–LRC05](../../country/C03/13/08-local-council-recall.md)
 requires a qualified petition, valid affirmative recall and a distinct

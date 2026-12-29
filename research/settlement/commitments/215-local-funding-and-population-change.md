@@ -1,4 +1,4 @@
-# 215. Local funding and population change
+# Local funding and population change
 
 | Owner | Distinct obligation | Receipt or failure |
 | --- | --- | --- |

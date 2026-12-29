@@ -1,4 +1,4 @@
-# Commitment extension 200. Household protection and usable receiving
+# Household protection and usable receiving
 
 [TH13–TH17](../../country/C09/23/04-household-protection-and-usable-receiving.md)
 joins previously separate thermal, care and travel duties for one household

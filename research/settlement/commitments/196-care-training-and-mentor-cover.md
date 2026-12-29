@@ -1,4 +1,4 @@
-# Commitment extension 196. Care training and mentor cover
+# Care training and mentor cover
 
 [WF95–WF99](../../country/C06/58/22-care-training-and-mentor-cover.md) protects ordinary care, pays teaching
 sites and supports the lawful completion of existing placements.

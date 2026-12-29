@@ -1,4 +1,4 @@
-# Design378 commitment. Fund appearance and correct the operative warrant
+# Fund appearance and correct the operative warrant
 
 [CA01–CA07](../../country/C08/12/06-court-appearance-and-pretrial-liberty.md)
 joins funded notice, access and independent defense with timely

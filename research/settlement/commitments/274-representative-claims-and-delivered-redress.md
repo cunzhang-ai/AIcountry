@@ -1,4 +1,4 @@
-# Design361. Fund common proof, local access and actual distribution
+# Fund common proof, local access and actual distribution
 
 [RCR01–RCR06](../../country/C08/13/06-representative-claims-and-delivered-redress.md)
 joins common and individual hearings, notice, counsel, independent execution

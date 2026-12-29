@@ -1,4 +1,4 @@
-# Design360. Trace a local service floor through the actual catchment
+# Trace a local service floor through the actual catchment
 
 [MF19–MF24](../../country/C04/08/05-neighborhood-access-and-local-allocation.md)
 joins access evidence, lawful local allocation, independently usable remedy and

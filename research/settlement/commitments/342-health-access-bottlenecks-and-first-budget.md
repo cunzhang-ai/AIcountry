@@ -1,4 +1,4 @@
-# Design429 commitment. Buy timely treatment rather than count isolated steps
+# Buy timely treatment rather than count isolated steps
 
 [HG21–HG26](../../country/C07/05/07-health-access-bottlenecks-and-first-budget.md)
 joins attempted access, qualified and paid receiving, existing rights,

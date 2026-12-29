@@ -1,4 +1,4 @@
-# Design496 continuing commitments
+# First living-standards package
 
 [First living-standards budget](../first-living-standards-package/01-protect-life-and-release-time.md).
 Retain actual earnings, service duties, individual claims and independent

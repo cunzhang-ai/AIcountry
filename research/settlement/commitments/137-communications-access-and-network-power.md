@@ -1,4 +1,4 @@
-# Commitment extension 137. Communications access and network power
+# Communications access and network power
 
 [CN01–CN12](../../country/C09/22-communications-access-and-network-power.md) joins a basic access claim to an accepting
 carrier and a funded public guarantor. Buy and verify construction,

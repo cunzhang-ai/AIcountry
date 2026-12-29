@@ -1,6 +1,6 @@
 # Country design: chapter map
 
-Integrated design 79 · Proposed research, not enacted law
+Edition 1 · Research proposal
 
 The [integrated country design](../COUNTRY-DESIGN.md) explains how the
 institutions fit together. The [authority table](AUTHORITY.md) states who makes each kind of decision. The [four system maps](systems/README.md) organize
@@ -8,7 +8,7 @@ cross-chapter operating questions by public purpose. Each C-number below is a st
 its numbered topic files contain the canonical detail. Use the [status
 register](../DESIGN-STATUS.md) for current choices and unresolved conflicts,
 and the [four-part functional coverage audit](../COVERAGE-AUDIT.md) to find first-order
-design gaps. Historical editions are not current chapters.
+design gaps.
 
 | Area | Chapter entrances and scope |
 |---|---|
@@ -30,9 +30,6 @@ The [cross-chapter operating map](INTEGRATION.md) follows shared authority,
 resources and remedies. A new consequential proposal belongs in the affected
 numbered topic, with its chapter entrance updated only if the navigation
 changes. Update the integrated design and status together for a changed
-working selection; preserve a predecessor and decision record. Relocation or
-indexing alone grants no legal authority or new research procedure.
-
-The [document-organization history](https://github.com/cunzhang-ai/AIcountry/blob/edition-1/research/history/05-document-organization.md)
-explains earlier splits and links their preserved predecessors. Actual
-ratification, funding, staffed delivery and observed results remain separate.
+working selection. Explain the reasons and material objections in the
+[contribution](../../CONTRIBUTING.md). Ratification, funding, staffed delivery
+and observed results each need separate evidence.

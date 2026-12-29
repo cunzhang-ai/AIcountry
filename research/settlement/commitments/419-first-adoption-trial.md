@@ -1,4 +1,4 @@
-# Design506 continuing commitments
+# First adoption trial
 
 [First adoption trial](../first-adoption-trial/01-test-payment-access-before-expansion.md).
 Keep original payer, eligibility, full amounts, deadlines and independent

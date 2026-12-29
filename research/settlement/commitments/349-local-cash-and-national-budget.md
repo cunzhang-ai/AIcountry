@@ -1,4 +1,4 @@
-# Design436 commitment. Reconcile both sides before relying on a transfer
+# Reconcile both sides before relying on a transfer
 
 [T61–T66](../../country/C14/06/15-local-cash-and-national-budget.md)
 requires a dated and lawful local payer, qualified independent review

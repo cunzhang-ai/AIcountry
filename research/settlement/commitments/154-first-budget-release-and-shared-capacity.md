@@ -1,4 +1,4 @@
-# Commitment extension 154. First-budget release and shared capacity
+# First-budget release and shared capacity
 
 [JC09–JC12](../../country/C06/65/03-release-and-bound-obligations.md) joins an approved set of releases,
 cash by due date, actual shared shifts and a costed response to

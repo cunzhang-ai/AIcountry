@@ -1,4 +1,4 @@
-# Commitment extension 176. Income timing and usable resources
+# Income timing and usable resources
 
 [I25–I29](../../country/C05/06/08-income-timing-and-usable-resources.md) separates wage receipt, ordinary
 assessment and the person's actual protection. Preserve every

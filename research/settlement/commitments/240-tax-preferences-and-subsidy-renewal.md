@@ -1,4 +1,4 @@
-# Design327. Tax preferences and subsidy renewal
+# Tax preferences and subsidy renewal
 
 [TN26–TN30](../../country/C06/59/07-tax-preferences-and-subsidy-renewal.md)
 reconciles support for the same purpose, protects qualifying prior acts

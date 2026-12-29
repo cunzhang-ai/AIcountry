@@ -1,4 +1,4 @@
-# Commitment extension 136. Democratic treaty commitments
+# Democratic treaty commitments
 
 [TR01–TR12](../../country/C10/15-democratic-treaty-commitments.md)
 joins exact treaty text, protected scrutiny, elected approval and

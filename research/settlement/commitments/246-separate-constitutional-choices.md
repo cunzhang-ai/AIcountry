@@ -1,4 +1,4 @@
-# Design333. Separate constitutional choices
+# Separate constitutional choices
 
 [CRV01–CRV05](../../country/C14/01/04-separate-constitutional-choices.md)
 protects exact authorization, question-specific approval, meaningful

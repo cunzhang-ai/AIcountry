@@ -3,10 +3,11 @@
 Design86 · English research support, not a funded budget or new procedure
 
 The canonical [QE01–QE12 country selection](../../country/C06/34-reference-costs-and-delivery-conflicts.md)
-uses a joined100,000-person named-cost reference. The [dated package](https://github.com/cunzhang-ai/AIcountry/blob/edition-1/research/2026-10-full-offer-resource-estimate/README.md)
-contains editable input/task/catalog/model files and fixed predecessor evidence.
-All37 audited functions receive named subset costs; no entire function is
-qualified, no closed denominator is claimed and unknowns are not filled with zeros.
+uses a scenario of 100,000 people. The [benchmark description](https://github.com/cunzhang-ai/AIcountry/blob/edition-1/research/2026-10-full-offer-resource-estimate/README.md)
+explains the assumptions. The [commitment inventory](../commitments/inventory.json)
+lists illustrative costs for a subset of tasks in each of the 37 audited functions.
+The full model inputs and outputs are outside this publication.
+Unknown costs remain unknown.
 
 The estimate supplies concrete direct work, household I05/Y, capital, upkeep,
 paid training, imports and ownership comparisons. It preserves failed judicial,

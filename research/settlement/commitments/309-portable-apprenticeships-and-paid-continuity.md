@@ -1,4 +1,4 @@
-# Design396 commitment. Fund apprentice receiving, practice and the next deadline
+# Fund apprentice receiving, practice and the next deadline
 
 [AL21–AL27](../../country/C07/22/05-portable-apprenticeships-and-paid-continuity.md)
 requires a paid compatible alternate, protected current learners,

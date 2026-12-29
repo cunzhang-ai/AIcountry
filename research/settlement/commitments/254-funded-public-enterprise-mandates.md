@@ -1,4 +1,4 @@
-# Design341. Pay for authorized public enterprise duties
+# Pay for authorized public enterprise duties
 
 [OE41–OE46](../../country/C05/13/09-funded-public-enterprise-mandates.md)
 requires dated source, independently checked net cost and paid continuity.

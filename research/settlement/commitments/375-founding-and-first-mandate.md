@@ -1,4 +1,4 @@
-# Design462 continuing commitments
+# Founding and first mandate
 
 [Founding and first mandate](../../country/C14/02/07-founding-and-first-mandate.md)
 carries predecessor procedure, lawful offices, current rights,

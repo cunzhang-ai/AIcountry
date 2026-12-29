@@ -1,4 +1,4 @@
-# Design475 continuing commitments
+# Independent exit and continuing protection
 
 Carry independent tenure, safe contact, existing income and status
 rights, accessible travel and accepted care before and after a

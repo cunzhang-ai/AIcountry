@@ -1,4 +1,4 @@
-# Design313. Ageing, pensions and care
+# Ageing, pensions and care
 
 [RF17–RF21](../../country/C06/36/05-ageing-finance-and-care-capacity.md)
 reconciles pension contributions and general backing with long-term

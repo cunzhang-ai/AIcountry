@@ -1,4 +1,4 @@
-# Design448 commitment. Keep the journey, appointment and payroll usable
+# Keep the journey, appointment and payroll usable
 
 [T105–T108](../../country/C14/06/23-patient-access-and-paid-roster.md)
 keeps actual worker pay, provider obligations, accepted receiving and

@@ -1,4 +1,4 @@
-# Design318. Affected residents and national scrutiny
+# Affected residents and national scrutiny
 
 [AR01–AR05](../../country/C03/16/05-hearing-people-without-a-national-vote.md)
 provides protected access before an ordinary national decision,

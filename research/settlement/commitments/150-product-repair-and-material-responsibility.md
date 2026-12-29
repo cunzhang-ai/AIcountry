@@ -1,4 +1,4 @@
-# Commitment extension 150. Product repair and material responsibility
+# Product repair and material responsibility
 
 [LCY01–LCY12](../../country/C09/26-product-repair-and-material-responsibility.md) assigns actual repair and
 independent support, collectible assurance, and lawful receiving.

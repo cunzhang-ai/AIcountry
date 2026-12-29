@@ -1,4 +1,4 @@
-# Commitment extension 207. Protected corrections and first-budget choices
+# Protected corrections and first-budget choices
 
 [JC28–JC32](../../country/C06/65/07-protected-corrections-and-first-budget.md)
 charges protected correction once before optional release and preserves

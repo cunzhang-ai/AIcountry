@@ -1,19 +1,20 @@
 # Country design: current choices, conflicts and priorities
 
-Integrated design548 · Research proposal, not enacted law
+**Edition 1 proposes a parliamentary democracy whose voters can replace the government.**
+Universal essential services, individual support based on need, and earned benefits
+give people practical ways to leave harmful situations and exercise their rights.
+People can challenge decisions, including those made with AI assistance.
 
-**The selected country is a replaceable parliamentary democracy with individual
-need-based security, universal essential services, pooled earned rights, plural
-production/worker voice, national/local public responsibility and bounded AI.**
-Its intended gain is practical independence: people can sustain ordinary life,
-leave dependence, oppose government and receive correction. Neither prosperity
-nor an AI's performance substitutes for equal political standing.
+The [national settlement](NATIONAL-SETTLEMENT.md) sets out the proposal.
+The [chapter map](country/README.md) leads to the detailed rules, and
+[authority by chapter](country/AUTHORITY.md) explains which decisions belong to
+individuals, councils and national institutions.
 
-The [current national settlement](NATIONAL-SETTLEMENT.md) states the selected architecture and what could displace it. The [first-round settlement](FIRST-ROUND-SETTLEMENT.md) records the integrated selection and acceptance conditions. [Design520 first-round freeze](https://github.com/cunzhang-ai/AIcountry/blob/edition-1/research/2026-11-first-round-stable/README.md) preserves the reviewed package. [Design521 worker participation](country/C05/18/08-worker-participation-in-realized-surplus.md) selects a prospective sector trial after the freeze. [The comparison](settlement/worker-participation-floor/01-a-share-that-survives-employer-change.md) separates the calculated claim, actual payment and net household gain. The [integrated overview](COUNTRY-DESIGN.md) and [fourteen canonical chapters](country/README.md)
-contain the country. The [matched first-term comparison](settlement/first-round-mandate/06-three-countries-on-the-same-week.md) shows when ordinary repair or direct-public provision wins under different costs. [All five arrangements](settlement/first-round-mandate/07-cash-and-mutual-rivals-on-the-same-week.md) include the separate cost of a universal cash floor and the independent mutual route. This register states active decisions and unresolved choices,
-not a sequence of research reports. [Complete earlier working summaries](https://github.com/cunzhang-ai/AIcountry/blob/edition-1/research/history/06-current-research/README.md)
-retain reasons, objections and superseded queues; [design history](https://github.com/cunzhang-ai/AIcountry/blob/edition-1/research/DESIGN-HISTORY.md)
-records consequential revisions. The [authority across the fourteen chapters](country/AUTHORITY.md) explains the scope for national, local and personal decisions. The [enterprise governance choice](country/C05/13-enterprise-and-association-constitutions.md) selects lawful private ordering for ordinary board composition and preserves the previous fixed formula as an alternative. A later date or successful file check adopts no law.
+Compare [three approaches to the first term](settlement/first-round-mandate/06-three-countries-on-the-same-week.md)
+and [two further alternatives](settlement/first-round-mandate/07-cash-and-mutual-rivals-on-the-same-week.md)
+on the same duties and resources. Ordinary firms retain [control of their boards](country/C05/13-enterprise-and-association-constitutions.md).
+The proposed [worker participation trial](country/C05/18/08-worker-participation-in-realized-surplus.md)
+has a separate [test of household benefit](settlement/worker-participation-floor/01-a-share-that-survives-employer-change.md).
 
 ## Current choices by public purpose
 

@@ -1,4 +1,4 @@
-# Design386 commitment. Fund actual time and safe pay without revealing the reason
+# Fund actual time and safe pay without revealing the reason
 
 [WL54–WL60](../../country/C05/12/10-paid-safety-leave-and-confidential-receipt.md)
 requires paid eligible hours, confidential receipt and a separately

@@ -1,4 +1,4 @@
-# Design456 continuing commitments
+# Opening budget and public choice
 
 [T117–T120](../../country/C14/06/26-opening-budget-and-public-choice.md)
 carry each exact scope, binding vote, payer, staff role, protected

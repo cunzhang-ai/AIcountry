@@ -1,4 +1,4 @@
-# Commitment extension 172. Staged grid restoration and essential service receipt
+# Staged grid restoration and essential service receipt
 
 [OC09–OC13](../../country/C09/20/01-staged-grid-restoration-and-essential-receipt.md)
 keeps lawful sector priorities, ordinary staffing, protected reserve,

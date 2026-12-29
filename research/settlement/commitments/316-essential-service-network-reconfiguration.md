@@ -1,4 +1,4 @@
-# Design403 commitment. Pay for usable receiving when a public network changes
+# Pay for usable receiving when a public network changes
 
 [SNR01–SNR08](../../country/C04/08/07-essential-service-network-reconfiguration.md)
 requires cash, qualified staff, access routes, overlap, independent review

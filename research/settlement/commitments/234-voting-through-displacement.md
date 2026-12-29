@@ -1,4 +1,4 @@
-# Design321. Voting through displacement
+# Voting through displacement
 
 [VP01–VP05](../../country/C03/13/07-voting-through-displacement.md)
 adds lawful prior-designated host and mobile electoral receiving, with

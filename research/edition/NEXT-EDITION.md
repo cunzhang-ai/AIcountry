@@ -1,7 +1,5 @@
 # Next edition docket
 
-*Carried forward from Design547 and the Design548 public works calibration.*
-
 Edition 1 fixes the national design and the first governing programme.
 Each item below carries its current disposition into a later revision.
 
@@ -15,7 +13,4 @@ Each item below carries its current disposition into a later revision.
 | Alternative tax, monetary, labour, enterprise and delivery arrangements | Carry lawful existing sources and arrangements. Give any materially different policy its own lawful decision. | A qualified, financed alternative showing the effect on rights, burden, service and transition. [Status register](../DESIGN-STATUS.md) |
 
 The [full objective audit](../status/completion/01-objective-and-proof.md)
-preserves the other evidence requirements. The [Design547 settlement
-and status](https://github.com/cunzhang-ai/AIcountry/blob/edition-1/research/2026-11-public-works-ordinary-baseline/predecessor-design-547/DESIGN-STATUS.md)
-retain the previous detail and links. The next edition can reconsider
-the exact affected choice on its own evidence and authority.
+lists the other evidence requirements.

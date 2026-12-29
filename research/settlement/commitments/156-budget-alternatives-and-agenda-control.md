@@ -1,4 +1,4 @@
-# Commitment extension 156. Budget alternatives and agenda control
+# Budget alternatives and agenda control
 
 [BCV01–BCV05](../../country/C06/60/05-competing-budgets-and-floor-choice.md)
 gives supported exact budgets a protected final-vote sequence. Keep

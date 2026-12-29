@@ -1,4 +1,4 @@
-# Commitment 109. Deliver the means of governing to the lawful successor
+# Deliver the means of governing to the lawful successor
 
 [HT01–HT12](../../country/C03/19-lawful-handover-and-actual-control.md)
 requires paid preparation, actual authentication of legal scope, removal

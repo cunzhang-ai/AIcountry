@@ -1,4 +1,4 @@
-# Design 94: access and evidence duties are not free overhead
+# Access and evidence duties are not free overhead
 
 Companion to the [inventory](README.md); research, not new authority
 

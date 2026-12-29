@@ -1,4 +1,4 @@
-# Design379 commitment. Keep the whole independent route usable
+# Keep the whole independent route usable
 
 [RR11–RR17](../../country/C14/08/04-cumulative-impairment-of-democratic-control.md)
 joins the cost and timing of original evidence, legal assistance,

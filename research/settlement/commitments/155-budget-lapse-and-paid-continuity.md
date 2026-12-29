@@ -1,4 +1,4 @@
-# Commitment extension 155. Budget lapse and paid continuity
+# Budget lapse and paid continuity
 
 [BLC01–BLC05](../../country/C06/66-budget-lapse-and-paid-continuity.md)
 retains standing obligations and separates the expiry of operating

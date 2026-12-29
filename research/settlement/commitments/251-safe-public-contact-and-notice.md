@@ -1,4 +1,4 @@
-# Design338. Fund safe public correspondence and independent review
+# Fund safe public correspondence and independent review
 
 [SCN01–SCN05](../../country/C04/06/05-safe-public-contact-and-notice.md)
 requires separate public provision for local contact, independently usable

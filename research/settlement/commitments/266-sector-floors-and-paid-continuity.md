@@ -1,4 +1,4 @@
-# Design353. Finance real wages and care through a sector-floor change
+# Finance real wages and care through a sector-floor change
 
 [WL41–WL46](../../country/C05/12/08-sector-floors-and-paid-continuity.md)
 joins pay for covered work, ordinary payroll charges, the exact public rate

@@ -1,0 +1,62 @@
+# Health, education and essential services
+
+[National commitments](README.md) · [Chapter map](../../country/README.md)
+
+## Health, care and support
+
+- [A care offer fits a child's actual day](112-usable-care-time-and-shift-continuity.md)
+- [A named care programme replaces a primary minimum-wage illustration](95-care-provider-cost-and-source.md)
+- [A population-scale care exposure is not a priced national promise](91-early-care-offer-and-paid-capacity.md)
+- [A promised care leave now has time, pay, return and source](93-care-time-and-whole-country-alternatives.md)
+- [Account for the two sides of publicly funded recruitment](334-ethical-health-workforce-recruitment.md)
+- [Adaptive home support](124-adaptive-home-support.md)
+- [Assistance choice has employers, public pay exposure and actual receiving costs](29-person-directed-assistance.md)
+- [Buy timely treatment rather than count isolated steps](342-health-access-bottlenecks-and-first-budget.md)
+- [Care training and mentor cover](196-care-training-and-mentor-cover.md)
+- [Carry conditional treatment through the next decision](289-conditional-treatment-coverage-and-continuity.md)
+- [Clinical employer, judgment, review and paid delivery commitments](77-clinical-service-and-independent-review.md)
+- [Clinical pathway bottlenecks](430-clinical-pathway-bottlenecks.md)
+- [Critical medicines and safe continuity](141-critical-medicines-and-safe-continuity.md)
+- [Fund assistive equipment through its service life](252-assistive-equipment-continuity.md)
+- [Fund the common early-care floor where it is due](105-funded-local-early-care.md)
+- [Fund the handoff and the next staffed bed](277-hospital-to-community-and-safe-receiving.md)
+- [Home nursing and protected demand](179-home-nursing-and-protected-demand.md)
+- [Keep the journey, appointment and payroll usable](361-patient-access-and-paid-roster.md)
+- [Living costs and staffed early-care commitments](66-living-bundles-and-early-care.md)
+- [Ordinary health/hazard authority and actual compliance](60-ordinary-health-and-hazard-protection.md)
+- [Pay for replacement care and lost learning](298-young-carers-and-funded-family-support.md)
+- [Public screening and queues](123-screening-queues-and-actual-decisions.md)
+- [Stable child care and adult transition](147-stable-child-care-and-adult-transition.md)
+- [Standing care workforce](403-standing-care-workforce.md)
+- [Voluntary care and paid continuity](202-voluntary-care-and-paid-continuity.md)
+
+## Education and learning
+
+- [AL commitments: person-directed capability throughout adult life](86-person-directed-learning-and-renewal.md)
+- [Education award execution and recovery](183-learning-award-execution-and-recovery.md)
+- [Education, care and scrutiny](404-education-care-and-scrutiny.md)
+- [Learning continuity and hidden exclusion](130-learning-continuity-and-hidden-exclusion.md)
+- [Learning support before assessment](249-learning-support-before-assessment.md)
+- [Protect qualified teaching in the receiving and origin schools](250-school-staffing-and-origin-protection.md)
+- [Public learning and whole-country control commitments](74-learning-power-and-country-review.md)
+
+## Service access and continuity
+
+- [AH commitments: client-directed core, public debtor and actual outside help](88-person-directed-public-assistance.md)
+- [Essential services and free refusal](236-essential-services-and-free-refusal.md)
+- [Essential-service exit and recovery](169-essential-service-exit-and-recovery.md)
+- [Expansion and origin capacity](223-expansion-and-origin-capacity.md)
+- [Follow material transfers to actual receipt](350-transfer-to-service-receipt.md)
+- [Fund an interim owner and the next service](295-essential-service-duty-while-responsibility-is-disputed.md)
+- [Fund meaningful choice and independent correction](261-choice-and-assent-in-public-services.md)
+- [Fund the access path through the next call](359-usable-public-service-guarantees.md)
+- [Keep protected journeys and their services reachable](119-joined-journeys-and-service-access.md)
+- [Keep public duties funded when the legal owner changes](122-public-service-transfer-and-continuity.md)
+- [Make public-service times work together](330-compatible-public-service-windows.md)
+- [Pay for usable receiving when a public network changes](316-essential-service-network-reconfiguration.md)
+- [Place and essential access](416-place-and-essential-access.md)
+- [Portable services and host capacity](389-portable-services-and-host-capacity.md)
+- [Public intake without a digital gate](198-public-intake-without-a-digital-gate.md)
+- [Recurring places and portable support](224-recurring-places-and-portable-support.md)
+- [Repeated provider exit](402-repeated-provider-exit.md)
+- [Staffing formation and first service capacity](158-staffing-formation-and-first-service-capacity.md)

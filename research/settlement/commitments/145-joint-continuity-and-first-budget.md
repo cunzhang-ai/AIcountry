@@ -1,4 +1,4 @@
-# Commitment extension 145. Joint continuity and the first budget
+# Joint continuity and the first budget
 
 [JC01–JC08](../../country/C06/65-joint-continuity-and-first-budget.md) joins material service, remedy and
 electoral duties to the same original deadlines, shared dependencies

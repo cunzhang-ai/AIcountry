@@ -1,4 +1,4 @@
-# Design449 commitment. Keep displaced duties and comparative effects visible
+# Keep displaced duties and comparative effects visible
 
 [PCO17–PCO21](../../country/C14/04/06-outcomes-and-displaced-burdens.md)
 preserves the deadlines and remedies of the people whose services

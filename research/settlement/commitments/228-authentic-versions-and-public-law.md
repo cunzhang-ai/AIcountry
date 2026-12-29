@@ -1,4 +1,4 @@
-# Design315. Authentic versions and public law
+# Authentic versions and public law
 
 [ML01–ML05](../../country/C12/04-authentic-versions-and-public-law.md)
 gives exact voted versions equal authority where law designates them.

@@ -1,4 +1,4 @@
-# Design374 commitment. Fund large connection phases and charge attributable exit costs
+# Fund large connection phases and charge attributable exit costs
 
 [EG13–EG18](../../country/C09/19/04-large-grid-connections-and-paid-capacity.md)
 requires named capacity, dates, qualified work and enforceable backing

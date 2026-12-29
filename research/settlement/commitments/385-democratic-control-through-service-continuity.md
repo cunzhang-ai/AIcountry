@@ -1,4 +1,4 @@
-# Design472 continuing commitments
+# Democratic control through service continuity
 
 Carry the [original formation, election and service dates](../democratic-control-through-service-continuity/01-vacancy-and-standing-service.md).
 Preserve the electorate's choice and precise, independently payable

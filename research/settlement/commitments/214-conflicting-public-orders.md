@@ -1,4 +1,4 @@
-# 214. Conflicting public orders and timely execution
+# Conflicting public orders and timely execution
 
 | Owner | Bounded commitment | Receipt or failure |
 | --- | --- | --- |

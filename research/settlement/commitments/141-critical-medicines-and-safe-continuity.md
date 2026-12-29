@@ -1,4 +1,4 @@
-# Commitment extension 141. Critical medicines and safe continuity
+# Critical medicines and safe continuity
 
 [MQ01–MQ10](../../country/C07/26-critical-medicines-and-safe-continuity.md) joins dated procurement, qualified
 release, actual delivery, substitute capacity and independent correction.

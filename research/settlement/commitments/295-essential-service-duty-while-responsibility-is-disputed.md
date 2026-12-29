@@ -1,4 +1,4 @@
-# Design382 commitment. Fund an interim owner and the next service
+# Fund an interim owner and the next service
 
 [AP13–AP18](../../country/C04/06/06-essential-service-duty-while-responsibility-is-disputed.md)
 requires advance scope and roles, qualified accepting delivery,

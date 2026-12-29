@@ -1,4 +1,4 @@
-# Design310. Expansion and origin capacity
+# Expansion and origin capacity
 
 The [national expansion rules](../../country/C14/03/02-expansion-with-origin-and-receiving-capacity.md)
 put trial and later cohort obligations beside actual origin work and

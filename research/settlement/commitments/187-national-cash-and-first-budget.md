@@ -1,4 +1,4 @@
-# Commitment extension 187. National cash and the first budget
+# National cash and the first budget
 
 [WF90–WF94](../../country/C06/58/21-national-cash-and-first-budget.md) separates fiscal flows,
 gross financing, restrictions and cash by date. Preserve actual

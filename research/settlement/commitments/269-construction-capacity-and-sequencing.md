@@ -1,4 +1,4 @@
-# Design356. Fund the build, independent acceptance and continuing service
+# Fund the build, independent acceptance and continuing service
 
 [IV33–IV38](../../country/C06/63/08-construction-capacity-and-sequencing.md)
 joins actual crews, existing private calls, paid inspection, protected renewal

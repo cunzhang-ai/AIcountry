@@ -1,4 +1,4 @@
-# Design376 commitment. Carry conditional treatment through the next decision
+# Carry conditional treatment through the next decision
 
 [CTC01–CTC07](../../country/C07/14/01-conditional-treatment-coverage-and-continuity.md)
 requires an authorized offer, qualified early and later receivers,

@@ -1,4 +1,4 @@
-# Design478 continuing commitments
+# Reciprocal public settlement
 
 Keep both original records and each resident's protection through
 a [reciprocal public settlement](../reciprocal-public-settlement/01-two-payers-and-one-unconfirmed-cutoff.md).

@@ -1,4 +1,4 @@
-# Design339. Fund assistive equipment through its service life
+# Fund assistive equipment through its service life
 
 [AEC01–AEC05](../../country/C07/05/05-assistive-equipment-continuity.md)
 pays qualified fitting, repair, alternate equipment, independent service

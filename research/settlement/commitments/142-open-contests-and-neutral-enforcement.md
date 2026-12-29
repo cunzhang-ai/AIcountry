@@ -1,4 +1,4 @@
-# Commitment extension 142. Open contests and neutral enforcement
+# Open contests and neutral enforcement
 
 [PX01–PX10](../../country/C03/22-open-contests-and-neutral-enforcement.md) joins the original case
 and contest evidence to independent review and executed relief.

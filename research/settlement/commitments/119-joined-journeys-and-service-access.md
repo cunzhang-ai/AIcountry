@@ -1,4 +1,4 @@
-# Commitment 119. Keep protected journeys and their services reachable
+# Keep protected journeys and their services reachable
 
 [MO17–MO22](../../country/C07/17/05-joined-journeys-and-service-access.md)
 assigns a funded continuity owner for covered confirmed journeys. The

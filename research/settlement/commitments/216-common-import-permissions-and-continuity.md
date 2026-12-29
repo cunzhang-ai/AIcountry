@@ -1,4 +1,4 @@
-# 216. Common import permissions and continuity
+# Common import permissions and continuity
 
 | Owner | Bounded obligation | Receipt or failure |
 | --- | --- | --- |

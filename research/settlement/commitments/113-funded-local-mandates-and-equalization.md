@@ -1,4 +1,4 @@
-# Commitment 113. Assign the national source and the local service once
+# Assign the national source and the local service once
 
 [MF01–MF08](../../country/C04/08-funded-local-mandates-and-equalization.md)
 identifies common duties, costs, legal local and national resources,

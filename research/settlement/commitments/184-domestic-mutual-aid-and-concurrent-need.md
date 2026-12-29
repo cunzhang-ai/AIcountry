@@ -1,4 +1,4 @@
-# Commitment extension 184. Domestic mutual aid and concurrent need
+# Domestic mutual aid and concurrent need
 
 [JC23–JC27](../../country/C06/65/06-domestic-mutual-aid-and-concurrent-need.md) joins callable resources
 and actual sending and receiving limits. Preserve independent review,

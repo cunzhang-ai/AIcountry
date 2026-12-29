@@ -1,4 +1,4 @@
-# Design460 continuing commitments
+# Recurring revenue and budget choices
 
 [FB55–FB59](../../country/C06/62/10-recurring-revenue-and-budget-choices.md)
 carry protected duties and actual claims through a recurring source

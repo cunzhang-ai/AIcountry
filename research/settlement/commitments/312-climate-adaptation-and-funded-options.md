@@ -1,4 +1,4 @@
-# Design399 commitment. Keep adaptation options and interim service funded
+# Keep adaptation options and interim service funded
 
 [ADP01–ADP08](../../country/C09/08/01-climate-adaptation-and-funded-options.md)
 requires real lead times, dated preparation and switch authority,

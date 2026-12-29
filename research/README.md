@@ -7,7 +7,7 @@ Start with the [national settlement](NATIONAL-SETTLEMENT.md) or the
 | Path | Contents |
 |---|---|
 | [country/](country/README.md) | Canonical chapters, authority map, and links across institutions |
-| [settlement/](OPERATING-BLUEPRINT.md) | Operating comparisons and the first governing programme |
+| [settlement/](OPERATING-BLUEPRINT.md) | [National commitments](settlement/commitments/README.md), operating comparisons and the first governing programme |
 | [status/](DESIGN-STATUS.md) | Current decisions, evidence, and unresolved questions |
 | [coverage/](COVERAGE-AUDIT.md) | Coverage of major national functions |
 | [authority/](AUTHORITY-AND-TRANSITION.md) and [founding/](FOUNDING-AND-STRESS.md) | Legal authority, transition, and stress cases |

@@ -1,4 +1,4 @@
-# Design502 continuing commitments
+# First elected programme
 
 [First elected programme](../first-elected-programme/01-from-first-mandate-to-first-delivery.md).
 Keep original teaching, care, protection, review, payments and pay

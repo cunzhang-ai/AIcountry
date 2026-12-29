@@ -1,4 +1,4 @@
-# Design365. Fund inspection, custody and physical receiving through a corridor loss
+# Fund inspection, custody and physical receiving through a corridor loss
 
 [BCR01–BCR06](../../country/C10/05/01-border-corridor-continuity-and-physical-receipt.md)
 assigns physical handling, inspection, lawful storage and next-call capacity

@@ -1,4 +1,4 @@
-# Commitment extension 177. Independent fiscal forecasts and dated release
+# Independent fiscal forecasts and dated release
 
 [DB21–DB25](../../country/C06/60/07-independent-fiscal-forecast-and-budget-release.md) preserves independent fiscal evidence,
 original proposals and legal claims, and the actual source and staffing

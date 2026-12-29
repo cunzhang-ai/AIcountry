@@ -1,4 +1,4 @@
-# Design491 continuing commitments
+# Education, care and scrutiny
 
 [Keep the shared opening calendar](../education-care-and-scrutiny/01-three-commitments-one-opening-calendar.md).
 Preserve due service, independent hearings, original claims, elected

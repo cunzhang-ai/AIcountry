@@ -1,4 +1,4 @@
-# Design340. Pay for scrutiny and continuity when material powers expire
+# Pay for scrutiny and continuity when material powers expire
 
 [PWR01–PWR06](../../country/C03/01/01-review-and-renewal-of-material-powers.md)
 assigns separate funding for the legislative agenda, evidence, affected

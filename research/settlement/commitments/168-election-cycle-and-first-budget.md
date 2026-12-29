@@ -1,4 +1,4 @@
-# Commitment extension 168. Election readiness and the first budget
+# Election readiness and the first budget
 
 [ECF01–ECF05](../../country/C06/11/01-readiness-trigger-and-paid-election.md)
 protects recurring election work, early lawful activation, funded count,

@@ -1,4 +1,4 @@
-# Design404 commitment. Review accumulated control and protect usable market alternatives
+# Review accumulated control and protect usable market alternatives
 
 [SCM01–SCM08](../../country/C05/11/11-successive-acquisitions-and-market-choice.md)
 requires bounded attribution, actual overlap, original clocks and independent

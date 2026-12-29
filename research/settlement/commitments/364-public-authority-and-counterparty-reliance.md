@@ -1,4 +1,4 @@
-# Design451 commitment. Preserve valid orders and separate reliance claims
+# Preserve valid orders and separate reliance claims
 
 [HT39–HT43](../../country/C03/19/09-public-authority-and-counterparty-reliance.md)
 carries operative authority, original receipt, supplier obligations and

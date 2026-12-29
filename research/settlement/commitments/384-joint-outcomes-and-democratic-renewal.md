@@ -1,4 +1,4 @@
-# Design471 continuing commitments
+# Joint outcomes and democratic renewal
 
 Carry each component's original due duties, accepted choices and remedies.
 The [worked renewal](../better-lives-and-country-choices/02-two-services-one-usable-route.md)

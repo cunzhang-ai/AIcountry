@@ -30,7 +30,7 @@ workers. Distinct resources inside a class remain non-interchangeable.
 | Provisional decisions, future starts and missed milestones | A phased new service cannot suspend an inherited claim or leave “readiness” under indefinite ministerial control | [C06 shortfall](../../country/C06/04-shortfall-and-continuity.md), [C14 opening](../../country/C14/02/01-opening-inventory.md) |
 
 These are known design dependencies, not findings that a particular current
-national law is invalid. The [54-selection mapping](inventory.json) ties
+national law is invalid. The [61-selection mapping](inventory.json) ties
 every choice to at least one function; it does not settle value disagreements,
 unreconciled source clauses or unfamiliar concepts. The bounded next package
 starts with the first four rows because their interaction determines who

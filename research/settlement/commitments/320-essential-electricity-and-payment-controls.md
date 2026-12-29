@@ -1,4 +1,4 @@
-# Design407 commitment. Protect physical electricity and reconcile paid current use
+# Protect physical electricity and reconcile paid current use
 
 [EPC01–EPC08](../../country/C09/19/05-essential-electricity-and-payment-controls.md)
 assigns actual receiving, separate due assistance, independent correction and

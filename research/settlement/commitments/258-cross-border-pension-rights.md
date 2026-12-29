@@ -1,4 +1,4 @@
-# Design345. Fund cross-border claim assistance and actual pension payment
+# Fund cross-border claim assistance and actual pension payment
 
 [Y30–Y35](../../country/C07/04/08-cross-border-pension-rights.md) assigns
 domestic liability, named liaison, ordinary receipt and authorized payment

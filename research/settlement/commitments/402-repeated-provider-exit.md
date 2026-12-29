@@ -1,4 +1,4 @@
-# Design489 continuing commitments
+# Repeated provider exit
 
 [Protect visits through repeated operator exit](../repeated-provider-exit/01-two-exits-and-an-ordinary-service-choice.md).
 Preserve the original service duty, worker rest, individual choice,

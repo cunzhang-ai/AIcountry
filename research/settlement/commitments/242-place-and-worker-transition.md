@@ -1,4 +1,4 @@
-# Design329. Place and worker transition
+# Place and worker transition
 
 [AT23–AT27](../../country/C05/18/06-place-and-worker-transition.md)
 requires matched household, town and host receiving during concentrated

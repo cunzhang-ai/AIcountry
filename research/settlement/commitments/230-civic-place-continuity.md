@@ -1,4 +1,4 @@
-# Design317. Civic-place continuity
+# Civic-place continuity
 
 [CPV01–CPV05](../../country/C11/04/01-open-access-and-usable-succession.md)
 preserves free ordinary access and fair use across maintenance,

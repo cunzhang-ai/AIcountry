@@ -1,4 +1,4 @@
-# Design494 continuing commitments
+# Opening funding and delivery
 
 The [first-round settlement](../../FIRST-ROUND-SETTLEMENT.md) keeps
 effective duties, original dates, live files, independent remedies and

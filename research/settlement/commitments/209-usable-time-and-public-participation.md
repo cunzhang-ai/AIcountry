@@ -1,4 +1,4 @@
-# Commitment extension 209. Usable time and public participation
+# Usable time and public participation
 
 [CS19–CS23](../../country/C01/03/08-usable-time-and-public-participation.md)
 joins usable time, paid support, independent review and real opportunity

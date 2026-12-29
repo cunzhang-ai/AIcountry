@@ -1,9 +1,7 @@
 # AIcountry: working framework for institutional research
 
-Revision: Design433 · 13 November 2026 · Proposed research method clarification.
-[Immediate predecessor](https://github.com/cunzhang-ai/AIcountry/blob/edition-1/research/2026-11-scoped-evidence-correction-across-decisions/predecessor-design-432/FRAMEWORK.md)
-· [Earlier Design83 record](https://github.com/cunzhang-ai/AIcountry/blob/edition-1/research/2026-10-democratic-repair-and-finite-attention/decision-record.md).
-No governing or contribution procedure is adopted by this revision.
+A proposed research method. For ordinary contributions, use the
+[short guide](../CONTRIBUTING.md).
 
 **Mission:** design institutions that improve people's lives and their
 practical ability to shape those institutions within material and ecological
@@ -115,9 +113,3 @@ trigger and condition for revisiting the decision; missing capacity stays
 explicit. More formalization, review volume or new prose is not proof of better
 lives. [Protection and continuation
 details](method/03-consistency-and-learning.md).
-
-These three detailed method files preserve all prior substantive sections
-and their source links. The [organization
-baseline](https://github.com/cunzhang-ai/AIcountry/blob/edition-1/research/2026-10-navigation-cleanup/predecessor-design-32/README.md) preserves
-the exact prior entry file. This relocation neither adopts a new procedure nor
-changes country law.

@@ -1,4 +1,4 @@
-# Design366. Verify tender independence and pay for actual reserve capacity
+# Verify tender independence and pay for actual reserve capacity
 
 [SC38–SC43](../../country/C04/05/10-independent-bids-and-protected-supply.md)
 funds proportionate evidence, reply, market evaluation, protected review

@@ -1,4 +1,4 @@
-# Design389 commitment. Fund simultaneous guarantee calls without sweeping service sources
+# Fund simultaneous guarantee calls without sweeping service sources
 
 [DB26–DB32](../../country/C06/60/10-public-guarantees-and-common-fiscal-risk.md)
 requires clear elected bounds, original instrument and trigger

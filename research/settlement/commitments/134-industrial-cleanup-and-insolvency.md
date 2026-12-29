@@ -1,4 +1,4 @@
-# Commitment extension 134. Industrial cleanup and insolvency
+# Industrial cleanup and insolvency
 
 [CLN01–CLN08](../../country/C09/21-industrial-cleanup-and-insolvency.md)
 requires usable urgent protection and closed-site assurance, a prior

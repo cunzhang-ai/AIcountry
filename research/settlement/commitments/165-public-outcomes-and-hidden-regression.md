@@ -1,4 +1,4 @@
-# Commitment extension 165. Public outcomes and hidden regression
+# Public outcomes and hidden regression
 
 [PCO01–PCO05](../../country/C14/04/03-comparable-outcomes-and-hidden-regression.md)
 separates observed conditions, comparative evidence and causal claims.

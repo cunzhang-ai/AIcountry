@@ -1,4 +1,4 @@
-# Design375 commitment. Deliver public records by the time they can be used
+# Deliver public records by the time they can be used
 
 [OA01–OA07](../../country/C04/03/04-public-records-and-useful-time-access.md)
 requires dated intake, actual source custody, independent retrieval

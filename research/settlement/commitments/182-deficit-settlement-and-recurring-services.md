@@ -1,4 +1,4 @@
-# Commitment extension 182. Deficit settlement and recurring services
+# Deficit settlement and recurring services
 
 [FB26–FB30](../../country/C06/62/05-deficit-settlement-and-recurring-services.md) separates eligible
 legacy balances, funded current continuity and recurring authority.

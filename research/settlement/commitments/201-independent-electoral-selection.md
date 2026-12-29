@@ -1,4 +1,4 @@
-# Commitment extension 201. Independent electoral selection
+# Independent electoral selection
 
 [EA21–EA25](../../country/C03/09/06-independent-electoral-selection.md)
 separates constitutional and election legal-source appointments

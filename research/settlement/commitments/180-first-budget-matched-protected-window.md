@@ -1,4 +1,4 @@
-# Commitment extension 180. First-budget matched protected window
+# First-budget matched protected window
 
 [JC18–JC22](../../country/C06/65/05-matched-protected-window-and-second-call.md) joins distinct original duties,
 qualified routes and dated sources across successive windows.

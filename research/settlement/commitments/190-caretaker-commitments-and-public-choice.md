@@ -1,4 +1,4 @@
-# Commitment extension 190. Caretaker commitments and public choice
+# Caretaker commitments and public choice
 
 [HT13–HT17](../../country/C03/19/04-caretaker-commitments-and-public-choice.md) joins prior acts,
 legal effect and dated liabilities to the actual first budget.

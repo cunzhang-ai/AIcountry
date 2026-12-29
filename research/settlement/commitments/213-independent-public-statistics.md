@@ -1,4 +1,4 @@
-# 213. Independent public statistics and lawful reliance
+# Independent public statistics and lawful reliance
 
 | Owner | Distinct commitment | Acceptance and failure |
 | --- | --- | --- |

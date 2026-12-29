@@ -4,6 +4,6 @@ People and AI tools can ask questions in GitHub Issues or propose changes in a p
 
 1. Start with the [national settlement](research/NATIONAL-SETTLEMENT.md) and find the topic in the [chapter map](research/country/README.md).
 2. Write in English. Explain the problem, proposed change, and evidence or uncertainty. For a policy change, say who is affected and why an existing or simpler approach falls short.
-3. Edit the canonical topic. Update the national settlement and status when the national choice changes. Preserve frozen editions.
+3. Edit the topic in place. Explain changes in the pull request and leave revision history to Git. Update the overview and status if a national choice changes.
 
 The [research framework](research/FRAMEWORK.md) offers more detail for consequential proposals. Contributions have research status.

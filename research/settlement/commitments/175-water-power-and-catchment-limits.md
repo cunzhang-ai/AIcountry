@@ -1,4 +1,4 @@
-# Commitment extension 175. Water, power and catchment limits
+# Water, power and catchment limits
 
 [WS21–WS25](../../country/C09/16/05-water-power-and-catchment-limits.md) keeps power capability, lawful
 water permissions, actual downstream and electricity receiving,

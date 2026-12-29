@@ -1,4 +1,4 @@
-# Design493 continuing commitments
+# Opening disposition
 
 [Carry existing and incremental duties separately](../opening-disposition/01-first-budget-and-continuity-choice.md).
 Keep already due visits, drinking water, workforce obligations and

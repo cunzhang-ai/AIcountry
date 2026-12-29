@@ -1,4 +1,4 @@
-# Design355. Fund evidence, elected scrutiny and continuing repair
+# Fund evidence, elected scrutiny and continuing repair
 
 [PCO11–PCO16](../../country/C14/04/05-review-major-laws-in-operation.md)
 assigns a due decision to an elected body and separately prices independent

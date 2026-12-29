@@ -1,11 +1,9 @@
 # Democratic power and ordinary law
 
-Design189 · Current research choices, not enacted law or renewed final review
-
-The canonical topics own their clauses. This page states current selections,
-real alternatives and unresolved objections; source observations, adopted law,
-paid receiving and better lives are separate. [Prior full working register](https://github.com/cunzhang-ai/AIcountry/blob/edition-1/research/history/06-current-research/07-former-democratic-register.md)
-retains earlier reasoning and superseded queues without reviving them.
+The [national settlement](../../NATIONAL-SETTLEMENT.md) sets out the proposal.
+The [chapters](../../country/README.md) give the detailed rules. These comparisons
+identify alternatives and unresolved objections. Adoption, delivery and outcomes
+each require separate evidence.
 
 | Decision | Current choice and real alternative | Unresolved objection / canonical owner |
 |---|---|---|

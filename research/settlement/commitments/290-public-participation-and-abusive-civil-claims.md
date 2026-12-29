@@ -1,4 +1,4 @@
-# Design377 commitment. Fund early civil protection and its execution
+# Fund early civil protection and its execution
 
 [APS01–APS07](../../country/C08/13/08-public-participation-and-abusive-civil-claims.md)
 requires paid intake, independent counsel and court review, protected

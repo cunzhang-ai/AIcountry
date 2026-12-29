@@ -1,4 +1,4 @@
-# Commitment extension 140. Effective take-up and early benefit delivery
+# Effective take-up and early benefit delivery
 
 [TU01–TU12](../../country/C04/12-effective-take-up-and-early-benefit-delivery.md) joins the public debtor, source custodian,
 qualified decision owner, payer and independent reviewer. Count established

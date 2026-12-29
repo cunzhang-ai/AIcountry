@@ -1,4 +1,4 @@
-# Design401 commitment. Recognize covered claims and pay for usable local protection
+# Recognize covered claims and pay for usable local protection
 
 [DMR01–DMR08](../../country/C04/01/03-domestic-recognition-and-local-protection.md)
 assigns the product finding, local inspection, warning, review and service

@@ -1,4 +1,4 @@
-# Commitment extension 124. Adaptive home support
+# Adaptive home support
 
 Design211 specifies [HS01–HS08](../../country/C07/25-adaptive-home-support.md).
 The existing public care guarantee has a protected individual floor,

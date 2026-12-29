@@ -1,4 +1,4 @@
-# Design362. Reserve shared budget room and test actual recurring delivery
+# Reserve shared budget room and test actual recurring delivery
 
 [FB42–FB47](../../country/C06/62/08-forward-budget-and-shared-commitments.md)
 charges earlier and proposed uses to one elected path, leaves an explicit

@@ -1,4 +1,4 @@
-# Design507 continuing commitments
+# First-round mandate
 
 [First mandate and supply](../first-round-mandate/01-decisions-and-conditions.md).
 Carry valid existing rights, lawful prior mandates and original deadlines.

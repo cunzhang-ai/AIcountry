@@ -1,4 +1,4 @@
-# Design394 commitment. Fund collection, independent receiving and closure separately
+# Fund collection, independent receiving and closure separately
 
 [MW01–MW08](../../country/C09/06/01-municipal-waste-and-safe-receiving.md)
 requires an accessible household route, accepted processing or disposal,

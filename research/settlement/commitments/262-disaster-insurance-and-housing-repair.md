@@ -1,4 +1,4 @@
-# Design349. Fund temporary housing, independent repair review and lawful receiving
+# Fund temporary housing, independent repair review and lawful receiving
 
 [FR14–FR19](../../country/C09/07/04-insurance-proceeds-and-safe-housing-repair.md)
 separates owed insurance, proceeds custody, staged repair, temporary

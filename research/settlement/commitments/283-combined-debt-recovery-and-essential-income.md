@@ -1,4 +1,4 @@
-# Design370 commitment. Preserve the same essential income once
+# Preserve the same essential income once
 
 [DCR01–DCR06](../../country/C08/13/07-combined-debt-recovery-and-essential-income.md)
 requires the executing authority to reserve only a verified collectible

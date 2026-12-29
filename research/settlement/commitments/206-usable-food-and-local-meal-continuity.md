@@ -1,4 +1,4 @@
-# Commitment extension 206. Usable food and local meal continuity
+# Usable food and local meal continuity
 
 [FM01–FM05](../../country/C09/09/01-usable-food-and-local-meal-continuity.md)
 links cash, kitchen, water, electricity, delivery and actual suitable

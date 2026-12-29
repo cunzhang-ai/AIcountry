@@ -1,4 +1,4 @@
-# Design351. Fund combined schedule correction and actual care
+# Fund combined schedule correction and actual care
 
 [I30–I35](../../country/C05/06/09-coordinated-benefit-withdrawal.md)
 assigns the competent elected fee and benefit sources, dated temporary

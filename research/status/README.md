@@ -9,9 +9,7 @@ remaining objection. Canonical chapters own the clauses.
 3. [Personal security, work and services](current/03-living-standards-and-work.md).
 4. [Country operation and future change](current/04-country-operation-and-scoped-support.md).
 
-[Original61-selection map](01-current-selections.md) retains inherited identities;
-[legacy conflicts](02-legacy-conflicts.md) retain actual authority and migration
-limits. [Preserved working narratives](https://github.com/cunzhang-ai/AIcountry/blob/edition-1/research/history/06-current-research/README.md)
-contain the complete older chronology and superseded queues. Actual law, funded
-receiving and observed outcomes remain different from research selections;
-none of these indexes adopts a procedure or renews a changed proposal's review.
+The [baseline selections](01-current-selections.md) identify dependencies
+across public functions. [Conflicts with existing rules](02-legacy-conflicts.md)
+show where a transition needs legal authority. See the [evidence table](current/06-national-choices-and-evidence.md)
+for the limits of the comparisons.

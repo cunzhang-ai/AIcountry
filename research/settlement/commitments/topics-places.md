@@ -1,0 +1,60 @@
+# Housing, infrastructure and the environment
+
+[National commitments](README.md) · [Chapter map](../../country/README.md)
+
+## Homes and land
+
+- [Affordable housing and reimbursement exposure](195-affordable-housing-and-refund-exposure.md)
+- [Community relocation and host capacity](174-community-relocation-and-host-capacity.md)
+- [Disaster housing and recovery](129-disaster-housing-and-recovery.md)
+- [Fund coverage and usable protection on the same dates](284-housing-warmth-and-budget-coverage.md)
+- [Fund temporary housing, independent repair review and lawful receiving](262-disaster-insurance-and-housing-repair.md)
+- [Household protection and usable receiving](200-household-protection-and-usable-receiving.md)
+- [Housing loss and secure receiving](148-housing-loss-and-secure-receiving.md)
+- [Housing preservation and net supply](245-housing-preservation-and-net-supply.md)
+- [Keep return enforceable while adding suitable homes](337-housing-redevelopment-and-secure-return.md)
+- [LU commitments: public-rule decisions and actual serviced land](85-development-permission-and-serviced-land.md)
+- [Pay for a safe housing transition when a job ends](257-employment-linked-housing.md)
+- [Practical tenancy, newcomer supply and the cost of rent remedies](99-private-rents-tenure-and-housing-entry.md)
+- [Public acquisition: actual rights, replacement and paid continuity](58-country-gaps-and-public-acquisition.md)
+- [Qualify coverage, safe housing and loss finance separately](286-home-insurance-exit-and-safe-transition.md)
+- [Rental entry and lawful income](244-rental-entry-and-lawful-income.md)
+- [Safe home temperatures and continuity](138-safe-home-temperatures-and-continuity.md)
+- [Transport, housing and land receipts](229-transport-housing-and-land-receipts.md)
+
+## Energy, water and transport
+
+- [Carry a common fare through a full cash cycle](345-integrated-fares-and-operator-settlement.md)
+- [Carry physical water and the next protected duties](319-multi-season-water-reserves.md)
+- [Electricity flexibility and service recovery](387-electricity-flexibility-and-service-recovery.md)
+- [Energy claims and useful-time protection](197-energy-claims-and-useful-time.md)
+- [Essential energy shock and affordability](193-essential-energy-shock-and-affordability.md)
+- [Fund large connection phases and charge attributable exit costs](287-large-grid-connections-and-paid-capacity.md)
+- [Keep an electricity promise through physical or seller failure](106-electricity-service-and-grid-access.md)
+- [Maintenance and service continuity](162-maintenance-and-service-continuity.md)
+- [Paid-country and limited public-logistics commitments](75-paid-country-and-shared-logistics.md)
+- [Pay for access and independent reopening](296-shared-street-works-and-protected-access.md)
+- [Pay for safe water through qualified return](303-small-water-supplies-and-safe-receipt.md)
+- [Preserve useful service through an electricity outage](107-essential-service-outage-continuity.md)
+- [Protect physical electricity and reconcile paid current use](320-essential-electricity-and-payment-controls.md)
+- [Staged grid restoration and essential service receipt](172-staged-grid-restoration-and-essential-receipt.md)
+- [Territorial capital and basic access](161-territorial-capital-and-basic-access.md)
+- [Water allocation, public service and source commitments](82-water-allocation-and-service.md)
+- [Water, power and catchment limits](175-water-power-and-catchment-limits.md)
+
+## Natural resources, food and environmental protection
+
+- [Clean air and cumulative exposure](144-clean-air-and-cumulative-exposure.md)
+- [Climate budgets and essential continuity](152-climate-budgets-and-essential-continuity.md)
+- [Count safe food that actually reaches people](338-food-reserve-release-and-replenishment.md)
+- [Durable climate settlement](412-durable-climate-settlement.md)
+- [Ecological loss and verified replacement](233-ecological-loss-and-replacement.md)
+- [Fund collection, independent receiving and closure separately](307-municipal-waste-and-safe-receiving.md)
+- [Fund environmental noise correction and independent verification](256-sleep-and-cumulative-noise.md)
+- [Fund protection at legacy sites and the later monitoring tail](276-legacy-contamination-and-long-term-protection.md)
+- [Industrial cleanup and insolvency](134-industrial-cleanup-and-insolvency.md)
+- [Keep adaptation options and interim service funded](312-climate-adaptation-and-funded-options.md)
+- [Long-horizon choice](425-long-horizon-choice.md)
+- [Mineral title, safe operation, finite wealth and successor commitments](80-finite-resources-and-mineral-rights.md)
+- [Product repair and material responsibility](150-product-repair-and-material-responsibility.md)
+- [Usable food and local meal continuity](206-usable-food-and-local-meal-continuity.md)

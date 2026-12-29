@@ -1,4 +1,4 @@
-# Design465 continuing commitments
+# Public AI portfolio and common inputs
 
 [DP89–DP94](../../country/C11/09/19-public-ai-portfolio-and-common-inputs.md)
 carry original protected capacity, local access and independent

@@ -1,4 +1,4 @@
-# Design414 commitment. Fund decisions that can be made before the useful deadline
+# Fund decisions that can be made before the useful deadline
 
 [T37–T42](../../country/C14/06/11-first-programme-before-outcomes-are-known.md)
 requires the same early commitment on the same evidence, paid options

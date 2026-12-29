@@ -1,4 +1,4 @@
-# Design328. Technology gains and paid time
+# Technology gains and paid time
 
 [AT18–AT22](../../country/C05/18/05-technology-gains-and-paid-time.md)
 allocates observed net time through lawful bargaining, dated public

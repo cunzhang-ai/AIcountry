@@ -40,6 +40,4 @@ and the prospective schedule, not empirical optima. Source costs remain unknown.
 separates normative sources, same-controller critique, proposed research choice,
 actual lawful authority, paid readiness and outcomes. New constitutional/ordinary
 rules require actual prior procedures/holds and cannot approve themselves.
-[Current status](../../DESIGN-STATUS.md) now separates active choices from the
-[complete prior summaries](https://github.com/cunzhang-ai/AIcountry/blob/edition-1/research/history/06-current-research/README.md).
-Next compare a whole offer against strong retain/repair, not a new PI parameter.
+[Current choices and alternatives](../../DESIGN-STATUS.md)

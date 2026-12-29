@@ -1,4 +1,4 @@
-# Commitment extension 178. Service headroom and a usable local budget
+# Service headroom and a usable local budget
 
 [LD09–LD13](../../country/C04/10/03-service-headroom-and-usable-budget.md) keeps service caps, appropriations,
 early cash, staff, resident access and continuing claims separately

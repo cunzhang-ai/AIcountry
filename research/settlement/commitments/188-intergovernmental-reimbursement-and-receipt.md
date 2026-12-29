@@ -1,4 +1,4 @@
-# Commitment extension 188. Public reimbursement and resident receipt
+# Public reimbursement and resident receipt
 
 [MF09–MF13](../../country/C04/08/03-reimbursement-and-resident-receipt.md) keeps a funded
 resident route and the public liability settlement separate.

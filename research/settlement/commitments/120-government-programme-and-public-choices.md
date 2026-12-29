@@ -1,4 +1,4 @@
-# Commitment 120. Carry a public programme from formation to lawful delivery
+# Carry a public programme from formation to lawful delivery
 
 [GP01–GP08](../../country/C03/20-government-programme-and-public-choices.md)
 assigns optional estimates to existing Assembly analysts, actual formation
