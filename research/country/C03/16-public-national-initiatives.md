@@ -1,42 +1,55 @@
 # C03. People can put an ordinary national proposal before the Assembly
 
-Design174 ·4November2026 · NI01–NI22 proposed statutes and reserved constitutional option, not an adopted procedure
+*Edition 2 working proposal · [Democratic government](../C03-democratic-government.md)*
 
-**Choose a public national agenda initiative without a member sponsor.**
-Enough actual electors supporting a stable ordinary national proposal earn
-paid preparation, a protected hearing and a recorded Assembly disposition.
-They do not enact law, appropriate money or call a referendum. The Assembly
-may reject the proposal, with public reasons and accountable votes.
+**National electors can require the Assembly to decide a question.** They
+need no party, minister or legislator to sponsor it. The Assembly may say
+no. It must hear affected people, vote publicly on the request and explain
+its decision. Signing gives the proposal time on the floor. Only the
+legally required votes can change the law or authorize spending.
 
-A2/C03 already recognise public origination. Opposition/member agenda, [resident
-panels](24-resident-deliberation-and-elected-response.md), local LR petitions, constitutional A9/RR and territorial TS routes
-already exist. NI supplies the missing ordinary national implementation,
-without borrowing their threshold, electorate, finance or prior approval.
-Existing E19/NP/B19/B20 failure-correction institutions are retained.
+## From a public request to a vote
 
-| Canonical part | Positive selection |
-|---|---|
-| [NI01–NI04: origin and scope](16/01-origin-scope-and-assistance.md) | Public initiative without an MP, clear scope, ordinary-language help and pinned meaning |
-| [NI05–NI08: actual support](16/02-support-verification-and-privacy.md) | One-thousandth opening-electorate threshold,180-day collection, actual assent, safe sources and reviewable count |
-| [NI09–NI12: actual consideration](16/03-hearing-disposition-and-succession.md) | Hearing byQ+60, recorded disposition byQ+180, one bounded funded drafting route and protected successors |
-| [NI13–NI16: source and future change](16/04-finance-source-transition-and-rivals.md) | Honest issue-finance boundary, paid capacity, exact migration and real representative/direct-vote rivals |
+1. [Open a proposal](16/01-origin-scope-and-assistance.md) in ordinary
+   language with help from Assembly staff. One national elector serves
+   as the initial contact. Once collection opens, the organizer can quit
+   but cannot cancel the question or change what people signed.
+2. [Collect support](16/02-support-verification-and-privacy.md) for 180 days.
+   The threshold is one thousandth of the opening national electorate,
+   rounded up. Each person may withdraw privately until close. Election
+   staff verify support and notify the Assembly directly.
+3. [Secure a hearing and a decision](16/03-hearing-disposition-and-succession.md).
+   Qualification reserves a hearing within 60 days and a recorded floor
+   decision within 180. The Assembly may authorize one funded drafting
+   period with a final vote due within 360 days of qualification.
+   A replacement bill cannot stand in for an answer to the original request.
+4. [Fund and challenge the process](16/04-finance-source-transition-and-rivals.md).
+   Existing staff, independent records and courts must work through an
+   election. A missed vote remains owed. No missed date enacts the proposal.
 
-[NI17–NI22](16/06-public-confirmation-of-service-withdrawal.md) select a separate
-prospective constitutional option for elector confirmation of one defined
-withdrawal after ordinary enactment. The opening agenda initiative confers no
-right to call that poll.
+## Could a sponsor bury an unwelcome question?
 
-Thresholds and calendars are contestable normative hypotheses. A meaningful
-minority can require consideration; it cannot cast Assembly votes or claim
-that support for an agenda is consent to a materially different final bill.
-Human/AI assistance and future media preserve actual principal, scope,
-revocation and meaning, with practical non-digital participation.
+Imagine a contractor funds three groups seeking changes to public bidding.
+One group asks for open competition. On day 170, after officials promise
+the contractor an extension, its organizer asks to cancel collection.
+The other two groups offer a voluntary code instead.
 
-[Country choice and examples](../../settlement/public-initiatives/README.md)
-separate verified support, public hearing, statutory enactment and actually
-received change. Actual source, parliamentary capacity, independent affected
-judgment and democratic outcomes remain unproved; current law/permissions hold.
+Under the earlier rule, notice of cancellation would have been enough.
+Here the public collection stays open. Staff show any established common
+control, keep each proposal and its support separate, and hear directly
+from affected bidders and workers. If the first proposal qualifies, the
+Assembly must answer it even if the contractor and every party oppose it.
+A vote for the voluntary code cannot answer the question of open bidding.
 
-[AR01–AR05](16/05-hearing-people-without-a-national-vote.md) provides
-a distinct protected input route for people directly affected by a
-live measure. The NI elector-support and agenda rules retain their scope.
+Keeping abandoned proposals open costs staff time. It also leaves wealthy
+sponsors able to buy publicity. Compare the [other routes and costs](../../settlement/public-initiatives/README.md)
+against this hypothetical case. Test whether an unaffiliated group can
+still obtain timely help, a hearing and a vote during a crowded budget
+session. Actual capacity and the relative influence of money remain open.
+
+[Resident panels](24-resident-deliberation-and-elected-response.md),
+[people affected without a national vote](16/05-hearing-people-without-a-national-vote.md)
+and individual rights claims keep their own forms of access.
+[Public confirmation of a service withdrawal](16/06-public-confirmation-of-service-withdrawal.md)
+requires separate constitutional authority. An ordinary initiative cannot
+call that poll.

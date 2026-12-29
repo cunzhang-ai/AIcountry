@@ -11,3 +11,41 @@
 **PCO35 — Test gains in receipt and later living conditions separately.** Where participation in a new route makes outcomes more visible, keep both the original eligible population and the observed coverage visible through review. Price verification and support, include people outside the ordinary channel through a lawful proportionate method, and check that paid effort did not shift harm to another service. AI may reproduce subgroup figures and compare alternative mechanisms. Accountable owners establish interpretation, qualified operation and a lawful vote. Reopen when a result changes under a corrected denominator, an affected group is missing or a qualified rival shows a larger usable improvement.
 
 [Worked comparison using original public data](../../../settlement/comparative-country-validation/01-observed-gaps-and-first-budget.md) · [Matched living conditions](07-better-lives-and-country-choices.md).
+
+## A decision that averages cannot settle
+
+Apply the [first independent option](../../C01/02-social-commitments.md)
+when an ordinary budget or review already compares material alternatives.
+The sponsoring authority explains whose consent or permission is currently
+unavoidable, whether it is justified, and what each option would change.
+Give the people affected a private way to challenge that diagnosis. Include
+the strongest alternative proposed outside the sponsoring office.
+
+For example, a town has one free room on Saturdays. A popular orchestra
+could move there from a suitable venue and avoid a long walk. A group of
+young carers can currently meet only at the premises of the organization
+they want to criticize. Both uses are lawful and optional. Assume equal
+cost and no feasible shared hours. Offer the room to the carers for the
+term under published criteria open to any comparable group. The strongest
+reason is that they could meet without asking the subject of their
+criticism. The town must offer the same terms to critics of the council.
+No official may require a membership list or a statement of beliefs.
+
+Now suppose the previous venue has stairs and some musicians cannot enter.
+The orchestra also lacks a usable place. Investigate an accessible exchange,
+a different night or paid access elsewhere. For materially equal claims
+that remain, use a neutral rotation under published booking rules. Staff
+cannot rank art against political criticism. Preserve any enforceable accommodation
+claim independently of optional booking.
+
+Use the ordinary elected budget, [public space rules](../../C11/04-shared-places-and-association.md)
+and review route. No new office, application or permanent category of
+preferred users follows. The council states why it chose this use, the
+displaced benefit and when the booking ends. Courts can correct unlawful
+exclusion. Elected bodies retain the lawful tradeoff.
+
+Check actual access at renewal. Did the group have to ask the same person
+for a key? Did the musicians lose their only rehearsal? Would a simple change
+in opening hours suffice? Protect current bookings and lawful private
+association. Drop the preference if it encourages people to exaggerate
+dependence or distorts choices without giving people usable alternatives.

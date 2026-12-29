@@ -47,6 +47,27 @@ perishable goods, worker and carrier claims, evidence and lawful release
 through a tested alternate site or manual process. Existing trade contracts,
 licenses and appeal clocks need a successor before institutional transfer.
 
+## Pressure to delay a lawful shipment
+
+Under the proposed [civilian trade policy](02-external-relations-and-migration.md#civilian-trade-under-pressure),
+a minister cannot quietly give effect to a foreign ultimatum by moving a
+shipment to the back of the queue. If a credible report points to political
+delay, the border steward immediately preserves the original queue, instructions,
+inspection findings and treatment of comparable cargo outside the contested
+command. Give the carrier and affected receiver safe notice and direct access
+to the [competent court](../C08/17/01-forum-and-receiving.md) before the last
+usable departure, including from abroad. No diplomatic referral is required.
+
+The responsible officer must justify any hold under existing law. A specific
+diversion or safety concern goes to the competent inspector. Where safe and
+lawful, separate the affected lot and clear the rest on its original priority.
+The court can order the responsible office to restore lawful priority and
+complete a due release. An unconflicted, preassigned officer executes a
+blocked order within the same authority. Fund the alternate officer, urgent
+review and interpretation before relying on this route. Audit departure
+and seek confirmation from the receiving utility. A missed sailing remains
+a loss even after a successful appeal.
+
 The [decision record](https://github.com/cunzhang-ai/AIcountry/blob/edition-1/research/2026-10-service-boundaries/decision-record.md)
 compares distinct powers with coordinated clearance against a unified border
 command and dispersed queues. Actual treaties, geography, product hazards,

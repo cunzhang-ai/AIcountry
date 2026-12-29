@@ -57,11 +57,17 @@ last village commercially, compare paying for those trips with direct
 public service. Keep due transport running while deciding. Protect
 drivers' wages and riders' access under either outcome.
 
-Procurement buys
-defined outputs; public construction creates a public asset; a grant purchases
-a specified public benefit/access or knowledge obligation; a loan needs a
-credible repayment basis; equity purchases paid title, voting, return and
-exit terms. Do not disguise a grant as a recoverable loan, or require care,
+For [shared equipment](../07/01-purpose-investment-and-authority.md),
+distinguish payment for keeping qualified sessions available from charges
+for individual jobs. Compare the total cost with actual alternatives,
+including voluntary pooling. Verify fulfilled bookings and refusals before
+renewal. A public payment for availability cannot also appear in a user's
+bill for the same cost.
+
+Procurement buys defined outputs. Public construction creates a public
+asset. A grant buys a defined public benefit or obligation to share
+knowledge. A loan needs a credible repayment plan. Equity purchases
+title, voting rights, a claim on returns and agreed terms of exit. Do not disguise a grant as a recoverable loan, or require care,
 prevention and common knowledge to pass a portfolio-wide profit hurdle.
 Public-enterprise commercial and compensated noncommercial accounts remain
 separate, with minority and service-user protections.

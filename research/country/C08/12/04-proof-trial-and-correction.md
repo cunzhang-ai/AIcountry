@@ -50,6 +50,25 @@ check of each element on sufficient lawful facts. Prosecutors cannot threaten
 charge multiplication or extra punishment solely for exercising trial rights;
 no admission removes defense, review or the separate proof/authority questions.
 
+**Resolving theft.** If the evidence falls short, decline the
+charge without conditions. Even with sufficient evidence, presume
+unconditional noncharge for an isolated nonviolent taking causing limited
+harm. Assess interruption, reliance, intimidation and cumulative loss from
+acts actually linked by evidence. Hear the affected person's account safely
+if offered. Explain any departure by identifying the concrete harm that
+requires a public response beyond recovery or prevention alone. Use
+[independent review](../25/06-case-direction-and-independent-abuse-cases.md)
+on either side and Q11 protection against adverse disclosure.
+
+Test whether a charge is justified before suggesting diversion. For theft,
+never condition closure on payment, meeting the victim, accepting support
+services or an admission. A lawful diversion offer must give a feasible end date,
+a free option and a binding undertaking that completion ends prosecution
+for that conduct. Inability or provider failure excuses the affected term.
+On refusal or withdrawal review the original evidence and public interest
+without penalty. No unpaid balance can reopen a closed case. [Property and
+loss claims](../13/03-wrongs-and-accountable-defendants.md) remain separate.
+
 An independent legally accountable human court conducts a fair public hearing,
 with narrow reasoned privacy limits. Accused persons can remain silent, contest
 material proof and witnesses and present their own evidence. Accommodations

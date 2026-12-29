@@ -78,10 +78,22 @@ their own authority. A child's school claim cannot decide another person's
 medical consent. Use the [funded interim route](../C04/06/06-essential-service-duty-while-responsibility-is-disputed.md)
 for covered disputes over responsibility.
 
+## When towns disagree
+
+For [essential home support after a move](../C04/09/04-funding-portable-essential-support.md),
+the town where the person needs care arranges the visit. The original
+town keeps its lawful share. If either office puts the visit at risk,
+the first receiver must call the national care duty officer immediately.
+The person can also call directly. If timely local care fails, the officer
+must arrange paid cover with the person's agreement. Neither town has a
+veto. Treasury pays within the authorized limit when the ordinary payer
+cannot pay in time. The resident need never carry an invoice between
+offices.
+
 During a [move](../C04/09-cross-local-service-continuity.md) or dispute
 over territorial status, maintain existing duties until funded lawful
-successors accept them. Budget for interpreters, journeys and overlapping
-operations. Access cannot depend on language, affiliation or a political
+successors accept them or the duty otherwise lawfully ends. Budget for
+interpreters, journeys and overlapping operations. Access cannot depend on language, affiliation or a political
 position. During shortages, identify the lawful temporary priority,
 provide available safe interim help and keep unmet claims open. Wealth
 and digital access cannot decide priority. Keep reasons and independent

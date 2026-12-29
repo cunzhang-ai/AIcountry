@@ -9,6 +9,9 @@ cannot veto its replacement.
 
 - **Before polling**, [electoral officers](C03/13/01-persons-homes-and-correction.md)
   must follow a shared registration error beyond the first complaint.
+- **Between elections**, [one in a thousand national electors](C03/16-public-national-initiatives.md)
+  can require a hearing and recorded Assembly decision. A sponsor cannot
+  withdraw the question once collection opens.
 - **In the Assembly**, the opposition can [obtain evidence and question ministers](C03/03-opposition-courts-and-handover.md).
   A majority of all seats can [require a public vote on the government](C03/06-government-formation-and-caretaker.md)
   even if the Speaker and deputy refuse to preside.

@@ -16,6 +16,13 @@ while people can still be heard. Local staff must help people reach a safe
 alternative at the same time. A real danger at one site can still require
 immediate evacuation.
 
+**Keep civilian trade open during a dispute.** When a supplier demands
+that we block another country's drinking water supplies, [refuse that
+condition](C10/02-external-relations-and-migration.md#civilian-trade-under-pressure).
+Offer mediated talks and buy independent cover before the last order time.
+The [ceasefire case](C10/15/03-exit-continuity-and-accountability.md#the-price-of-refusing-an-ultimatum)
+shows what that choice costs and who bears the risk if talks fail.
+
 ## Contents
 
 1. [Ordinary public safety, disaster response and emergency limits](C10/01-public-safety-and-emergencies.md): RX01–RX26 covers rights, expiry, ordinary services, independent review and delivery of remedies.

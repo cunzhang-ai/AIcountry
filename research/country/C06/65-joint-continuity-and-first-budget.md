@@ -49,3 +49,26 @@ capacity on their own dates.
 [T31–T36](../C14/06/10-first-programme-through-recovery.md) carries missed
 work, incoming needs and independent review through the same funded
 windows after a service reopens. Verify the next ordinary cycle.
+
+## How to choose when the cheaper backup can also fail
+
+Choose the lowest full cost among equally protective offers. Verify each
+due service through the stated common failure and the next call. Include public,
+cooperative and private offers. Require the elected sponsor to identify
+the price of independence separately when it is material. If all offers
+fail, say exactly who remains exposed and seek a funded correction.
+Use [scarcity law](05-cross-system-scarcity.md) for an actual collision.
+
+For additional protection beyond the legal minimum, give weight to
+whether the same person or organization can still block every usable
+option. Explain any choice to leave that dependence in place and what
+else the budget buys. This is a [political judgment](../C01/02-social-commitments.md).
+It cannot override existing claims, local competence or a prior allocation.
+Use ordinary budget scrutiny, with no separate certificate.
+
+In the [two-town budget](../../settlement/first-country-resource-account/03-a-country-under-pressure.md),
+keep the independently callable relief crew, retain a separately executable
+grant and defer the extra library hours. A smaller contract should replace
+the backup at renewal if it protects the same users through both Mondays.
+Check lost shifts, actual visits and the next council payment as well as
+the annual cost. Test [the same day under a hostile cabinet](../C13/26-two-towns-one-budget.md).

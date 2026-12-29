@@ -53,6 +53,7 @@ no unlimited personal compute entitlement or permanent relationship dossier.
 | Routine administration | Authorized rule/records officer can delegate narrow favorable/reversible calculations or uncontested payments within exact law, ceiling and quick correction. No fresh click for every payment; no final adverse essential effect by unattended AI. |
 | Clinical/learning/inspection options | Actual qualified professional controls relevant judgment/support, HC learning and TS operating domain; patient/student/worker is no fictional fallback. |
 | Infrastructure maintenance/safety | Actual operator may use forecasts and independently qualified bounded minimum-risk automation. New site allocation, coercion, personal target or resource burden needs its own competent source. |
+| [Joint service planning](../02-public-ai-capability.md) | Each service owner may authorize an assistant to seek compatible offers and propose revisions. Staff verify the complete arrangement. Planning authority carries no power to book resources, exclude rival designs or alter a service. |
 | Democratic/evidence scenarios | Assembly/EV/source owners control their respective law/facts/publication. Expose alternatives and missing inputs; no personalized government political ranking or model veto over legislation. |
 
 **DP04 — Admit a task through its actual owner.** The public/sector authority

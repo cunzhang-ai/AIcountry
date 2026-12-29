@@ -22,6 +22,35 @@ votes. The council still has to decide the service and fund any change.
 Other towns sharing the driver must settle their own commitments before
 any joint promise. A common model cannot book the same shift twice.
 
+## Negotiate a plan without assembling a passenger list
+
+In the [two-town exercise](../C11/02-public-ai-capability.md), each operator
+can answer a proposal locally with a time range, a conflict, a counteroffer
+or an uncertainty. Share the minimum useful condition, such as “keep the
+17:48 pickup.” A rider can try changes privately with an assistant or tell
+a dispatcher by phone. A driver can demonstrate a different boarding bay.
+Keep names, personal routines and raw demonstrations with their holders.
+If repeated queries might identify someone, stop the exchange and let
+the local office test the plan privately. Disclose only safe findings.
+
+Each office may let its agent exchange proposals within a revocable
+mandate. Either can reply on paper, use another tool or meet directly.
+Show both offices what changed, what remains disputed and what needs
+checking. Ask about unmet demand at the actual stops and by phone,
+including people who stopped trying. Silence leaves a gap.
+A proposal that serves more recorded trips may still cost someone their
+only ride. Put that loss and the alternatives before the decision-makers.
+
+Anyone can dispute a supposed constraint. A legal rest period binds. A
+preferred parking bay may be negotiable. Give a reviewer outside the
+planning team lawful access to the relevant evidence. Keep a direct
+route for a rival plan excluded by the model's assumptions. At the agreed
+cutoff report what remains untested. An unsuccessful search cannot prove
+that no solution exists. Each operator must confirm the same current plan
+under its own authority before committing vehicles to the joint change.
+If an offer lapses, tell both towns, remove it from dependent proposals
+and honor prior bookings.
+
 ## Give each qualified option an equally usable starting point
 
 Even when every description is accurate, the setting people encounter

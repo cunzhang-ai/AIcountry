@@ -39,7 +39,7 @@ People can seek help together or separately.
 - [Care and support through life](C07/07-care-and-support-through-life.md)
 - [Care when a person's wishes remain unknown](C07/15-care-when-will-is-unknown.md)
 - [Person-directed assistance](C07/18-person-directed-assistance.md)
-- [Adaptive home support](C07/25-adaptive-home-support.md)
+- [Adaptive home support](C07/25-adaptive-home-support.md) and [who pays during a move](C04/09/04-funding-portable-essential-support.md)
 - [Care leave and return to work](C05/17-care-leave-and-return.md)
 
 ## Children and learning

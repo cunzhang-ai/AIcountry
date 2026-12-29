@@ -17,6 +17,13 @@ depends on it. Pay an undisputed amount when due. A grant or revolving
 advance needs actual available cash. An announcement or estimate
 creates no extra spending authority.
 
+For [portable essential home support](04-funding-portable-essential-support.md),
+the national care duty officer can book a qualified provider directly
+under the enacted schedule. A town cannot block a covered advance by
+withholding a signature. Check commitments and receipts with the provider
+before release to prevent duplicate payment. A later ordinary payment
+for the same visit must settle against the advance.
+
 Track each cost and period once, including actual wages, accepted
 supply, protected overlap and attributable travel. Settle the final
 liability between public bodies after a lawful decision, with credit

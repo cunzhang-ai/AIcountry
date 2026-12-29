@@ -84,6 +84,14 @@ law and record any loss. The election has no automatic priority. Apply the
 covers the conflict. Review
 why two independent services relied on the same reserve.
 
+## When the same problem hits the whole country
+
+The [ten-year comparison](settlement/first-country-resource-account/03-a-country-under-pressure.md)
+starts separately with two councils, Treasury and a pension fund. Compare
+how they respond to a common loss of staff and tax receipts. [Follow two
+Mondays](country/C13/26-two-towns-one-budget.md) before trusting a surplus.
+The earlier two-period example uses different units and adds no revenue.
+
 ## Beyond the first budget
 
 A lasting gap calls for a [revenue decision](country/C06/01-revenue-and-budget.md).

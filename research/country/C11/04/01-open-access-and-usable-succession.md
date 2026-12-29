@@ -40,7 +40,8 @@ and useful alternative where available. Paid independent review and
 competent relief must be reachable before the event loses its purpose.
 A reported threat or duplicate booking requires actual assessment.
 AI may compare schedules and explain options without ranking beliefs
-or deciding whose event can proceed.
+or deciding whose event can proceed. See the [Saturday room example](../../C14/04/09-compare-average-and-worst-served.md)
+for an allocation dispute between two lawful groups.
 
 **CPV04 — Verify the replacement before a planned material cut.**
 Before planned closure, sale or reduction that affects the floor,

@@ -1,9 +1,12 @@
 # Shared resources, continuity and external dependence
 
-*Integrated design 68 research map; the linked topic files contain the current detailed choices. This map does not enact law.*
+*Edition 2 working proposal · [Who decides](../AUTHORITY.md)*
 
 | Public question | Selected operating answer | Detailed design |
 |---|---|---|
+| How can a balanced year conceal a missed payment? | Check the due date and who can release funds under obstruction. | [Ten-year account](../../settlement/first-country-resource-account/03-a-country-under-pressure.md) |
+| Can the same region wait another year for repairs? | Restore access before another optional diversion while material losses persist. | [Two bridges](../C09/11-safe-infrastructure-and-mobility.md) |
+| What if another state threatens supplies? | Keep lawful essential civilian transit open and seek independent supply and mediation. | [The ultimatum](../C10/15/03-exit-continuity-and-accountability.md) |
 | How does the country reach its new design? | Ordinary elected authority chooses protected stages with exact starts, continuing rights, paid overlap, available sources, safe acceptance and lawful handover; delays keep claims and post-horizon costs visible. No project extends its executive mandate. | [protected transition](../C14/06-staged-capacity-and-protection.md) |
 | How are the country's responsibilities budgeted without counting shared resources twice? | One operating book allocates unique components across all currently audited functions while separating a proposed bid, estimated requirement, actual source, qualified capacity and receipt. Missing needs and continuing claims remain visible; Assembly law chooses actual burdens. | [country book](../C06/22-country-operating-resource-book.md) · [joint schedule](../C06/18-joint-commitment-and-delivery-schedule.md) · [commitment inventory](../../settlement/commitments/README.md) |
 | Can the proposed economy support those promises? | Compare household disposable cash, required output, paired opening claims, paid replacement, continuing pensions, due-date domestic/foreign finance and distinct skills together. Normal ledger closure does not establish productive supply or decide the income/ownership burden. | [national package](../C06/20-national-economic-package.md) · [demand, stocks and timing](../C06/21-demand-consistent-operating-reference.md) |

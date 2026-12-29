@@ -1,9 +1,11 @@
 # Democratic power and lawful force
 
-*Integrated design 77 research map; the linked topic files contain the current detailed choices. This map does not enact law.*
+*Edition 2 working proposal · [Who decides](../AUTHORITY.md)*
 
 | Public question | Selected operating answer | Detailed design |
 |---|---|---|
+| Can a sponsor withdraw a question others support? | After collection opens, only individual endorsements can be withdrawn. Qualified proposals receive a hearing and recorded answer. | [National initiatives](../C03/16-public-national-initiatives.md) |
+| Must a shop demand punishment to recover a stolen tool? | No. Restore property when the evidence permits and offer a separate civil claim. | [Property and prosecution](../C08/03-criminal-justice-and-custody.md) |
 | Who can rule, and who can remove them? | An elected Assembly controls law, tax and spending; a replaceable cabinet governs within law; opposition, courts and distributed election evidence protect a peaceful transfer. | [legislature](../C03/01-legislature-and-delegation.md) · [opposition and handover](../C03/03-opposition-courts-and-handover.md) |
 | Who makes equal standing enforceable across public and private power? | A common civil equality floor, sector correction, independent cross-sector inquiry and direct court access connect accommodation and evidence to executed remedies. The inquiry service cannot finally adjudicate its own case or monopolize complaints. | [rights and differences](../C02/05-equal-standing-and-differentiated-needs.md) · [enforcement](../C08/11-equality-law-and-effective-remedies.md) · [capacity](../C06/17-equality-and-access-finance.md) |
 | Can a challenger actually compete against an incumbent's money and state machinery? | Prospective law gives qualified newcomers usable baseline access, exposes material finance and paid reach, bars diversion of public assets, and routes urgent repair to independent courts without giving a finance office power to ban lawful opposition. | [campaign access](../C03/07-political-finance-and-campaign-access.md) · [finance](../C06/11-democratic-contest-finance.md) · [hostile-incumbent test](../C13/14-incumbent-campaign-capture.md) |

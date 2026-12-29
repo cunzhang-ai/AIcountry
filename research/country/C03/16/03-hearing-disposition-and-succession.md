@@ -2,86 +2,95 @@
 
 *Part of [national initiatives](../16-public-national-initiatives.md).*
 
-**NI09 — Protected consideration without an MP gate.** Clerk lists qualified
-initiative within seven calendar days ofQ through a prepublished competent
-committee/plenary assignment route. Speaker, committee chair and Cabinet cannot
-withhold it for lack of a member sponsor. An accessible hearing occurs no later
-thanQ+60calendar days, with normally14days usable notice, paid participation/
-interpretation/support and safe input from organisers, materially affected people,
-relevant opponents and qualified source witnesses. Free public legal/cost help
-serves the question, including material uncertainty and rival proposals, without
-requiring a fiscal certificate or promoter ideology. A hearing is not a vote.
+**NI09 — Qualification reserves time.** The public notice of verified
+qualification starts the clock (Q). Under standing Assembly rules, it
+reserves a hearing by day 60 and a floor decision by day 180. The Clerk
+lists the assignment and dates within seven calendar days. If the Clerk
+withholds the entry, the designated deputy uses the same electoral
+record and publishes it directly. No member has to move the question.
 
-Actual ordinary statutory sector/affected/rights consultation remains required;
-FA's30-slot portfolio does not consume or expire this protected initiative.
-Compatible hearings may share paid work only while distinct material claims,
-arguments and public decisions stay visible. Independent PM/editorial work is
-not compelled airtime. Practical language/non-digital access and public source
-inspection cannot rely on a preferred AI summary or ranked popularity feed.
+Give normally 14 days of usable hearing notice. Fund accessible attendance,
+interpretation, direct testimony, legal and cost advice, and access to
+original evidence. Hear organizers, affected people, relevant opponents
+and qualified witnesses. Give people outside the sponsoring organizations
+a direct opportunity to respond. If a chair blocks the hearing, the
+Assembly holds it in plenary under the same notice and access rules.
+Ordinary consultation on rights and sector effects still applies.
 
-**NI10 — A recorded Assembly disposition byQ+180.** Require an actual protected
-plenary vote on a reasoned disposition within180calendar days ofQ. It may enact
-an exact ready measure only after its actual ordinary legal stages/vote/source
-requirements; adopt an exact lawful nonlegislative policy/oversight resolution;
-reject/retain the baseline with public reasons; or once adopt a
-specific FUNDED drafting mandate under NI11. Record exact motion, member votes,
-material minority reasons and which original requests are answered/refused.
-A ministerial letter, committee shelving, generic further study or unrelated
-measure is not a disposition. No turnout, quorum or favorable votes are invented.
+Keep the hearing outside the general consultation quota. Compatible
+hearings may share work. Preserve distinct reasons, proposals and votes.
+Independent editors choose their coverage. People can inspect the
+materials offline without relying on automated summaries or rankings.
 
-The protected hearing and usable material affected input must precede every
-NI10 disposition, including rejection/retention or its funded drafting mandate, with actual opportunity for
-members to consider them. A hearing after the vote does not cure that breach.
-Ordinary preparatory work may begin earlier without discharging the hearing.
-A positive nonlegislative resolution states the actual competent actor, lawful
-existing power/source, requested act, dates and follow-through; it supplies no
-missing executive, local or spending authority. Record any required further
-actor's decision as pending, not performed implementation. A concrete public
-position is distinct from promised service delivery, and a referral alone is no
-settled disposition. DB/E/NP continue actual implementation/remedy duties.
+**NI10 — Put the supported question to a recorded vote.** After the
+hearing, members must have time to consider affected testimony before
+any decision, including rejection. Within 180 calendar days of Q they
+must vote publicly on how to answer the exact request. Publish the
+motion, each member's vote, reasons, dissent and any part refused.
+The Assembly can take one of four actions.
 
-A proposal to change tax, spending or an entitlement discloses actual authority,
-incidence, full joint source/qualified capacity, legacy and transition. NI gives
-no appropriation or implementation permission. Assembly can reject a proposal
-without pretending its cost is zero or constitutional objections resolved.
-Neither threshold nor hearing supplies a referendum, direct popular enactment
-or a vote about an individual person's case. Pending NI does not stay annual
-budgets, elections or other existing useful-time duties; actual confidence continues.
+- Enact the requested measure after all ordinary legal stages and votes.
+- Adopt a specific lawful policy or oversight resolution. Name the
+  responsible actor, existing authority, funds, action, date and follow-up.
+  Track the actor's decision and delivery separately.
+- Reject the request with reasons, including a decision to keep present law.
+- Authorize one funded drafting mandate under NI11.
 
-**NI11 — One bounded drafting route, no permanent referral.** If exact legislation
-is not ready, the Assembly may byQ+180 give one mandate naming the actual Clerk/
-competent drafting service, paid resource/affected review, tasks and exact deadline
-no later thanQ+360 for final ordinary legislative enactment or a recorded plenary
-rejection/retention of the requested change. Cabinet may assist but cannot own
-the only draft. No repeated mandate, renamed study or committee transfer resets
-this outer duty. Actual mandatory fair consultation and legal stages remain;
-if unfinished by the outer date, record failure and preserve public correction,
-not automatic passage, retroactive legality or a fictional completed rejection.
+If members favor a materially different substitute, first record what
+they accept or reject in the original request in its own vote. Follow
+the same rule after drafting. A single vote on an unchanged measure
+can satisfy both duties when all legal stages are complete. A committee
+referral, ministerial letter or general promise to study cannot do so.
+Members remain free to legislate separately. Parallel legislation cannot
+discharge the duty to answer the public request.
 
-Show material differences from the supported question and reasons. Organisers
-and affected dissenters can challenge misdescription but cannot veto Parliament's
-own lawful amendment. An amended bill is the Assembly's responsibility and never
-inherits signatory approval, a plebiscite mandate or old final review. Optional
-future work after a final rejection uses its own ordinary elected authority,
-not an assertion that this initiative was enacted. Actual adopted implementation
-and actual received benefits remain separately accountable through DB/E/NP.
+Disclose who bears costs, the authority and funds required, available
+staff, transition and existing obligations for tax, spending or entitlement
+changes. Identify unresolved costs and rights objections honestly.
+A petition cannot decide an individual case, call a referendum or grant
+spending authority. Keep ordinary budgets, elections, confidence, urgent
+remedies and duties to implement existing decisions on their own dates.
 
-**NI12 — Succession and omission do not erase the public question.** Qualified
-NI consideration/disposition duties survive dissolution, election and Assembly
-replacement. The original clock and supported question remain, while unfinished
-bills keep their actual lapse/renewal law and require the successor Assembly's
-fresh lawful decision. Old support establishes agenda access only, not a mandate
-for an old bill or old members. No former Speaker/cabinet stays in office to
-finish an initiative. A failed lawful sitting/notice/quorum is missed duty,
-not deemed action, poll postponement or a new self-convened legislature.
+**NI11 — One funded drafting period.** If legislation is unfinished, the
+Assembly can commission a draft by day 180. Name the Clerk or drafting
+service, resources, tasks, affected review and final deadline. By day 360
+from qualification, enact the measure through ordinary law or hold a recorded
+plenary vote rejecting the requested change. Cabinet may assist. Members
+must have access to drafting independent of Cabinet. Committee transfers
+and new studies cannot restart the period. Keep mandatory consultation,
+ordinary legal stages and remedies for any missed deadline.
 
-Existing Clerk/qualified deputies carry their actual listing/record duties;
-prepublished lawful parliamentary presiding/quorum rules apply. Ordinary courts
-can enforce receipt, count, required access, lawful listing/hearing/process and
-truthful records within competence; they cannot cast votes, deem an initiative
-rejected or adopted, tax, or appoint a preferred government. If all channels fail,
-report actual unmet duty and retain source/rights/peaceful replacement remedies.
-An overdue proposal is not silently expired by a docket quota or calendar reset.
+Explain every material departure from the supported request. Organizers,
+supporters and affected dissenters can challenge a misleading account.
+Members decide amendments and bear responsibility for them. A changed bill
+needs fresh review and cannot claim earlier endorsements. Report what was
+enacted and what people received separately. After rejection, any later
+action needs its own authority.
+
+**NI12 — Carry the question through elections.** The original deadlines
+and supported question survive dissolution, election and replacement.
+Apply the ordinary lapse and renewal rules to bills. The successor
+Assembly makes its own decision on unfinished business. No office,
+mandate or election date changes because a question remains open.
+
+**If the chair refuses.** Reserve time under prior law on each outer
+date for any unfinished hearing or vote, including the final drafting
+deadline. Use the last lawful sitting on or before that date and reserve
+it when the duty arises. Earlier lawful decisions release the time.
+Apply the [existing presiding order](../11/03-members-votes-and-protected-agenda.md)
+to these items by express authorization. The Speaker, deputy and then
+the next available unconflicted member in the public rotation take
+turns only on absence or refusal. Keep the initiative's own deadlines
+and the applicable vote, notice, quorum and consultation rules.
+A missed hearing must be restored before a vote.
+
+An affected person may go directly to the ordinary court for timely
+enforcement of receipt, count, notice, listing, access, hearing and
+accurate records. The court can compel the lawful process. Members
+alone vote. If no lawful chair, accessible venue or quorum is available,
+publish the failure and carry the item to the first lawful opportunity,
+retaining the original breach and all remedies. No missed deadline
+authorizes a tax, changes office or cancels an overdue question.
 
 The separately authorized [public confirmation option](06-public-confirmation-of-service-withdrawal.md)
 is a vote on a defined enacted withdrawal. NI09–NI12 remain agenda and disposition duties.

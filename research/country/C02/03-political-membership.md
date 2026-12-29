@@ -72,6 +72,13 @@ national standing. Final constitutional/status eligibility is actual ballot-day,
 not ordinary EL future-P anticipation. TS's D-date area petition denominator does
 not change RR06's national initiative-opening denominator or confer identity/title.
 
+For [ordinary national initiatives](../C03/16/02-support-verification-and-privacy.md),
+the electorate at opening sets the threshold. A person who gains national
+standing during collection can support the proposal from that date. Each
+person controls their own endorsement, including withdrawal until close,
+even if the organizer resigns. Nobody needs to join a party or disclose
+their position to an employer.
+
 [AR01–AR05](../C03/16/05-hearing-people-without-a-national-vote.md)
 protects affected evidence and a committee response before an ordinary
 national vote. Earlier national standing remains separate from this

@@ -1,25 +1,30 @@
-# How the country works as one system
+# Who takes responsibility when a problem crosses offices?
 
-This is a cross-chapter reading of integrated design124. OJ120 now supplies the ordinary-justice/prosecution candidate identified by119; AA121 supplies audit leadership/own-review; actual source/control remain open; this map is navigation, not a claim that every older summary received fresh final review. The C01–C14 topic files carry the detailed current choices; this map connects their authority and obligations without creating a separate governing rule. The [system maps](systems/README.md) group the main public questions; this operating map traces shared authority and resources.
+*Edition 2 working proposal · [Country design](../COUNTRY-DESIGN.md) · [Powers by chapter](AUTHORITY.md)*
 
-1. [Public power and territorial choice](integration/01-public-power.md): electorate, Assembly, delegated rules and self-government.
-2. [Shared commitments across time and borders](integration/02-shared-commitments.md): resources, compound scarcity, physical connection, retirement and external responsibility.
-3. [Access, agents and public accountability](integration/03-access-and-accountability.md): usable remedies, voluntary public life, bounded agency and comparison of outcomes.
+Someone asking for help can start with the first responsible office.
+They can report what happened without knowing the names of the laws or
+agencies. That office keeps the first filing date and follows the case
+until the next responsible person accepts it. Consent to solve one problem
+gives nobody control of the rest of a person's life.
 
-[Integrated country design](../COUNTRY-DESIGN.md) · [Current status](../DESIGN-STATUS.md)
+| What happens | Who acts | What still needs checking |
+|---|---|---|
+| [Two towns refuse a care visit](C04/09/04-funding-portable-essential-support.md) | The national duty officer can book within an authorized schedule. Treasury pays the provider. | Both visits happen, the original award continues and the towns settle their shares. |
+| [A shop reports a missing drill](C08/03-criminal-justice-and-custody.md) | Police secure the evidence. A prosecutor decides whether to charge. The shop chooses whether to claim damages. | Correct any mistaken identification. Return usable property, protect the defense and avoid duplicate recovery. |
+| [A factory closes and a grant is withheld](C13/26-two-towns-one-budget.md) | An independent payer releases a verified grant. The transport office calls a separately staffed service. | Clinic access, next week's staffing, political accountability and [ten years of cash](../settlement/first-country-resource-account/03-a-country-under-pressure.md). |
+| [A workshop cannot obtain a necessary test](C05/07-production-learning-and-capacity.md) | The buyer considers equivalent proof. A contracted shared facility offers feasible individual sessions. | A smaller business can carry its own report to another buyer before bids close. |
+| [A council wants to delay repairs again](C09/11-safe-infrastructure-and-mobility.md) | The owner protects the next repair season. Councillors compare equivalent routes. | Actual access returns, including for people who stopped traveling. |
+| [A neighbor threatens essential supplies](C10/15/03-exit-continuity-and-accountability.md) | Diplomats reject the demand to stop civilian transit. The utility secures a separate supply route. | Both shipments, the next shortage and the cost of refusal remain open to scrutiny. |
+| [Two towns want a better timetable](C11/02-public-ai-capability.md) | Local staff and AI assistants exchange possible changes. Operators check the same final offer. | A prior rider can still get home. Each town retains its own authority. |
+| [An organizer tries to cancel a proposal](C03/16-public-national-initiatives.md) | Electoral staff keep collection open. The Assembly answers the qualified question. | Inspect the recorded vote and any enacted text. A favorable resolution may still need funding. |
 
-[OP country operation](C06/45-country-operation-and-handover.md) now joins37
-functional recipes/34 predecessor modules and selects shared compatible support
-with distinct powers and paid specific succession. Conditional source/capacity
-examples are not the still-unfinished priced current national year.
+## Follow the underlying institutions
 
-[LC/HN123](C06/46-life-needs-and-paid-capacity.md) now adds named health/care/
-integer housing/personal-need resource interfaces and accepting specialist
-journey/public-source duties. It does not close the current country budget,
-qualify independent receiving or prove improved lives.
+1. [Public power and territorial choice](integration/01-public-power.md)
+2. [Shared commitments across time and borders](integration/02-shared-commitments.md)
+3. [Access, agents and public accountability](integration/03-access-and-accountability.md)
+4. [How to challenge the package](integration/04-current-work-and-next.md)
 
-4. [Current work and scoped support](integration/04-current-work-and-next.md):
-   preserves the former long entry-point tail and the current joined-country next.
-   [PB124 ordinary life](C05/14-ordinary-life-and-household-production.md) supplies
-   person/age/occupied-home/private-provider/retail/source cases; no new national
-   funding, lawful mandate or observed lives follows from this map.
+See [the four system maps](systems/README.md) for more questions.
+For the limits of the comparison use [what would change the choice](../DESIGN-STATUS.md).

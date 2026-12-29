@@ -1,9 +1,11 @@
 # Livelihoods, services and economic freedom
 
-*Integrated design 118 research map; the linked topic files contain the current detailed choices. This map does not enact law.*
+*Edition 2 working proposal · [Who decides](../AUTHORITY.md)*
 
 | Public question | Selected operating answer | Detailed design |
 |---|---|---|
+| What if both towns refuse a visit? | The national care officer can book within the funded schedule. The towns settle later. | [Care during a move](../C04/09/04-funding-portable-essential-support.md) |
+| Can a new producer test just one sample? | Buy an individual test where public contracts explicitly purchase shared access. | [Opening a workshop](../C05/07-production-learning-and-capacity.md) |
 | How can people live and work freely? | Plural production, worker bargaining and usable time sit alongside health, education, care, income, safe housing and reachable daily mobility, each with a responsible delivery authority and remedy. | [work and production](../C05-economy-and-work.md) · [essential services](../C07-social-floor.md) |
 | How are productive skills and service capacity actually built? | N01–N12 keeps plural investment and bounded elected public capability, with paid learning/instruction, prior sources, demonstrated net technological gains, accepted receiving and continuous renewal. Repair and purchase remain alternatives; a post or predicted GDP gain is not capacity. | [productive capability](../C05/07-production-learning-and-capacity.md) · [paid pipeline](../../settlement/capability/README.md) |
 | What services are guaranteed and who receives a failed handoff? | S01–S16 specifies necessary clinical care, free flexible learning and chosen functional/childcare support. Three distinct public receiving/review chains remain accountable; a valid joint activity can meet several rights with resources counted once. Unpaid relatives and nominal referrals are not delivery. | [service entitlements](../C07/13-public-service-entitlements.md) · [distinct delivery chains](../C07/03-health-education-and-care.md) · [workload comparison](../../settlement/service-floor/README.md) |

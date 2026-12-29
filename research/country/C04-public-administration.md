@@ -34,7 +34,7 @@ When delivery fails, the public authority owes a practical remedy.
 - [Civil service and administration](C04/03-administration-and-services.md) assigns public decisions and handoffs.
 - [Public audit](C04/04-public-audit-and-accountable-oversight.md) and [decision integrity](C03/17-public-decision-influence-and-interests.md) protect scrutiny and expose conflicts.
 - [Public buying and continuous supply](C04/05-public-buying-and-continuous-supply.md) covers procurement, payment and supplier failure.
-- [Cross-local service continuity](C04/09-cross-local-service-continuity.md) protects people who move or use services in several places.
+- [Cross-local service continuity](C04/09-cross-local-service-continuity.md) protects people who move or use services in several places. [Two towns refuse care](C04/09/04-funding-portable-essential-support.md) explains who books the visit and pays.
 - [Public service transfer](C04/11-public-service-transfer-and-continuity.md) identifies who accepts each obligation and its funding.
 
 [Design status](../DESIGN-STATUS.md) tracks unresolved authority, staffing and cost.

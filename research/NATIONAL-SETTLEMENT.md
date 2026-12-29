@@ -36,6 +36,19 @@ different providers and a public duty to correct failure. Assessing need
 can itself shut people out. That risk is a reason to [stop repeated proof](country/C04/06/01-receipt-proof-and-public-responsibility.md)
 and to keep a simpler cash alternative open.
 
+## When people need more than another provider
+
+A factory employs the driver of a clinic van. The backup company also
+uses that factory's payroll. If the plant closes, both offers disappear.
+Use the same test for political power, a job, a home and public services.
+Who can stop every route? Give weight to [the first usable alternative](country/C01/02-social-commitments.md).
+A better way to stay and challenge a decision may matter more than an exit.
+
+In [two towns sharing a budget](country/C13/26-two-towns-one-budget.md),
+paying for independent relief means postponing extra library hours.
+In [two towns sharing a bus](country/C11/02-public-ai-capability.md),
+people and AI can sometimes find a better use of what is already there.
+
 ## What starts first
 
 Use the lawful process of the community considering the design. Secure

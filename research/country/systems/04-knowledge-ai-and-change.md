@@ -1,9 +1,11 @@
 # Knowledge, AI and future change
 
-*Integrated design 66 research map; the linked topic files contain the current detailed choices. This map does not enact law.*
+*Edition 2 working proposal · [Who decides](../AUTHORITY.md)*
 
 | Public question | Selected operating answer | Detailed design |
 |---|---|---|
+| Can assistants find options officials missed? | They can exchange proposals without combining personal records. Test losses with those left out. | [Two towns](../C12/01-plural-communication-and-mediation.md) |
+| How should a council choose between lawful uses? | Consider who lacks an independent option and give the public reasons to challenge. | [A room on Saturday](../C14/04/09-compare-average-and-worst-served.md) |
 | What work should AI do? | Optional replaceable tools help with access, planning, professional work, hazards and inquiry under revocable mandates. Claimed productive gains deduct review, rework, learning and operating effort and need a qualified receiving task; competent people remain answerable for legal effects and actual outcomes. | [public AI capability](../C11/02-public-ai-capability.md) · [net capability](../C05/07/02-people-learning-and-ai.md) |
 | Can future agents enlarge political power or spend shared resources by copying themselves? | Formal civic response follows distinct material reasons and affected stakes rather than message volume; every agent act stays inside one principal's mandate, expiry, resource envelope and reviewable legal effect, including during disconnection. | [agent mandates](../C12/02-agent-mandates-and-public-acts.md) |
 | How can knowledge and institutions change? | Protected source records, contestable public statistics, independent inquiry, plural communication and replaceable AI support human judgment; lawful public decisions and bounded trials preserve rights while allowing revision. | [public knowledge](../C11/01-public-knowledge-and-culture.md) · [institutional learning](../C14/03-learning-and-amendment.md) |

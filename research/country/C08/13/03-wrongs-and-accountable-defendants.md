@@ -24,6 +24,35 @@ standards. Ordinary service negligence and defect responsibility are distinct;
 public procurement cannot waive the user's nonwaivable floor. Alleged severe
 misconduct retains P01–P20's separate criminal elements and proof.
 
+**Wrongful taking.** Someone who intentionally takes another's goods
+without right or justification owes return and compensation for foreseeable
+loss they caused. Apply B14 civil proof to entitlement, conduct, defenses,
+causation and amount. Credit actual return and same-loss payments under B11.
+An outstanding repair bill, reasonable substitute cost or lost earnings can
+remain even when the item is back. No automatic shop penalty, investigative
+surcharge or duplicate recovery. A civil finding cannot establish criminal
+guilt. No conviction, confession or meeting with the other side is required.
+
+At [report](../25/11-report-to-investigation-and-review.md) offer an assisted
+civil filing. With the claimant's informed instruction take their claim as
+B13 intake there and then. Record that date, give a receipt, explain fees,
+waivers and notice, and confirm actual court acceptance. A police report
+alone neither files a suit nor pauses a limitation period. Keep safe contact
+separate. Send only authorized facts and evidence. A claimant can instead
+go directly to court or decline. If no defendant is known, preserve lawful
+evidence and explain the remaining limits on recovery. No default judgment
+against an unidentified person.
+
+Send disputed possession and identity to the ordinary court. Offer the
+[small claims route](09-accessible-small-civil-claims.md) for suitable
+money claims. Preserve usable notice, privilege, meaningful defense and
+urgent protection. A judge can defer a prejudicial step while a criminal
+case proceeds. No compelled self-incrimination or adverse inference from
+protected silence. Apply B18 and the [combined collection limits](07-combined-debt-recovery-and-essential-income.md).
+A theft claim alone has ordinary unsecured rank. Theft by itself does
+not establish a [fraud exception to discharge](../14/02-personal-repayment-and-discharge.md).
+The owner's identifiable goods remain outside the debtor's estate.
+
 **B10 — Employer, contractor and state responsibility.** An employer/entity
 is civilly responsible for work carried out through its personnel and closely
 connected misuse of entrusted functions, subject to proved scope/causation;

@@ -12,6 +12,10 @@ return after meeting its obligations. It also bears the risk of failure.
   Neither the state nor the employer appoints their voice. Protect enforceable
   agreements, organizing, safe refusal and the right to take one's skills
   elsewhere. Keep income protection and essential services portable.
+- **Can a newcomer compete?** A maker can pool testing costs with other
+  firms and still bid independently. When the public pays to make a
+  workshop available to others, let that maker [buy one test](C05/07-production-learning-and-capacity.md).
+  The maker can show the report to other customers.
 - **Who gains?** Bargain over material changes using evidence workers can
   check. Gains can appear in pay, freely usable time, lower prices, better
   service or investment. Check what people actually receive. The proposal
@@ -36,7 +40,7 @@ and surplus-sharing trial have no automatic start or public funding.
 5. [Market power, dependence and real exit](C05/05-market-power-and-real-exit.md).
 6. [Income floor and safe resources](C05/06-income-floor-and-safe-resources.md), with candidate I01–I35 component needs, independent cash, received services, income timing, coordinated withdrawals, fiscal sources and transition.
 
-7. [Production, learning and usable capability](C05/07-production-learning-and-capacity.md), with N01–N12 investment mandates, paid learning, net AI gains, sources, acceptance and renewal.
+7. [Production, learning and usable capability](C05/07-production-learning-and-capacity.md), with N01–N12 shared equipment, investment mandates, paid learning, net AI gains, sources, acceptance and renewal.
 
 8. [Income, ownership and country choice](C05/08-income-ownership-and-country-choice.md), preserving the earlier targeted, universal-base and real-cost mutual comparisons; design88 supersedes its destination preference.
 

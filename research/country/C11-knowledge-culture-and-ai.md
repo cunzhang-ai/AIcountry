@@ -2,11 +2,11 @@
 
 *Edition 2 proposal in the [working country design](../COUNTRY-DESIGN.md).*
 
-A resident can use AI to test a plan or prepare a challenge. Public staff
-can repeat an approved clerical task without signing off each draft. Once a
-tool determines who gets heard or what gets checked, its actual effects
-require review. [The last bus home](C11/02-public-ai-capability.md) shows
-where that boundary falls and who must correct a faulty comparison.
+A resident can challenge a timetable. Two transport offices can ask AI to
+[design a connection neither can provide alone](C11/02-public-ai-capability.md).
+Drivers and riders test the suggestion, including the journeys it could
+break. Public staff can repeat approved clerical work without signing off
+each draft. Designing a service needs its own authority and review.
 
 ## Contents
 

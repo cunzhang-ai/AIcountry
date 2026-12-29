@@ -15,6 +15,24 @@ These powers do not authorize a separate no-conviction forfeiture regime.
 Prior temporary asset preservation requires specific court grounds, narrow
 scope, expiry and review; no general freeze follows an AI risk flag.
 
+**Return of recovered goods before trial.** For reported theft the
+public custodian must promptly notify known claimants safely and restore
+undisputed lawful possession as soon as necessary evidence is secured.
+Record identity, condition, chain of custody and actual handover. Give
+affected holders and defense a meaningful chance to inspect and object.
+Use a reliable record where it permits a fair challenge. A charge or
+pending trial supplies no independent reason to keep the original.
+
+For disputed possession, a need for physical testing or delay, give
+reasons and immediate access to the [ordinary court](../13/05-orders-execution-and-collective-claims.md).
+The custodian must justify any continuing hold under existing lawful
+authority and show why a copy or supervised inspection would fail. Set
+an expiry and review before loss of essential use. Protect third parties
+under [property law](../26-property-transfers-and-secured-credit.md).
+No forced seizure, final title decision by police or new forfeiture power
+follows. Correct a wrongful release or retention and verify restoration
+and [compensation for proven loss](../13/03-wrongs-and-accountable-defendants.md).
+
 **Q11 — Records and usable reintegration.** On acquittal, noncharge or
 termination without conviction, cease routine adverse disclosure and correct
 state-held inaccurate labels promptly; pending-case preservation uses its

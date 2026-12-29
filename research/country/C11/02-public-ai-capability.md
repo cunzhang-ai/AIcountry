@@ -65,6 +65,54 @@ See [repairing occupied homes](../C13/25-repairing-occupied-homes.md)
 for a public construction task where correcting one record can remove
 the need for repeated AI checks.
 
+## Find a service that neither town can offer alone
+
+Allow a planning assistant to **propose new arrangements** across services.
+Within a funded planning decision each office sets what can change, who
+can make offers, the staff time and money available and when the search
+ends. Its assistant can request a counteroffer, explain a failed attempt
+and revise a proposal after a [local objection](../C12/01-plural-communication-and-mediation.md).
+One authorization can cover the whole exchange. Require independent
+review under [DP04](09/01-roles-useful-tasks-and-authority.md) before
+relying on it. Approval to match records gives no such power.
+
+**A separate afternoon exercise.** Two towns want a six-minute accessible
+transfer with two minutes in reserve. These are assumptions for this test.
+The first bus can arrive up to two minutes earlier. The second can leave
+up to three minutes later before breaking an onward connection.
+
+| Proposal | Arrival | Departure | Time between buses |
+|---|---|---|---|
+| Keep both times | 17:58 | 18:01 | 3 minutes |
+| Change only the first bus | 17:56 | 18:01 | 5 minutes |
+| Change only the second bus | 17:58 | 18:04 | 6 minutes |
+| Change both | 17:56 | 18:04 | 8 minutes |
+
+The assistant proposes changing both times. That moves pickup at a previous
+stop from 17:48 to 17:46. A passenger who arrives at 17:47 reports the loss
+by phone. A driver suggests a closer bay. The assistant now works backwards
+from 18:04. Keeping the 17:48 pickup and 17:58 arrival leaves six minutes.
+The new bay must allow an accessible transfer in four minutes to preserve
+the two-minute reserve. The proposal gives staff a specific route to test.
+
+Operators check the accessible path, boarding, onward trip, bay use,
+paid shifts and cost. If another bus needs the bay, withdraw that offer.
+Keep both original services and [protected rides](../C07/17/05-joined-journeys-and-service-access.md)
+until a lawful replacement is ready. Where lawful options leave real
+losses, the councils must explain whose access they favor and why. Apply
+the [cross-local rules](../C04/01/05-limited-cross-local-disposition.md)
+only to unresolved shared effects. Each office retains its own commitments.
+
+A dispatcher can solve the arithmetic. The proposed benefit is finding
+a workable arrangement across several offices before offers expire.
+For one planning round compare ordinary scheduling software with and
+without the assistant. Give matched teams the same objections, budget
+and deadline. Check additional workable options independently. Count
+missed journeys, checking work and full cost. Prefer ordinary scheduling
+on a tie. After an authorized change, verify actual journeys and losses
+before expansion. This exercise proves no gain and draws nothing from
+the [night bus ballot](../C13/24-the-last-bus.md).
+
 ## Preserve judgment and a way to change course
 
 The [portfolio](https://github.com/cunzhang-ai/AIcountry/blob/edition-1/research/2026-10-ai-public-capability/decision-record.md)

@@ -87,12 +87,13 @@ owned returns to fund protection. Paid acquisition and foregone private
 funds must be shown; public ownership and larger GDP do not by themselves
 supply cash, actual capability or effective independent control.
 
-[N01–N12](07-production-learning-and-capacity.md) makes the productive
-path explicit: elected bounded public investment alongside ordinary plural
-enterprise, paid learners/instructors, real net technological gains and
-accepted receiving capacity. A one-time post or degree is not a maintained
-capability. Its joined reference adds preparation/return obligations and
-attributes replacement; it does not establish higher national productivity.
+A person can take their [skills to a new business](12/02-working-life-and-change.md)
+and [trade individually](13/01-forms-and-legal-agency.md). They may still
+need a tool that costs more than their first order. Let people rent,
+pool purchases and test designs without needing an official sponsor.
+Where the public buys shared capacity, [protect access for a single job](07-production-learning-and-capacity.md).
+The owner keeps control of equipment outside the agreement, subject to
+ordinary competition and sector law.
 
 [PS01–PS20](../C06/37-physical-supply-and-paid-trade.md) now selects resource-fit
 plural domestic production and diversified paid imports, with matched physical

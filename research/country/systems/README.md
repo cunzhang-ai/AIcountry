@@ -1,6 +1,6 @@
 # Four connected systems of the current country design
 
-Integrated design 55 · Navigation and synthesis, not separate governing law
+*Edition 2 working proposal · [Cases across offices](../INTEGRATION.md)*
 
 | Read this system | For these public questions |
 |---|---|

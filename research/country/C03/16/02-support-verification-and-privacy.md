@@ -20,14 +20,17 @@ reasoned independent correction and protection for timely authentic support,
 not a silent mid-campaign threshold switch. One person may support distinct
 initiatives, but contributes at most one live support to each pinned version.
 
-**NI06 —180 days with equal real channels.** Publish C=O+180calendar days and
-its exact lawful closing timestamp/calendar before collection. Organisers may
-request an earlier published close with seven calendar days' usable notice;
-no surprise early cut-off to suppress withdrawals. Original lawfully received
-support byC counts subject to proof, even if official processing occurs later.
-A privately fabricated earlier timestamp is no timely act. Official channel
-failure gets source preservation, useful-time review and an actual rights-
-compatible correction, not universal presumed signatures or an executive reset.
+**NI06 — Keep the same closing date for everyone.** Publish the exact
+closing time C, 180 calendar days after opening O. The organizer cannot
+shorten the period. Each person may still withdraw their own support
+through C. The court remedy in NI08 remains available for a proven failure.
+
+The electoral service accepts support and withdrawals directly from opening
+and provides private receipts. A person can check and correct the record
+without going through the organizer. Keep an independently staffed route
+if a sponsor, office or platform stops cooperating. Count proven timely
+receipts even when processed later. A claimed earlier date alone is
+insufficient. Preserve evidence and direct review of any official failure.
 
 Paper, accessible human-assisted and plural safe electronic/future-media routes
 can establish identity, eligible principal, pinned meaning and authentic assent.
@@ -51,13 +54,18 @@ vote is required for this assigned NI career count; Commission directions cannot
 change k, scope or merits. Count lawfully received original support, deduplicate
 actual principals and match withdrawals/versions once, preserving disputed items.
 
-Give organisers safe count/source reasons and people a private way to verify or
-correct their own support. Missing state-held proof needs actual assistance,
-not blanket invalidation. Known defects/fraud use individual evidence/proportionate
-correction and notice/reply; an allegation or percentage estimate cannot erase
-valid unrelated support. Define Q as usable notice of actual qualification;
-Clerk receives it directly, without an extra sponsor transmission/fee gate.
-Silence or an unverified claimed count is no qualification.
+Publish reasons and safe count totals. Give each person a private way
+to check and correct their own support. Help recover missing state records.
+Require individual evidence, notice and reply before discounting a disputed
+entry. An allegation or a sample estimate cannot erase unrelated support.
+
+Q is the date of usable public notice of verified qualification. Send the
+same record directly to the Clerk and the preassigned alternate custodian.
+Either custodian can publish the authenticated decision if the usual route
+fails. The first valid notice controls. Neither an absent organizer nor
+a missing acknowledgment can block it. A supporter can seek direct review
+of a refusal, withheld count or missing notice without disclosing a position
+publicly. Silence and unverified estimates cannot establish qualification.
 
 **NI08 — Safe evidence and useful independent correction.** Support identities
 are not a public petition graph or a political loyalty register. Apply PD purpose,

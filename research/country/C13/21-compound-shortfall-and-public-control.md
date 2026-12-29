@@ -77,3 +77,7 @@ priced conflict at the same recovery team and a separately funded second care ca
 The [Design522 compound test](../../settlement/first-round-mandate/03-protected-supply-through-impasse.md)
 checks whether the same residents can receive service, an independent correction
 and an effective civic opportunity across budget and electoral impasse.
+
+[Two towns, one budget](26-two-towns-one-budget.md) follows a common
+revenue and supplier loss, political withholding and two clinic trips
+through a separate constructed ten-year cash comparison.

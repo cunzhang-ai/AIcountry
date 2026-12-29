@@ -38,10 +38,10 @@ possible even when a different formal route is required. Clerk controls process,
 not political merit or an Assembly vote. Independent courts correct routing,
 source/help and exclusion within actual AP/OJ/CJ jurisdiction, not policy choice.
 
-**NI03 — Fix what a supporter is authorizing.** Before first qualifying support,
-publish openingO, the coherent proposal/objectives, organiser/controllers, actual
-scope and alternatives/known costs or unknowns, E0/threshold and exact collection
-closeC. Plain language suffices. A broad linked package may state its integrated
+**NI03 — Fix what a supporter is authorizing.** At public opening, before
+accepting support, publish the opening date O, proposal, objectives,
+organizer, controllers, scope, alternatives, known costs and uncertainties,
+opening electorate E0, threshold and exact close C. Plain language suffices. A broad linked package may state its integrated
 choices; unrelated burdens must not hide behind an innocent title. Proposers
 approve their public formulation, including translated/future-medium meaning;
 no moderator silently deletes an unfamiliar concept or chooses their position.
@@ -53,13 +53,21 @@ reasons and usable supporter notice. A later legislative draft may differ only
 with explicit differences and fresh elected responsibility under NI11: its
 support count never becomes approval of those changes or the resulting law.
 
-**NI04 — Organisers are accountable, not owners of a mandate.** Publish safe
-responsible organiser/controller and material sponsorship information; do not
-publish refuge/home addresses, ordinary supporters or private political dossiers.
-Organisers can explain the supported question, not sell its public status,
-claim every signatory's position on later amendments or direct legislators.
-Before closing they may withdraw collection with actual notice; after verified
-qualification they may cease representing it but cannot privately erase the
-public consideration duty. Clerk provides an accessible replacement/input route
-without inventing consenting representatives. Preserve objections and dissent;
-merged hearings do not merge support, controllers, choices or decisions.
+**NI04 — Let the organizer leave without taking the question away.**
+Publish the responsible organizer, material sponsors and actual controllers
+with safe contact details. Protect home addresses, ordinary supporters and
+sensitive records. Before public opening the organizer may withdraw the
+proposal. At opening the Clerk keeps the exact public text and the electoral
+service takes responsibility for continuous collection under [NI06](02-support-verification-and-privacy.md).
+
+Anyone may stop organizing or publicly change their view. The Clerk marks
+that departure promptly, removes the former contact from current materials
+and offers a safe way for another eligible volunteer to help. Preserve
+legally required records of sponsorship and earlier responsibility. If
+nobody volunteers, people still have direct access to the public text,
+support, correction and hearing routes. Staff administer the request.
+They cannot campaign for it or claim to speak for supporters.
+
+An organizer cannot sell the agenda position, redirect endorsements or
+cancel collection after opening. A different proposal needs its own support.
+Preserve each question, objections and decision even at a shared hearing.

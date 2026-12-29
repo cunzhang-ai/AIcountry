@@ -1,12 +1,67 @@
 # C05. Build productive capability before spending its expected gains
 
-15 October 2026 · Design 66 · Candidate N01–N12, not enacted law
+*Edition 2 working proposal · [Economy and work](../C05-economy-and-work.md)*
 
-Choose **plural production with a bounded, elected public-capability
-portfolio and paid continuing learning**. Firms/cooperatives retain ordinary
-commercial choice and risk; public service capacity, common knowledge and
-essential infrastructure have explicit mandates and funding. Neither a
-central AI production plan nor a forecast growth dividend is the default.
+## How a small workshop can win its first customer
+
+A cabinetmaker develops a finish she thinks will last longer. A buyer
+wants an independent wear test. She cannot buy a testing machine.
+Even an open tender is of little use if the only local lab sells an annual
+subscription and its owner competes for the same job.
+
+**Start with ordinary trade.** Let the maker rent equipment, pay a lab,
+offer equivalent evidence or pool testing costs with other makers.
+They can share the expense while keeping their designs, prices and bids
+separate. A [public buyer](../C04/05/02-entry-methods-and-award.md)
+must consider equivalent proof. A customer can still reject an unsuitable
+finish. Selling only subscriptions does not by itself establish abuse.
+
+**Buy access only where it adds something.** If capable entrants still
+cannot reach a necessary test, compare paying an existing lab for open
+sessions with changing an unnecessary specification or leaving supply
+to private or cooperative providers. Prefer the simpler option that works.
+Before building a public lab, show why paid sessions cannot do the job.
+A council or the Assembly decides whether the benefit merits the cost.
+
+**Make a purchased session usable.** For future contracts explicitly
+funding shared facilities, give eligible users an enforceable chance
+to [book the smallest feasible job and take the report elsewhere](07/01-purpose-investment-and-authority.md).
+The operator can charge for real setup and supervision. No annual
+membership, endorsement by an established producer or surrender of
+the design can be required. There is no claim on another firm's
+ordinary private equipment merely because it received public money.
+
+### What changes for the maker
+
+Suppose the council pays 90 to reserve access for three samples,
+including the cost of independent review. Each setup costs the users
+120 plus 30 per sample for labor, materials and wear. Both options
+use the same reservation. All amounts are hypothetical.
+
+| Three independent workshops | Total user cost | Cost per workshop |
+|---|---:|---:|
+| Each needs a separate setup | 450 | 150 |
+| Three compatible samples share one setup | 210 | 70 |
+
+With 80 to spend, she can now afford a test. Each workshop gets its own
+report and can approach more than one buyer. The workshops save 240 by
+sharing the setup. If the samples require different setups, that saving
+disappears. A maker unable to pay 70 still lacks access.
+
+**When to decline public funding.** The shared option costs 300 including
+the council's 90. If an independent lab can deliver the same three reports
+on time for 80 each without public support, choose that offer before
+committing funds. It costs 240 in total and the maker can still enter.
+She pays 10 more herself. That distribution matters alongside total cost.
+
+Check whether independent users actually obtained a credible report
+before bids closed, what they paid and whether established suppliers
+still controlled the queue. Ask people who were turned away. If a
+commercial lab offers the same access reliably, let the public purchase
+expire while honoring existing bookings. Actual demand and the cost of
+independent operation remain open.
+
+## Skills, investment and upkeep
 
 | Candidate part | Concrete operating choice |
 |---|---|
@@ -37,18 +92,9 @@ envelope, not a shorter cheap snapshot. This gives a costed route to a
 conditional capability, not evidence that private productivity rose or the
 whole country can operate. Future replacement cohorts remain unpriced.
 
-Next make a compatible whole-duty production/service/transition choice,
-including actual demand, time, pensions and prior sources. A lower-growth,
-repair-first or purchased-capacity model can displace the example. Reopen
-on bottleneck, source, qualification, controller, cost, workload or delivery
-evidence; successful arithmetic does not establish better lives.
-
-[NP](../C06/33-protection-production-and-national-expansion.md) now chooses paid
-accepting protection/review capacity before optional expansion, with progressive
-burdens, actual supply/use and linked preparation. The old 55,000-worker universe,
-pipeline envelope and demand-derived growth are no national operating requirement.
-Next objective-wide comparison and full-duty material estimates, not an automatic
-extra training scenario.
+[Protection before expansion](../C06/33-protection-production-and-national-expansion.md)
+requires paid capacity for existing duties. A new workshop cannot borrow
+an instructor from a service that still needs them on the same shift.
 
 [QE resource benchmark](../C06/34-reference-costs-and-delivery-conflicts.md) now
 counts direct workers on both public and contracted sides, paid participation/

@@ -74,3 +74,9 @@ substitute services or an equally protective simpler process.
 The [two-budget comparison](../../../settlement/renewal-and-future-budget-capacity/01-water-school-and-expansion.md)
 tests the schedule with competing renewal and optional expansion.
 Actual quantities, authority and service results remain open.
+
+For essential public infrastructure, apply the [limit on repeated
+diversions](../../C09/11-safe-infrastructure-and-mobility.md). Price the
+temporary service against the optional project. A second vote cannot
+justify another lost repair season while the same material loss continues.
+Apply urgent safety and competing protected duties on their own terms.

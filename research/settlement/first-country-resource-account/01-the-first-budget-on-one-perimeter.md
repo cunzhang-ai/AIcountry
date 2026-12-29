@@ -47,3 +47,7 @@ Use separately dated outcome reference series without attributing their results 
 [First elected programme](../first-elected-programme/01-from-first-mandate-to-first-delivery.md) · [National budget scope](../integrated-first-programme/03-country-scope-and-remaining-choices.md) · [Lived evidence standard](../../country/C14/04/07-better-lives-and-country-choices.md) · [Sources and limits](https://github.com/cunzhang-ai/AIcountry/blob/edition-1/research/2026-11-first-country-resource-account/sources.md)
 
 [Shared economic and supply exposure](02-different-receipts-one-economic-risk.md) puts apparent revenue diversification beside actual worker and goods capacity on the first and later calls.
+
+[A country under pressure](03-a-country-under-pressure.md) joins the
+37 operating bids to two councils, Treasury and insurance over ten years.
+Its invented amounts have no exchange rate into the observed accounts above.

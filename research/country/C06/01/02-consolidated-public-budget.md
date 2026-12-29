@@ -70,3 +70,7 @@ Treasury cash, a new tax year or fiscal authority over elected law.
 now supplies member scrutiny/costing/amendment, explicit programme/commitment/
 payment permissions and lawful execution/year-end rules. Original authority,
 standing/bridge/AA/source and actual rights remain; no new money is supplied.
+
+[One four-payer account](../../../settlement/first-country-resource-account/03-a-country-under-pressure.md)
+distinguishes a durable revenue gap, an early local payment and the cost
+of a service that can survive a common supplier failure.

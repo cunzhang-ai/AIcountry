@@ -1,63 +1,60 @@
 # C10. External relations and migration
 
-*Part of [C10 safety and international responsibility](../C10-safety-and-international-relations.md); integrated design 55 research, not enacted law.*
+*Edition 2 proposal · [C10 safety and international responsibility](../C10-safety-and-international-relations.md)*
 
-Foreign policy favors peaceful dispute resolution and transparent commitments. Treaties,
-defense commitments and guarantees require democratic legislative authorization and
-disclosure of fiscal and rights effects. Refuge claims receive individual assessment
-and effective remedies against prohibited return. Migration combines fair rules,
-integration resources and protection against arbitrary exclusion.
+**Pursue peaceful settlement, keep ordinary trade open and pay for credible
+alternatives where dependence could cost people an essential service.**
+The [earlier choice](https://github.com/cunzhang-ai/AIcountry/blob/edition-1/research/2026-10-life-systems-integration/external-relations-analysis.md)
+ties external commitments to public authority and responsibility for harm
+abroad. The test below asks what to do when those duties become costly.
 
-The selected [external-relations approach](https://github.com/cunzhang-ai/AIcountry/blob/edition-1/research/2026-10-life-systems-integration/external-relations-analysis.md)
-is accountable interdependence. Cabinet negotiates material trade, borrowing,
-security, resource and infrastructure commitments within a lawful mandate. The
-Assembly authorizes commitments that bind future budgets, rights or critical public
-capacity; ordinary cooperation proceeds within prior statute and audit. The public
-account exposes contingent guarantees, external-currency needs, important suppliers,
-foreign labor and ecological effects, lawful exits and continuity. Limited negotiating
-confidentiality cannot hide taxing or coercive authority. A domestic gain purchased
-through foreseeable harm abroad requires prevention, mitigation and a competent
-claim or diplomatic remedy where this country controls the actor or transaction.
-The [public-debt route](../C06/06-sovereign-debt-and-distress.md) applies when
-external borrowing or guarantees become unsustainable; treaty and foreign-law
-claims retain their applicable terms and lawful remedies.
+## Civilian trade under pressure
 
-Protection claims need safe intake, translation, competent assessment, independent
-appeal and funded local reception. A state contractor or third-country arrangement
-cannot be used to evade prohibited return or basic rights. Temporary visitors and
-new arrivals have protection and legal standing before they gain the ordinary vote;
-long-term residence follows [MB](../C02/06-citizenship-and-secure-belonging.md), with [actual reception](09-membership-admission-and-reception.md). Neither cooperation nor
-strategic reserves guarantee supply from an uncommitted foreign partner.
+Refuse a demand to interrupt another population's lawful access to essential
+civilian goods as the price of our own supply. Apply the same rule to allies
+and rivals. Keep legitimate safety checks, binding restrictions and action
+against proven abuses. Cabinet should also decline a retaliatory embargo.
+Either concession or retaliation could offer leverage. Both put people who
+depend on the goods at risk without securing the next shipment.
+
+The foreign minister seeks direct confirmation and written grounds
+and proposes continued civilian shipments on existing terms while the
+parties talk. Offer a mediator acceptable to those involved and independent
+verification of civilian receipt, with the affected utilities' agreement
+and protection for staff and users. Each side can report a failed delivery.
+Ask the mediator to compare dispatch and receipt with the operators before
+assigning blame. Leave contested facts open and keep a direct contact
+available if either party withdraws. Consult affected communities safely.
+No side must recognize a territorial
+claim, surrender a remedy or accept the mediator's political terms to use
+ordinary transit. If talks fail, pursue available dispute procedures and
+keep lawful deliveries moving. A credible danger calls for a specific
+[customs decision](05-customs-and-border-clearance.md#pressure-to-delay-a-lawful-shipment).
+
+Send the original terms and competing accounts promptly to the Assembly
+and opposition under protected access. Publish the decision, its costs
+and unmet needs as soon as safely possible. The public buyer secures authorized
+cover before the order deadline even if talks are still open.
+[The ceasefire case](15/03-exit-continuity-and-accountability.md#the-price-of-refusing-an-ultimatum)
+compares the cost of waiting with early purchase.
 
 ## Who can bind and release the country
 
-[TR01–TR12](15-democratic-treaty-commitments.md) specifies the exact process. The Assembly enacts the classes of external act that require its prior assent:
-ratification, material provisional application and withdrawal from a treaty,
-public guarantees or foreign borrowing, security commitments, and arrangements
-that materially change rights, critical infrastructure, tax authority or durable
-public expenditure. Cabinet may explore terms and conduct ordinary diplomacy
-within law. It submits an exact final text, authentic translations, expected
-domestic implementing law, affected people, fiscal and physical exposures,
-compatible existing duties, confidential annex grounds and exit consequences.
-The Assembly can accept, reject or require renegotiation; it cannot compel a
-foreign partner to agree. A prior statute may permit low-impact technical
-cooperation with published limits and later audit, without requiring a national
-vote on every working exchange.
+The [treaty rules](15-democratic-treaty-commitments.md) require a prior
+Assembly mandate for major negotiations and an affirmative vote on exact
+material commitments, including provisional application, suspension and
+withdrawal. Cover security, territory, rights, critical infrastructure,
+resources, taxes, guarantees, borrowing and durable spending. Provide authentic
+texts, translations, fiscal and physical costs, existing obligations, domestic
+legislation, exit terms and funded continuity. Protect narrow negotiating
+positions under review. All public powers and material limits stay public.
 
-Provisional application can create real external and domestic exposure before
-formal ratification. A cabinet may not use an emergency, side letter, public
-enterprise or lender contract to begin a material obligation that the Assembly
-has not authorized. The same legislative and rights account precedes a material
-withdrawal: identify what exit the instrument and applicable law permit, who
-would lose protection or supply, continuing liabilities and the funded bridge.
-A domestic repeal or withdrawal vote does not alone erase an international
-obligation or someone else's accrued claim. The authenticated public register
-links the mandate, signed text, entry into force, implementing law, reservations
-if lawful, later changes and actual termination. Genuine negotiating secrecy
-may delay a narrow part of disclosure under review, not conceal who has power
-to tax, use force, return a person or pledge public assets. A court can review
-competence and protected rights; it does not conduct diplomacy or invent the
-other party's consent.
+Cabinet can explore settlements and conduct routine cooperation under existing
+law, funding and audit. No side letter, lender, public firm or emergency can
+bypass approval. The Assembly can decline or seek new terms. Record actual
+foreign acceptance, entry, changes and termination. Domestic courts can
+review competence and rights. External obligations and accrued claims survive
+on their own terms, including under the [public debt rules](../C06/06-sovereign-debt-and-distress.md).
 
 ## Protection, entry and membership
 
@@ -84,8 +81,8 @@ residence: a portable, reviewable change-of-employer path reduces coercion while
 recognizing legitimate labor-market rules. Labor recruiters and state purchasers
 must disclose fees, custody of documents and workers' remedies, including harms
 to source communities. Long-term residents follow C02's political-membership
-route; a protection decision is not an automatic national vote, and disputed
-membership does not extinguish basic rights.
+[route](../C02/06-citizenship-and-secure-belonging.md) with [funded reception](09-membership-admission-and-reception.md).
+Protection carries no automatic national vote. Basic rights survive disputed membership.
 The [interpersonal-safety route](../C08/10-interpersonal-violence-protection-and-fair-process.md)
 requires confidential immediate help and competent status advice when a
 partner or sponsor controls documents or residence. A help request does not
@@ -96,7 +93,8 @@ itself decide a protection claim or removal.
 Each critical import and export dependency has a named domestic steward, source
 and route inventory, payment currency, contract and treaty constraints,
 replaceable supplier or repair/substitution option, reserve and release rule,
-and the time until essential service fails. [NS26–NS30](../C06/54/07-common-import-permissions-and-continuity.md) checks shared permissions and brings material external conditions through the competent public decision. The Assembly chooses public risk
+and the time until essential service fails. [Check shared permissions](../C06/54/07-common-import-permissions-and-continuity.md)
+before relying on a second supplier. The Assembly chooses public risk
 and stock costs in the same C06 budget as present care and maintenance. A low
 price is not resilience if one port, lender, fuel source or foreign contractor
 can interrupt the service. Conversely, compulsory self-sufficiency can consume
@@ -118,7 +116,7 @@ For state-directed, publicly financed or domestic-jurisdiction commercial
 activity with foreseeable serious harm abroad, the responsible body identifies
 affected workers and communities, adverse evidence, prevention, mitigation,
 monitoring and a lawful remedy before material commitments. [BC01–BC20](14-cross-border-buying-and-responsibility.md) specifies connected commercial buyer duties, proportionate inquiry and direct remedies.
-People harmed by that country's own public project or a regulated actor need
+People harmed by this country's public project or a regulated actor need
 an accessible complaint and evidence route, with independent legal review
 where jurisdiction and standing exist. Claims require proof and fair defenses;
 an official warning is not automatic liability, and this candidate does not
@@ -142,8 +140,9 @@ vote in this country's Assembly, but people who bear a material imposed cost
 receive the applicable notice, evidence and remedy rather than disappearing
 from the public account.
 
-[C08 B41–B52/P21–P24](../C08/17-jurisdiction-and-legal-cooperation.md) and
-[C10/06](06-legal-cooperation-and-protected-transfer.md) now specify proposed
-forum/law, recognition, assistance and protected transfer. Actual treaties,
-foreign consent and qualified receiving remain open. [G01–G14](../C08/18-international-crimes-and-accountability.md)
-now adds a national candidate; actual treaty/implementation compatibility remains unverified. [PS trade](../C06/37/04-trade-prices-and-owned-sources.md) now requires named imported inputs and owned due-date foreign payment; the old500m export assumption is no verified source.
+[Jurisdiction](../C08/17-jurisdiction-and-legal-cooperation.md),
+[protected transfer](06-legal-cooperation-and-protected-transfer.md) and
+[international crimes](../C08/18-international-crimes-and-accountability.md)
+depend on the applicable law, treaties and actual capacity.
+[Trade finance](../C06/37/04-trade-prices-and-owned-sources.md) requires named
+inputs and usable foreign currency by the due date. Assumed exports cannot pay.

@@ -36,6 +36,7 @@ assumptions to challenge.
 23. [A warm room and care at the same address](C13/23-household-protection-and-usable-receiving.md) follows one resident through accepted care, emergency cash, extension and verified return.
 24. [The last bus home and a binding local choice](C13/24-the-last-bus.md).
 25. [Repairing homes while people live there](C13/25-repairing-occupied-homes.md).
+26. [Two towns, one budget and a hostile cabinet](C13/26-two-towns-one-budget.md).
 
 These topic files form one canonical chapter. The [integrated design](../COUNTRY-DESIGN.md)
 and [status register](../DESIGN-STATUS.md) state cross-chapter decisions and limits.

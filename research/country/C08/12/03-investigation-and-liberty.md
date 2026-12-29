@@ -71,6 +71,15 @@ restraint, all transfers and relabelled compulsory holds; do not reset through
 new counts about the same episode. Actual future independent crimes require
 fresh evidence and cannot fictionalize that episode's continuation.
 
+**Theft exception.** No remand on [K07](02-core-offense-schedule.md)
+alone, including aggravated theft. Release immediately if the independent
+ground for remand ends. For ordinary theft use summons, with no arrest
+except to execute a valid [absence warrant](06-court-appearance-and-pretrial-liberty.md)
+by bringing the person straight before an available judge. P08–P09 apply
+from actual restraint. An aggravated label cannot circumvent summons.
+Any earlier arrest on that ground needs particular evidence of the added
+facts and separate P09 necessity. A retailer has no police powers here.
+
 Expiry without a new lawful timely order requires actual release. Resource
 shortage, adjournment or unfitness does not extend the aggregate cap. The case
 may continue with a lawful fair trial and less restrictive protection; custody

@@ -2,12 +2,22 @@
 
 *Edition 2 · [Working country design](../COUNTRY-DESIGN.md) · Research proposal*
 
+## Who gets the repair crew?
+
+Valley residents already take a long detour because another project
+came first. The council wants to delay repairs again for a bus lane. Even
+if more people would benefit downtown, [restore ordinary access in the
+valley first](C09/11-safe-infrastructure-and-mobility.md). A different
+route can qualify if it works as well. Keep the decision local when the
+effects are local. Residents can challenge a repeated diversion before
+the contract binds.
+
 ## What can a resident change at home?
 
 When a house is the only home on a residential parcel, an owner with
 the right to alter it can [divide it into two homes](C09/17/01-elected-plans-and-permission.md)
-inside its existing walls
-without applying for planning permission or paying a planning fee. Neither
+inside its existing walls without applying for planning permission or
+paying a planning fee. Neither
 household has to be related to the owner. A tenant can refuse to surrender
 part of a rented home. Both homes must have safe exits and usable services.
 

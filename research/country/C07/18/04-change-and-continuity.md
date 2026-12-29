@@ -43,8 +43,12 @@ pay/leave and discharge continuity rather than cancel all assistance. Do not
 invoice the same supplied task twice. On an internal move the originating public
 care payer/receiver keeps due protection until an actual lawful funded handover
 is accepted; authority boundaries do not reset assessment or make the person wait
-for a new diagnosis. Host authority supplies urgent receiving under S/E while
-interauthority cost disputes are settled separately. This creates no general
+for a new diagnosis. The destination care authority arranges the next covered visit.
+If booking is at risk, alert the [national care duty officer](../../C04/09/04-funding-portable-essential-support.md)
+immediately. The officer must secure paid backup for covered gaps under
+the enacted schedule, preserving the person's choice and the worker's
+consent. Treasury can pay the provider directly while the towns settle
+their shares. Keep earlier urgent protection under S/E. This creates no general
 foreign-export, immigration or free-housing entitlement.
 
 On death or an ended need, separate remaining support, actual wage/notice/contribution

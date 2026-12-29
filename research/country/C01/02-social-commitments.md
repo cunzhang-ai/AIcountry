@@ -1,6 +1,6 @@
 # C01. Social commitments and limits
 
-*Part of [C01](../C01-first-principles.md); integrated design 55 research, not enacted law.*
+*Part of [C01](../C01-first-principles.md); Edition 2 working proposal.*
 
 The proposed settlement has five connected commitments:
 
@@ -39,3 +39,30 @@ options it removes from later people and who will bear restoration and debt.
 This does not let an unelected advocate claim future consent or deny current
 people essential protection; the [future-options rule](../C09/04-future-options-and-irreversibility.md)
 keeps lawful floors, evidence and elected responsibility distinct.
+
+## Which improvement comes first?
+
+A city can save thousands of people a minute while leaving a few people
+unable to travel without the permission of a landlord, employer or family
+member. Average time saved misses the difference between a faster trip
+and the first journey someone can make on their own terms.
+
+**When choosing among lawful improvements, give extra weight to the first
+independently usable option.** This is a proposed reason for elected
+choices after rights and outstanding duties are protected. It applies to
+remaining public discretion. A person may prefer support from someone
+they trust. Independence means being able to say no without losing the
+underlying opportunity.
+
+Ask who can withhold the opportunity, what ordinary life would still be
+possible after refusal and how many people want a different route. An
+independent legal right to stay, organize or contest may work better than
+paying to help people leave. A shared public facility can offer more
+freedom than three firms that require the same sponsor. A second office
+under the same effective control may add nothing.
+
+This preference can be outweighed by severe losses elsewhere, an
+excessive cost or a better route to the same freedom. A working solution
+for many people should not have to lose to an expensive symbolic option.
+[Who decides and who can object](../C14/04/09-compare-average-and-worst-served.md)
+· [A choice between two towns](../C13/26-two-towns-one-budget.md)

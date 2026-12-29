@@ -2,11 +2,12 @@
 
 *Edition 2 proposal in the [working country design](../COUNTRY-DESIGN.md).*
 
-A group can explore a shared plan by walking a route, speaking, drawing or
-trying out a simulation. Anyone can question the assumptions or show a
-different plan. The public forum must make each qualified alternative easy
-to find before offering a personalized recommendation. A group can bind
-itself only by its own lawful decision. Its members keep their own choices.
+People can design a service together without sharing personal profiles.
+In [a two-town exercise](C12/01-plural-communication-and-mediation.md), a
+rider speaks up, a driver suggests changing bays and an AI revises a plan
+across both timetables. Officials must make each qualified option easy to
+find before recommending one. A group endorsement leaves members free to
+disagree.
 
 ## Contents
 

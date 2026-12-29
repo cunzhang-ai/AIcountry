@@ -23,6 +23,18 @@ can cancel. An agency cannot split one project, narrow a map or promise an
 unproven future repair to evade it.
 Affected people may challenge classification under C03's prior-law scope rule.
 
+## When doing nothing removes a choice
+
+The last chance to repair can arrive years before an asset becomes
+unsafe. If postponing a job would close an affordable repair option,
+put that loss to the competent elected body before the last procurement
+date. Compare the additional materials, ecological damage, future bills
+and time without service under replacement or retirement. Keep the
+repair window available while a dependent optional project awaits
+decision. A successor can change the design, subject to the same duties.
+The [two bridges](11-safe-infrastructure-and-mobility.md) show why even a
+safe delay can place a repeated burden on a community with fewer votes.
+
 ## What must be decided before commitment
 
 The proponent and responsible public authority disclose the present stock,

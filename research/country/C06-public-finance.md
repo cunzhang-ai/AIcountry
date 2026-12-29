@@ -12,6 +12,9 @@ people who need services regardless of how much tax they can pay.
 The Assembly decides taxes and spending. It can rank and fund optional
 projects in advance, so a missing crew need not force a new vote on every
 trip. [Follow the money and the drivers](C06/01-revenue-and-budget.md).
+[Follow a ten-year budget](../settlement/first-country-resource-account/03-a-country-under-pressure.md)
+through a plant closure, withheld grant and contested tax change.
+
 Earlier 36- and 32-hour schedules are comparisons. Budget for the hours
 people [actually agree to work](C05/10-work-rest-and-paid-capability.md),
 including protected pay, rest and qualified cover.

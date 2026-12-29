@@ -9,6 +9,10 @@ from rule changes by those in office. Let people decide an affordable
 Use [the first programme](C14/06/32-limited-government-and-first-supply.md)
 to separate immediate duties from changes that still require a vote.
 
+See how to [choose between a rehearsal and a private meeting](C14/04/09-compare-average-and-worst-served.md)
+when two groups need the same room. Test who could meet elsewhere and
+who can challenge the answer.
+
 ## Contents
 
 1. [Lawful founding and constitutional change](C14/01-founding-and-constitutional-change.md), including A15/TS protected-status initiation and separate national/area final consent.

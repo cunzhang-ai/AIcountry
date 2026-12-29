@@ -18,6 +18,7 @@ design gaps.
 | Protection and external responsibilities | [C10 safety and international relations](C10-safety-and-international-relations.md) |
 | Knowledge, change and actual experience | [C11 knowledge, culture and AI](C11-knowledge-culture-and-ai.md) · [C12 future collaboration](C12-future-collaboration.md) · [C13 lived experience](C13-lived-experience.md) · [C14 establishment and improvement](C14-establishment-and-improvement.md) |
 
+Start with [a problem that crosses offices](INTEGRATION.md) or the [two-town budget](C13/26-two-towns-one-budget.md).
 For example, routine prevention belongs in
 [C07/08](C07/08-population-health-and-prevention.md), its financing in
 [C06/09](C06/09-prevention-and-health-security-finance.md), coercive emergency

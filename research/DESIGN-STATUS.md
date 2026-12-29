@@ -21,6 +21,20 @@ would have to authorize each institution. Publication gives nobody power.
 | Officials close successive protest sites. | The [combined restriction](country/C10/01/02-declaration-expiry-and-ordinary-law.md) goes to court immediately. Keep rescue and safe assembly access running. | Overloaded courts can miss the political deadline. Test a second closure with the main channel unavailable. |
 | AI helps prepare a decision. | Permit [repeated clerical help](country/C11/02-public-ai-capability.md) within an authorized task. Ensure [equal access to alternatives](country/C12/01-plural-communication-and-mediation.md) before personalization. | Different tools can repeat one hidden ranking. Check source material, omissions and actual opportunities to challenge. |
 
+## Choices where control depends on someone else
+
+| Decision | Who gains a practical choice | Cost or reason to reconsider |
+|---|---|---|
+| [Give weight to the first independent option](country/C14/04/09-compare-average-and-worst-served.md) | A group can meet outside its sponsor's premises. | A poor comparison may hide the other group's access needs. Protect rights before weighing preferences. |
+| [Keep an initiative open](country/C03/16-public-national-initiatives.md) | Signers can pursue the question even if the organizer quits. Each can still withdraw. | Unpopular proposals consume staff time. Test capture by coordinated sponsors and actual access to a vote. |
+| [Let care follow the person](country/C04/09/04-funding-portable-essential-support.md) | An existing recipient can reach a national officer before a missed visit. | Councils can shift costs. Check both visits and whether the advance was restored. |
+| [Allow a single feasible job on shared equipment](country/C05/07-production-learning-and-capacity.md) | A new producer can compete without a subscription. | Use commercial or cooperative supply when it offers the same timely entry for less. |
+| [Fund genuinely independent cover](country/C06/65-joint-continuity-and-first-budget.md) | A town can receive a grant and a patient can reach care despite a common failure. | In the [ten-year case](settlement/first-country-resource-account/03-a-country-under-pressure.md), extra library hours wait and a weaker tax base leaves a gap. |
+| [Separate recovery from punishment](country/C08/12/02-core-offense-schedule.md) | A shop can recover property and claim damages. Ordinary theft carries no prison option. | Test repeated organized harm, unequal charging, actual recovery and mistaken allegations. |
+| [Limit repeated repair delays](country/C09/11-safe-infrastructure-and-mobility.md) | One community need not bear repeated losses for others' optional projects. | More riders elsewhere may wait. A funded durable equivalent can win. |
+| [Keep essential civilian trade open](country/C10/02-external-relations-and-migration.md) | Downstream residents avoid becoming a bargaining tool. | Domestic users may face shortages even after paying for another supplier. |
+| [Let assistants negotiate proposals](country/C12/01-plural-communication-and-mediation.md) | Towns can find options without merging passenger files. | The proposal may omit previous riders. Keep staff checks, a route for objections and the original service until lawful change. |
+
 ## What carries weight
 
 1. The [charter and statutory division](country/C14/01/01-lawful-founding-and-rank.md)

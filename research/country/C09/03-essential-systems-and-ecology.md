@@ -41,6 +41,14 @@ acts, common-stock records and return to elected choice. A water, grid or
 food operator cannot turn technical safety competence into a general
 priority over another sector or locality.
 
+Where optional work has already displaced upkeep and left people with
+materially worse access, [restore ordinary service](11-safe-infrastructure-and-mobility.md)
+before diverting the same community's repair resources again for another
+optional use. Apply this to water, sanitation and power as well as transport.
+For example, a village collecting safe water from a tanker may still lose
+hours each week. The operator must account for that time even when the
+water meets the quality standard. Keep urgent deliveries running.
+
 Ordinary health, utility, building and civil-protection law should fund hazard
 surveillance, maintenance, heat/flood planning, accessible warnings, mutual aid,
 safe shelters, backup power and trained repair and clinical reserves before a

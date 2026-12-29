@@ -1,19 +1,22 @@
 # C04. Common services continue across local boundaries
 
-*Design311–520 · XR01–XR20 · Proposed domestic continuity rules.*
+*Edition 2 working proposal · XR01–XR20*
 
-**A move changes the place where a person needs a service. Lawful
-responsibility follows through an accepted handover or an interim duty.**
-Receiving a family, changing the payer and deciding permanent residence
-are separate acts. Local democratic authority and national residual
-responsibility continue together.
+**The destination town arranges essential home support.** The original
+town keeps its existing obligations until lawful handover or expiry.
+Report a threatened visit once to either town or directly to the national
+care authority. If the towns refuse or delay, a national duty officer must
+secure the missing visit under prior law. Treasury pays eligible costs
+within the voted limit when the ordinary payer cannot pay in time.
+The public bodies settle between themselves. [Two refusals before breakfast](09/04-funding-portable-essential-support.md)
+shows what happens when a second visit is at risk.
 
 | Canonical part | Selected rule |
 |---|---|
 | [XR01–XR05. From first contact to actual receiving](09/01-protected-intake-and-actual-handover.md) | Protect plans and dates, assign immediate host receiving and keep care, school, housing and clinical authority distinct. |
 | [XR06–XR10. Pay, resolve and protect](09/02-payment-dispute-and-continuity.md) | Assign interim finance and final liability separately, fund shared capacity, provide direct correction and protect safe contact and records. |
 | [XR11–XR15. Recurring places and portable support](09/03-recurring-places-and-portable-support.md) | Keep a responsible owner for each award, agree repeat windows and pay separately for delivered service and valid overlap. |
-| [XR16–XR20. Fund portable essential support](09/04-funding-portable-essential-support.md) | Separate paid host capacity, ordinary origin funding, advances and the verified national residual. |
+| [XR16–XR20. Fund portable essential support](09/04-funding-portable-essential-support.md) | Arrange protected visits without a local veto, fund the next call and settle the final cost. |
 
 The rule applies to common domestic services across areas. Existing
 residence, election, tax, protection and territorial rules keep their

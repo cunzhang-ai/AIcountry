@@ -21,6 +21,14 @@ considered. No perpetual free access, compelled confidential source-code transfe
 labor or automatic below-cost tariff follows. Competent court sets a finite safe access price/term
 after independent cost evidence if disputed.
 
+A maker denied a [publicly purchased test session](../07/01-purpose-investment-and-authority.md)
+can enforce its access terms without proving dominance. Conversely, an
+ordinary private lab need not rent out its equipment because another firm
+wants to bid. Where MP08 applies, examine whether a minimum order or
+delay effectively denies access despite an advertised offer. Compare the
+cost and safety of a supervised single job and the timing of real
+alternatives. All MP08 conditions and MP10 defenses still apply.
+
 **MP09 — Contract and predatory exclusion.** A dominant controller breaches if (a) its exclusivity,
 tying, retaliation against lawful multi-homing, or conditional loyalty discount materially deprives
 a reasonably efficient actual/potential rival of the demand/input needed to reach minimum viable

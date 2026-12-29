@@ -13,6 +13,8 @@
 - [Document index](index.json)
 - [Current choices and objections](research/DESIGN-STATUS.md)
 - [The last bus home](research/country/C13/24-the-last-bus.md)
+- [Two towns and a withheld grant](research/country/C13/26-two-towns-one-budget.md)
+- [Ten-year budget assumptions and model](research/settlement/first-country-resource-account/03-a-country-under-pressure.md)
 - [First government and budget](research/OPERATING-BLUEPRINT.md)
 - [Frozen Edition 1](research/edition/README.md)
 - [Outstanding evidence](research/edition/NEXT-EDITION.md)

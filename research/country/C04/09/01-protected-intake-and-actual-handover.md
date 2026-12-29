@@ -14,7 +14,7 @@ foreign provision have their own law. An office cannot classify
 people as moved to discard their claims or invoke residence to
 manufacture a second claim for the same episode.
 
-**XR02 — Open a route at either competent door.** Preserve the earliest
+**XR02 — Accept one report.** Preserve the earliest
 lawful contact, including a request by an authorized supporter and
 evidence of attempted contact under AP. For a planned move, contact
 the receiving authority and seek an actual arrangement before arrival
@@ -42,6 +42,12 @@ report missing capacity and seek funded escalation. It cannot record
 performance from an unanswered referral or direct the person to return
 to an unsafe place. The national sector remains responsible for its
 common floor and authorized fallback.
+
+For [covered home support](04-funding-portable-essential-support.md), the
+first receiver must contact the national care duty officer at the first
+credible risk to timely booking. A person can also reach that officer
+directly, even when neither town acknowledges the request. No local
+approval is needed to use the separately funded national route.
 
 **XR04 — Keep the actual service and the recipient's choice in view.**
 For ongoing assistance, use the current lawful needs and support plan

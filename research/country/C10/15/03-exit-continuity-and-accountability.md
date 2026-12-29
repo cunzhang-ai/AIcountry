@@ -57,3 +57,48 @@ ordinary cooperation.
 [Comparators and worked timing case](../../../settlement/democratic-treaties/README.md)
 
 **Bring a financed civilian continuity choice to the first budget.** Preserve operative instruments in their actual jurisdiction. Before depending on any change, record exact elected authority, external effect, continuing individual claims and a timely funded substitute or accepting receiver in two windows. Use a narrower independently viable arrangement where it meets the same rights. [External continuity choice](../../../settlement/external-continuity-and-rights/01-carry-rights-and-supply-across-a-change.md).
+
+## The price of refusing an ultimatum
+
+**Constructed case for the [civilian trade policy](../02-external-relations-and-migration.md#civilian-trade-under-pressure).**
+During a fragile ceasefire, one neighbor threatens to withhold an export
+permit for water filters unless Cabinet stops a lawful shipment of filters
+crossing our port to the other neighbor. The transit cargo belongs to that
+neighbor's utility. It must sail by evening to arrive before its reserve
+runs out. We have no claim on it. Assume all required checks have passed.
+
+**By noon on day 1**, the foreign minister rejects the linkage and asks both
+sides to keep civilian trade open. Offer separate talks over the disputed
+border and invite an agreed third party to confirm delivery to each utility.
+A new binding corridor or security guarantee needs the applicable mandate,
+[review and vote](01-mandate-disclosure-and-vote.md). Even the proposed
+seven-day minimum for urgent material approval misses today's deadline.
+The port clears the shipment on its existing terms even if talks fail.
+
+**At home**, two plants each need one lot, the first on day 2 and the
+second on day 5. A public reserve covers day 2. Of ten authorized and
+available foreign currency units, four remain due under the existing
+contract even if the permit fails. Six buy a usable lot for day 5 if
+ordered by noon on day 1. Assume verified permits, independent transport,
+staff and payment, with diplomatic and review costs separately funded.
+
+| Choice at noon | What the country risks |
+|---|---|
+| Wait for the minister's evening talks | Save six units if the original permit and delivery come through. Lose the only timely substitute if they fail. |
+| Buy the independent lot now | Spend all ten units including the existing debt. If both shipments arrive, hold the extra lot for the next need if storage and quality allow. |
+
+**Buy now.** The extra purchase preserves a domestic option without shifting the
+shortage onto the other utility. A second seller using the same permit
+would fail this test. If the independent delivery fails too, apply lawful
+[water priorities](../../C09/16-water-allocation-and-service.md), notify
+affected users and seek funded relief. Keep the refusal in place even
+then. This choice accepts a real risk of shortage at home.
+
+Require the minister to account to the Assembly at its first available
+sitting for the status of both routes, political delays, costs and risks.
+Update the account after each delivery deadline. Give opposition members independent access to the original orders
+and utility accounts where available. Preserve disputed claims, evidence
+and the next supply deadline through any change of government. Reopen the
+purchase decision for a cheaper verified option before cutoff. Test whether
+a standing paid reservation can cover the next failure more cheaply.
+No actual partner agreement, supply or peace outcome is established.

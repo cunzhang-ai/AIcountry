@@ -11,6 +11,11 @@ A public office must point to a power it has been given. People can act
 freely within the law. A majority cannot remove the rights that make the
 next contest possible. [First principles](country/C01/01-design-premises.md)
 
+When rights are secure, give extra weight to a [first independent option](country/C01/02-social-commitments.md).
+A meeting room can mean a shorter walk for one group and the first chance
+to meet without a sponsor listening for another. Elected bodies must explain
+the tradeoff. People can contest the facts.
+
 ## Who governs
 
 **Voters choose the Assembly.** Every four years, electors choose one national
@@ -57,7 +62,7 @@ The council still decides whether to offer that choice.
 | In ordinary life | When something goes wrong |
 |---|---|
 | **Home and income.** Keep control of personal money. Income support considers what the individual can actually use. A partner's control of a bank account matters. | Ask for confidential payment, housing and legal help without a partner's permission. [Independent resources](country/C05/06-income-floor-and-safe-resources.md) |
-| **Health and care.** A public clinical service provides a dependable network alongside qualified alternatives. Patients control consent. Local authorities arrange home support. | An office must justify renewed proof. A routine review cannot interrupt ongoing help. New risks still warrant a safety check. [A missed meal](country/C07/01-effective-access.md) |
+| **Health and care.** A public clinical service provides a dependable network alongside qualified alternatives. Patients control consent. Local authorities arrange home support. | An office must justify renewed proof. A routine review cannot interrupt ongoing help. If two towns refuse a visit after a move, a [national duty officer](country/C04/09/04-funding-portable-essential-support.md) can book it directly under a funded law. [A missed meal](country/C07/01-effective-access.md) |
 | **Learning and culture.** Every child has a public school place and a voice. Protect criticism of the state and room for different ways to teach, create and associate. | Challenge exclusion, demand an accessible place or show equivalent learning outside school. Keep libraries and public knowledge reachable. [Education](country/C07/06-education-and-learning-power.md) |
 | **Work and retirement.** Choose work, organize, bargain and refuse unsafe hours. Basic old-age support sits alongside pooled earnings insurance and credits for care. | Enforce wages, challenge retaliation and correct missing contributions even after an employer fails. [Work](country/C05-economy-and-work.md) · [Pensions](country/C07/04-retirement-security.md) |
 | **Privacy and public help.** Use an office, an advocate or a tool of your choosing. Nobody has to keep a national profile to get a hearing. | The first authorized office keeps the filing date and follows the transfer. Ask for independent review of delay. [Administration](country/C04-public-administration.md) |
@@ -75,29 +80,37 @@ has counsel and access to challenge the case. Independent courts decide
 guilt under defined offenses, defenses and proof requirements. Custody and
 release are reviewable. Civil courts address contracts, family, property,
 discrimination and compensation. A remedy remains open until someone
-executes it. [Everyday justice](country/C08-everyday-law-and-justice.md)
+executes it. For [ordinary theft](country/C08/03-criminal-justice-and-custody.md),
+return the goods promptly when safe, preserve the defense and offer a
+civil claim. No prison for ordinary theft or remand for theft alone.
+[Everyday justice](country/C08-everyday-law-and-justice.md)
 
 Civilian leaders direct defense. The Assembly must approve sustained
 campaigns and material treaty commitments. Lawful rescue continues during
-political disputes. Officials closing several routes to a protest must
+political disputes. Refuse to [block lawful civilian supplies](country/C10/02-external-relations-and-migration.md)
+to a neighbor as the price of our own access. Officials closing several routes to a protest must
 bring the combined effect before a court while arranging safe access.
 [Public safety and external duties](country/C10-safety-and-international-relations.md)
 
 ## How the country pays its way
 
-People may build private businesses, cooperatives and associations.
-Government can provide a service directly where alternatives fail. Firms
-choose their governance within general law. Workers choose representation.
+People can start firms, cooperatives and associations and choose lawful governance.
+Government can provide a service directly where alternatives fail. A small producer can buy a
+[single test](country/C05/07-production-learning-and-capacity.md) where the
+public has contracted for shared equipment. Workers choose representation.
 Negotiate shorter hours and the division of productivity gains within
 binding pay, rest and safety protections. A uniform 36-to-32-hour timetable
 is a comparison only. [Time and pay](country/C05/10-work-rest-and-paid-capability.md)
 
-The Assembly votes taxes, borrowing and spending. Recurring taxes and
-insurance contributions support continuing services. For a lasting shortfall
+The Assembly votes taxes, borrowing and spending. Recurring sources fund continuing services. For a lasting shortfall
 after realistic savings, propose higher marginal taxation of upper earnings
 and realized gains before charging people for essentials. The exact rates
 and thresholds require a public vote in the Assembly. A court can enforce a
 duty. It cannot produce a missing driver. [A budget with one crew for two routes](country/C06/01-revenue-and-budget.md)
+
+See the [ten-year account](settlement/first-country-resource-account/03-a-country-under-pressure.md)
+and [two Mondays in Valley](country/C13/26-two-towns-one-budget.md).
+The same factory closure takes away tax revenue and the local bus crew.
 
 Protect water, food, energy, communications and transport through upkeep,
 reserves and accountable operators. Respect ecological limits, animal
@@ -105,11 +118,13 @@ welfare and obligations to others abroad. Fund real replacements before
 relying on a trade route, power source or workforce that could disappear.
 Allow a [limited internal house conversion](country/C09/17-development-permission-and-serviced-land.md)
 without planning permission while protecting tenants, safety and shared
-infrastructure. [Land and ecology](country/C09-land-and-ecology.md)
+infrastructure. [Restore essential access](country/C09/11-safe-infrastructure-and-mobility.md) before displacing repairs a second time for optional work. [Land and ecology](country/C09-land-and-ecology.md)
 
 ## How people change it
 
-An AI assistant can compare timetables, explain a bill or draft an objection.
+Two towns can let [AI assistants exchange offers](country/C12/01-plural-communication-and-mediation.md)
+to find a schedule neither could deliver alone. Staff check actual access
+and local authorities decide whether to adopt the plan.
 A group can demonstrate a problem in a shared simulation, keep different
 interpretations and change its mediator. Representation needs a mandate.
 A thousand copies of an agent still have no vote. Public staff can reuse
@@ -117,17 +132,16 @@ approved clerical tools within scope. When a tool starts deciding whose
 case gets heard, the office must stop that use and restore access.
 [Public AI](country/C11/02-public-ai-capability.md) · [Shared choices](country/C12/01-plural-communication-and-mediation.md)
 
-In [a housing repair](country/C13/25-repairing-occupied-homes.md), an assistant
-can flag two names for the same building. A public officer checks the
-originals. Residents spot a blocked return path. The repair plan changes.
-A shared site number can remove the need for the tool on future jobs.
+For [housing repairs](country/C13/25-repairing-occupied-homes.md), residents can
+correct a plan that passes automated checks but leaves no safe way home.
 
-Residents can place [national proposals](country/C03/16-public-national-initiatives.md)
-before the Assembly. The public has a separate [constitutional route](country/C14/01/02-public-constitutional-change.md).
+National electors can place [proposals](country/C03/16-public-national-initiatives.md)
+before the Assembly. Once signature collection opens, the sponsor cannot
+cancel it. The Assembly owes qualifying proposals a hearing and a recorded
+answer. The public has a separate [constitutional route](country/C14/01/02-public-constitutional-change.md).
 Changes benefiting incumbents generally cannot govern their immediate
 succession. Every generation can challenge the arrangements proposed here.
 
-Start with [the last bus home](country/C13/24-the-last-bus.md) to see how
-the parts interact. The [operating blueprint](OPERATING-BLUEPRINT.md)
-explains what to do first. This proposal has no governing authority.
-No jurisdiction has demonstrated that the complete package works.
+[The last bus home](country/C13/24-the-last-bus.md) · [First government](OPERATING-BLUEPRINT.md)
+
+This untested proposal has no governing authority.

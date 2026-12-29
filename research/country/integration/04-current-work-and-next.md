@@ -1,57 +1,41 @@
-# Current country work and its scoped support
+# How to challenge the package
 
-Design138 · Navigation and source continuity, not adoption or renewed final review
+*Edition 2 working proposal · [Across institutions](../INTEGRATION.md)*
 
-## Current next action
+Test a proposal where it is most likely to fail. Start with the people
+who would have to rely on it. A short report about one missed appointment
+or an unusable hearing can reveal a problem that a whole budget conceals.
 
-[FP national fiscal settlement](../C06/56-national-fiscal-settlement-and-source-boundaries.md)
-retains service-first personal/services/earned rights, plural production and
-recurring-tax/insurance/bounded-debt choices. It retires130/131 selected national
-financial-reference status while preserving compatible diagnostics and all37
-functions/old claims. All41 cash event types/four cases and sixteen source
-interfaces are scoped; neither partial cash gaps nor absent tax events supply
-a complete recurring gap, national deficit, necessary new tax or chosen scale.
+## A recurring test
 
-Next produce one published-context whole fiscal/source comparison: tax
-composition, protected spending/claims, source owners/dates and legal/monetary
-context, with retain/repair and substantive whole rivals. Map candidate losses,
-capital/owned FX, old rights, paid transition and unmatched actual costs/bases.
-End in a finite retain/revise/reject scale/source disposition. No per-head GDP
-source, foreign-law/wealth transfer, residual tax, new local product or invented
-qualification. Actual source, legitimate affected authority, independent safe
-receiving and better lives remain unverified. Urgent harm/larger contradiction
-can reprioritize. The main overview now presents one country; this retained
-working tail stays historical and adopts no procedure.
+After a factory closes, a council has enough money on paper but cannot
+pay its bills this morning. Begin with the [two-town case](../C13/26-two-towns-one-budget.md).
+Change one assumption at a time, then combine related failures.
 
-## Preserved design 123 follow-through and scoped dependencies
+| Assumption to challenge | What could change the decision |
+|---|---|
+| The grant was never sent. | If the bank cannot confirm whether it settled, the backup cannot repeat it. Find a legally separate advance or record the shortfall. |
+| A second supplier is independent. | If both depend on the same depot, pay for usable separate access or replace the offer before committing. |
+| Additional transport solves the problem. | Lost clinical cover can leave all rides running while patients miss care. Test [the receiving clinic](../C07/19-clinical-networks-and-specialist-access.md). |
+| The household can bear the change. | Reconstruct [ordinary household time](../C05/14-ordinary-life-and-household-production.md), [actual personal resources](../../settlement/income-floor/03-living-standard-and-context.md) and [paid help](../../settlement/assistance/README.md). Include people unable to apply. |
+| The alternative costs less. | Trace provider prices and counterpart claims in the [production comparison](../../settlement/country-delivery/07-production-prices-and-financial-claims.md). Use matching dates. A supplier's forecast can fail. |
+| A lawful order makes a service arrive. | Follow [ordinary justice](../../settlement/ordinary-justice/README.md), [audit](../../settlement/public-audit/README.md) and [actual handover](../C06/45-country-operation-and-handover.md) to the executing officer and recipient. |
 
-The following previous working tail is retained with relative links rebased and
-paragraph breaks added. Its final next-action wording is superseded by the
-current next action above; older examples remain within their original scopes.
-No index/navigation change grants authority, adopts a method or reprices duties.
+A simpler local agreement may win. A community provider can be cheaper
+while still depending on one patron. A public service can withstand a
+supplier exit while making it harder to challenge its own decisions.
+Compare [work protections](../../settlement/work-law/README.md), [ownership
+and control](../../settlement/enterprise/README.md) and [political
+independence](../systems/01-democratic-power.md) on the same facts.
 
-The [joined source comparison](../../settlement/country-delivery/07-production-prices-and-financial-claims.md) keeps current A/C2 conditional, retaining historical C1; local jobs, cheap imports or a paired loan do not establish national funding.
+## What readers can safely conclude
 
-The [living-standard comparison](../../settlement/income-floor/03-living-standard-and-context.md) adds a qualified external benchmark without importing its household totals as personal entitlements or selecting its jurisdiction.
+The [ten-year model](../../settlement/first-country-resource-account/03-a-country-under-pressure.md)
+tests a conditional cash path and its failures. The [fiscal settlement](../C06/56-national-fiscal-settlement-and-source-boundaries.md)
+keeps actual sources, authority and operational capacity separate.
+No old exercise supplies present funding. See [the outstanding evidence](../../edition/NEXT-EDITION.md)
+for what could change the choice.
 
-[Democratic control](../systems/01-democratic-power.md), distinct public/private risks, original context/source evidence and received remedies remain required.
-
-[Person-directed assistance](../../settlement/assistance/README.md) now specifies control, employment liability, paid exit and public fallback.
-
-[Work law](../../settlement/work-law/README.md) now specifies contracts, exit and collective power.
-
-[Enterprise constitutions](../../settlement/enterprise/README.md) now supplies that form/control/liability settlement.
-
-[Ordinary justice](../../settlement/ordinary-justice/README.md) and [public audit](../../settlement/public-audit/README.md) now supply those positive candidates.
-
-[OP01–OP24 country operation](../C06/45-country-operation-and-handover.md) now selects a public delivery backbone with voluntary plural routes, compatible shared support under distinct powers and paid duty-specific succession.
-
-A37-function/34-predecessor-module reference and dated cash/capacity examples are supplied; a priced current national year remains unfinished.
-
-[HN clinical networks](../C07/19-clinical-networks-and-specialist-access.md) now supplies accepting specialist routes and necessary journey access without private prefinance; [LC life-needs resources](../C06/46-life-needs-and-paid-capacity.md) adds named health/care, corrected integer housing and personal-receipt joins, with all current unpriced duties retained.
-
-Next complete the ordinary-basket/occupancy/producer/price/source/legacy/FX account and genuine whole rivals; no priced complete national year is claimed.
-
-Full actual qualification continues.
-
-Preserve adequate rules and compare simplification/structural rivals rather than automatically extending a local study.
+Report a contradiction or propose a change through the [shared contribution
+route](../../../CONTRIBUTING.md). Include the assumption that changed and
+the people affected. Nobody has to reproduce the entire model to report harm.
