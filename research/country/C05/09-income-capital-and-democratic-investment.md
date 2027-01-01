@@ -1,24 +1,20 @@
 # C05. Personal security, plural ownership and useful investment
 
-3 November 2026 · Design 136, retaining IC investment/credit rules; SG supersedes design88 destination · IC01–IC20 research selection, not enacted law
+*Edition 2 proposal · IC01–IC20 · [Economy and work](../C05-economy-and-work.md)*
 
-**Design136 [SG01–SG12](15-service-first-personal-security.md) now selects the
-service-first individual I05/SD05 guarantee as preferred continuing architecture.
-Universal ordinary cash remains a substantive rival, without presumed destination
-status. Retain separately protected needs/services/earned rights and IC's plural,
-paid ownership and bounded public investment through accountable authorities.** Reject a single
-national investment owner and a blanket leveraged mutual purchase as the
-default source of people's incomes. Neither redistribution nor public ownership
-alone creates the productive capacity to sustain these choices.
+**Keep income protection separate from the risk of owning a business.**
+People may pool their money and share control on different terms.
+[Three repairers](09/02-ownership-and-initial-capital.md) can each have
+a vote even if only one has money to invest. See who loses money when
+a customer fails to pay. A public investment needs its own mandate,
+funding and limit on losses.
 
-Design88 previously changed design69's I05 destination preference; design136
-now supersedes that change for explicit material-priority reasons.
-I05 remains the actual working payment specification and transition protection
-until an authorized, funded replacement reaches each affected person. There is
-no selected affordable full-country operating bundle, new tax enactment or
-permission to postpone already due claims. The retained U foundation expresses independence and equal standing; it is
-not an empirical finding that
-universality always improves welfare or pays for itself.
+Use [services and individually assessed protection](15-service-first-personal-security.md)
+today. If most residents persistently qualify for the full ordinary
+basket, [compare a payment for everyone](../C18/01-income-and-ownership.md)
+under the separate funding and choice conditions there. Keep existing
+claims until people receive their replacements. No income guarantee
+depends on an investment succeeding.
 
 | Choice | Canonical rules |
 |---|---|

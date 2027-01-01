@@ -33,6 +33,11 @@ design gaps.
 
 ## When several chapters apply
 
+[Ten decisions across all twenty chapters](../DESIGN-STATUS.md#when-two-commitments-collide)
+show what happens when one choice constrains another. Try changing one
+fact, such as the last time a crew can leave or whether a family can
+actually use the home offered.
+
 Start with [a problem that crosses offices](INTEGRATION.md) or the [two-town budget](C13/26-two-towns-one-budget.md).
 For example, routine prevention belongs in
 [C07/08](C07/08-population-health-and-prevention.md), its financing in

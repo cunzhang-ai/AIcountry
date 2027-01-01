@@ -58,6 +58,37 @@ Other work can proceed if separable. Keep independent claims for loss open
 and check whether the remedy reached the person. Participation confers
 neither a national vote nor power to waive someone else's rights.
 
+## A contribution must leave something usable behind
+
+For new joint projects, make a practical handover part of the price.
+Agree before signing which safe results each community can retain,
+copy, translate, repair and share after departure. Buy continuing rights
+for those uses from the actual holders. Respect [limits set by contributors](../C17/01-choosing-questions.md).
+A government cannot pledge private field notes or future local labor
+merely by counting them toward its share.
+
+Give local users an opportunity to name their own willing receiver,
+including in a country outside the agreement. Before relying on the
+handover, pay the receiver to try using a copy without the original
+supplier's account, network or approval. Test how a correction reaches
+that copy. Preserve a way to report failure directly to the funding
+office. If a required use fails, withhold acceptance of that part,
+seek repair and repeat the test. Pay earned wages and separately
+accepted work. A material reduction in scope requires fresh approval.
+
+If a receiver withdraws, stop sending it protected updates. Offer local
+users another receiver under the same rights and cost limits. A public
+license may let anyone keep the guide. It gives nobody authority to
+broadcast in a community's name. Keep a public correction reachable
+without requiring people to register their copies. For a time-critical
+warning, verify that the replacement can reach people before counting
+it as coverage.
+
+Continuing access can cost more than a seasonal subscription. Where
+nothing needs to survive and replacement is practical, buy the season
+alone. Show which future uses will end. If continued access is essential
+and unaffordable, narrow the offer before making a promise.
+
 ## Keep cooperation possible during a dispute
 
 Authorize existing sector officers to agree routine adjustments only

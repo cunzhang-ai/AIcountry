@@ -14,6 +14,8 @@
 - **I have been accused.** [Challenge an emergency restriction](C08/10-interpersonal-violence-protection-and-fair-process.md)
   immediately. Continued restrictions require a fair hearing and decision within 24 hours.
   [Criminal defense and release](C08/12/03-investigation-and-liberty.md) have separate grounds and deadlines.
+- **An officer threatened me.** [Reach an investigator outside the command](C08/27/03-independent-investigation-and-own-abuse.md#when-a-witness-is-being-threatened)
+  and ask for safe contact without the officer's permission.
 - **Nobody acted, or the order is wrong.** [Challenge an ignored report](C08/25/11-report-to-investigation-and-review.md),
   [get urgent civil legal help](C08/25/13-urgent-civil-legal-assistance.md) or
   [seek actual execution](C08/30-repeated-public-failure-and-remedy.md).

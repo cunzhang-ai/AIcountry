@@ -34,6 +34,53 @@ promise a particular shift at a private workplace. It must pay for
 its own opening hours and respect staff rest. A later closing that
 strands the library worker is a cost to resolve before the change.
 
+## A say in when help arrives
+
+A resident can have every hour of assistance promised and still spend
+the evening waiting by the door. When the local care team offers several
+safe times for a recurring task, let the person ask for one dependable
+window. Give the first workable opportunity to leave home weight in the
+choice. The person can give the time they need to leave and the support
+they need without explaining whether they plan to pray, play or go on a
+date. The same choice protects a quiet evening at home.
+
+Use the [ordinary care plan](../C07/25/01-floor-choice-and-live-changes.md).
+Check existing rights, safe timing, paid travel, other visits and the
+worker's agreement before changing a shift. If the plan already requires
+a particular time or support for [participation](../C07/13/03-care-childhood-and-agency.md),
+honor it. An assessment must consider chosen community participation.
+A provider cannot label all evening activities optional or use the
+popularity of a group to decide whose needs count. Keep agreed visits
+until a workable change is accepted. [Urgent relief for interrupted
+care](../C07/25/02-paid-capacity-and-accountability.md) has separate priorities.
+
+Suppose two residents want the same early visit for four consecutive
+weeks. Both can safely receive the usual visit later. Neither has a
+right to this particular time. Check paid travel and the last ride
+home before promising either person an evening. Ask each privately
+about other workable dates. The team can offer a voluntary swap
+without revealing either person's plans or address.
+
+If one person can use a second four-week block and the other cannot,
+give the first block to the person with [only one usable opportunity](../C01/02-social-commitments.md).
+If both blocks work for either, alternate whole blocks. If the second
+block works for neither and the claims are equal, use a confidential
+draw under published rules and tell both people how to challenge an
+error in time. A weekly rotation could leave both unable to finish.
+A lost opportunity remains a loss. Where either person can use
+individual evenings, check whether sharing would serve both better.
+
+A wider arrival window can leave more staff time for care. Keep it
+when the person prefers flexibility or when narrowing it would cost
+someone else necessary support. Give a reason, offer a different
+arrangement and allow [outside review](../C07/25/02-paid-capacity-and-accountability.md)
+if the service keeps a person effectively housebound. A new need
+calls for reassessment. It cannot be settled by a rota.
+
+In [four Thursdays with June](../C13/01-household-journey.md), a
+different route costs an hour of paid travel over a month. June gets
+to rehearse and her daughter stops being the backup driver.
+
 ## Friends can help without taking over
 
 Bea and Sol cook together most Sundays. Sol has an assessed need for

@@ -63,12 +63,52 @@ assent. Even the remaining five require lawful permissions and a check of
 downstream flows at the relevant time. Invite a separate proposal to cut
 losses. Continue paying for accepted station work through the disagreement.
 
+## A warning people can still understand next season
+
+Suppose the agency offers Delta a translated guide to the signals.
+A fisher lends a recording to test the translation and refuses wider
+use. Keep it out of the public guide. Return or erase the test copy
+on the agreed terms. Ask a paid speaker to record
+the agreed wording. Delta's volunteers can reject a misleading phrase
+without having to supply a replacement recording for free.
+
+Of the two units for interpretation and relays, assume one and a half
+buy the broadcasts, translation and local tests. The remaining half
+buys a portable player the broadcaster keeps. Renting the same player
+for the season costs a quarter. Both offers include the same freely
+reusable recording and plain script, paid from the first one and a half.
+Assume Delta approves the equipment, the broadcaster has no other player
+and expects three seasons of use with equal upkeep. Buy for half now
+instead of paying three quarters across those seasons. Before
+acceptance, the local broadcaster plays it offline and demonstrates
+how to replace a mistranslated line. Label the source and date of
+each alert separately. An old recording contains no current reading.
+
+**If the broadcaster already has a compatible replacement arriving
+before next season**, rent through the last shift. Retain the required
+public records and safe readings. Leave the unused quarter unspent.
+Neither offer pays next season's crew.
+
+## If the broadcaster stops
+
+Suppose the receiver withdraws before the first broadcast. The public
+recording is reusable. The player belongs to the broadcaster. Ask for
+a loan if needed. Delta's approval cannot compel one. A second station offers the same shifts
+and tests for half a unit. If the first contract releases that much
+before the next shift, the second station may take over with its
+own player after local approval and a successful receiving test. If the first station earned the full
+amount for preparation and standby, the extra half needs new funding.
+Keep the public feed open and tell Delta which settlement remains
+unreached. A posted guide cannot restore the missing warning.
+
 ## If Highbank leaves
 
-Suppose Highbank declines a second season. Its paid shifts end after
-handover. Even a fresh eight-unit appropriation would be four
-short and would secure no access to its site. Continue domestic warnings
-and share them openly.
+Return to the case where the local broadcaster stays. Highbank
+declines a second season. Its paid shifts end after handover. Assume
+an equivalent upstream station still costs six. With the player retained,
+the other work costs 5.5, so a fresh eight-unit budget falls 3.5 short
+of 11.5. Even the full sum cannot buy access to Highbank's site without
+permission. Continue domestic warnings and share them openly.
 Before the final joint shift, have the paid relay tell the settlement
 directly that the old 06:40 warning misses departure. Verify receipt.
 Ask Delta's rescue service to arrange an earlier lawful alternative.
@@ -79,7 +119,10 @@ Do not credit the lost forty minutes to next season's coverage.
 **Change one fact.** An independent upstream cooperative offers equivalent
 observations with lawful access for two units, replacing the entire
 six-unit station cost. If it passes the same tests, propose buying the
-service for two and retaining six for support under fresh authority and
-funding. If it uses Highbank's departing crew, reject that assumption.
+service for two and reserving up to six for support under fresh authority
+and funding. Reprice the work. If the player still works and other prices
+hold, the total is 2 + 5.5 = 7.5. Leave the remaining half unspent.
+If the cooperative needs Highbank's departing crew, reject the offer
+until it can show actual staffing.
 Compare timing, actual reach, unresolved complaints and cost before
 renewal. None of these estimates establishes an agreement or a safe route.

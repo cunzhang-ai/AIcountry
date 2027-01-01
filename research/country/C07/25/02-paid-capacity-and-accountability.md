@@ -1,5 +1,7 @@
 # HS05–HS08. Who pays, who receives and who corrects
 
+*Edition 2 working proposal · [Adaptive home support](../25-adaptive-home-support.md)*
+
 **HS05 — Purchase dependable team time.** The elected local authority plans
 and pays a competent ordinary team and actual relief, including travel,
 handover, supervision, translation, learning, leave and paid worker voice.
@@ -71,3 +73,57 @@ work distinct, with the original deadlines and a qualified fallback.
 sector wage schedule to actual personal-assistance payroll, public rates and
 qualified replacement. An intermediary or public payer's delay leaves earned
 pay and awarded visits on their original dates.
+
+## Two visits at eight
+
+Suppose a contractor cancels two agreed home visits at 07:30. Both
+people need 40 minutes of support starting at 08:00. Each of two paid
+relief workers has 20 minutes of travel and handover before the visit.
+They must leave by 07:40. The local authority has already bought both
+hours, including travel, and checked rest and the next shift.
+
+Only Lee can provide the agreed support to Pat in sign language. Either
+worker can assist Sam. Dispatching Lee to Sam simply because Sam called
+first would leave Pat without help. Under the [joint booking check](../../C04/06/09-usable-public-service-guarantees.md),
+the duty officer confirms both residents' choices, sends Lee to Pat and
+the other worker to Sam. Check actual arrival and completion. No relative
+owes interpretation and no resident needs to explain the other's needs.
+
+**Change one fact.** The second worker cannot travel. Both visits are
+still due. Trying to do them in sequence would miss a required start.
+Continue seeking paid cover while deciding where Lee should go.
+
+The proposed [care allocation rule](../../C06/19/03-urgent-health-and-paid-care.md)
+requires Assembly enactment. It covers only unassigned paid relief for
+interrupted essential home support outside the general stock pool.
+Preserve stronger priorities, clinical decisions, consent and accepted
+assignments. The provider cannot set priority to save money.
+
+1. A qualified duty officer compares the harm Lee can prevent before
+   the next confirmed alternative. First avert imminent serious harm.
+   Within comparable risk, take the earlier last safe time. A diagnosis,
+   income or willingness to complain establishes no priority.
+2. For otherwise equal claims, give the turn to the person with the
+   longest current run of comparable visits missed for lack of public cover.
+   Count actual losses across provider changes. An unusable substitute
+   or a late visit that missed its purpose cannot reset the count.
+   Use existing records and credible testimony within the dispatch
+   window. Missing records alone cannot disprove a loss. Break a
+   remaining tie by a witnessed, confidential draw.
+3. At equal risk and deadlines, Sam missed one visit and Pat none.
+   Send Lee to Sam. If Pat has missed two, send Lee to Pat. Counting
+   only the last visit would hide that second loss. If Pat now faces
+   imminent serious harm and Sam can safely await confirmed later help,
+   send Lee to Pat even if Sam has missed more visits.
+
+At 07:30 start seeking safe interim help and replacement cover in
+parallel. Give private reasons and [immediate independent review](../../C04/06/02-finite-decisions-and-reviewable-omission.md).
+Correct a wrong count before dispatch if possible. Never hold Lee past
+07:40 for a records search. If correction comes later, repair the record
+before the next decision and pursue [relief for missed support](../../C04/06/09-usable-public-service-guarantees.md).
+Record the actual help received, lost time and unresolved harm.
+
+Repeated misses even under correct priorities require the authority to
+bring a funded staffing repair to the council. Report how often the
+same people lose a visit, including those who never complained. A
+higher total number of visits can conceal their continuing exclusion.

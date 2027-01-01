@@ -1,6 +1,6 @@
 # C14. Democratic repair without self-authorization
 
-*Integrated design 83 · Proposed RR01–RR21; not enacted law.*
+*Edition 2 working proposal · [Establishment and improvement](../C14-establishment-and-improvement.md)*
 
 The country needs both reliable limits on incumbent rule changes and an ability
 to restore rights before another exclusionary contest. A universal delay can
@@ -8,7 +8,7 @@ protect the very exclusion it should prevent. A broad “democracy repair” pow
 can instead legitimate court packing. This reference retains structural delay
 with a closed exception; it gives neither ministers nor AI a repair mandate.
 
-1. [Ordinary delay and the narrow restoration test](08/01-delay-and-restoration.md): RR01–RR04.
+1. [When can the rules change?](08/01-delay-and-restoration.md) RR01–RR04 protect the next contest even if an official resigns or a new office takes over a decisive power.
 2. [Prior-law review, electorate and election timing](08/02-review-electorate-and-time.md): RR05–RR07.
 3. [Continuing obligations, migration and alternatives](08/03-transition-and-limits.md): RR08–RR10.
 4. [Cumulative impairment of democratic control](08/04-cumulative-impairment-of-democratic-control.md): RR11–RR17.

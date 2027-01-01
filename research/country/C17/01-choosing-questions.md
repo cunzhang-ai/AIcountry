@@ -28,6 +28,33 @@ entry in either public programme. Protect [participants and their data](../C02/0
 regardless of sponsor. Permission to hear a community's account does
 not convey [permission to publish it](../C11/07/03-lawful-use-ai-and-collective-knowledge.md).
 
+## When the people who made the observations say no
+
+A grant applicant may have a copy of years of work assembled by others.
+Before relying on it, ask who can authorize which uses. Offer the actual
+contributors a direct way to set terms with the agency, including through
+a trusted intermediary. A club officer can license the club's own holdings.
+Members retain any rights they never assigned. A person can decline public
+credit, new work or access to protected material without forfeiting earned
+pay. Pay for work the grant requires, including preparation and checking.
+Return usable results and corrections in a form the contributors can use.
+
+**Prefer the narrowest permission that still allows a fair test.** If
+independent researchers can inspect the originals in protected custody,
+pay for that access and publish the method and its limits. If a sponsor
+will allow only friendly reviewers, redesign the study or decline the
+award. Keep disputed material out while the agency verifies permission.
+A contributor can seek [urgent protection](../C08/13/05-orders-execution-and-collective-claims.md)
+before disclosure. Refusal gives nobody control over independently
+obtained observations, public facts or the conclusions others draw.
+
+Set a last inspection date, a safe way to correct a finding and terms
+for withdrawal before using protected material. Distinguish permission
+to keep a result, permission to inspect its source again and an offer
+of future work. Losing one need not end the other two. If the independent
+test depends on a particular custodian, require a lawful paid alternative
+or explain which claim will lapse when that person leaves.
+
 ## Let a small team compete
 
 An existing sector agency accepts a short account of the question,

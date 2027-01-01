@@ -46,9 +46,9 @@ that choice before the council votes.
 Change one fact. A new shift service has enough accessible spare seats
 for everyone who wants the later return. Its own budget covers the ride
 without extra charges to passengers or the workshop. Verify the outward
-trip, connections and seats in winter. If residents now prefer a common workshop, keep all 24 dates
-at the station. An online demonstration remains optional. Neither choice
-supplies a missing [guaranteed journey](../C07/17-ordinary-mobility-and-effective-journeys.md).
+trip, connections and seats in winter. If residents now prefer a common
+workshop, keep all 24 dates at the station. An online demonstration
+remains optional. Neither choice supplies a missing [guaranteed journey](../C07/17-ordinary-mobility-and-effective-journeys.md).
 
 ## When the next generation arrives or leaves
 
@@ -60,6 +60,75 @@ An accessible extension on already disturbed land can win if conversion
 would displace tenants or consume the last affordable workspaces. Keep
 the stream corridor connected through either plan. Respect farmland,
 collective claims and [development rights](../C09/17/01-elected-plans-and-permission.md).
+
+### Six small flats or four family homes?
+
+Assume a separate village housing budget of 72 for the initial project
+and 8 annually for upkeep and affordability after rent. The first vote
+authorizes construction and any listed one-time transfer expenses from
+their lawful sources. The council wants four families in secure homes
+by next winter. Smaller households also need homes. Either site could
+open in summer. The same crew can take only one job. All figures are
+illustrative.
+
+| Local cost-rental project | Initial outlay including site and connections | Annual public cost | Added peak water demand |
+|---|---:|---:|---:|
+| Six step-free flats beside the station | 6 × 10 plus up to 4 moves × 3 = 72 | 6 × 1 plus up to 4 × 0.5 = 8 | 6 |
+| Four family homes on a former equipment yard | 4 × 18 = 72 | 4 × 2 = 8 | 8 |
+
+The water operator confirms eight units of peak supply after drought
+reserves, existing commitments and downstream habitat needs. Existing
+homes already count at full occupancy. If that assumption fails, add
+the extra demand from larger households moving in. An extra unit at
+each of four former homes takes the flats plan to ten. Reject it at
+eight. Downstream residents can challenge the estimate before contracts
+bind. Check sewer limits too. Neither site touches the meadow. Prices
+include yard cleanup where needed and [connection costs](../C09/17/02-capacity-conditions-and-costs.md).
+Both plans have funded school places and maintenance.
+
+Suppose four current tenants want step-free homes near the station and
+qualify first for them. Each move costs 3 for transport, overlapping
+leases and repairs. The extra 0.5 annually keeps each released home
+affordable. The crew can finish repairs by autumn after building the
+flats. The other two flats suit waiting applicants.
+
+Three families need three bedrooms and one needs four. Assume each
+plan supplies three suitable three-bedroom homes and one suitable
+four-bedroom home. Check the larger family's access to school and care
+in winter. If the only four-bedroom home released has stairs a member
+cannot use, only three families can move in unless an adaptation is
+funded and completed in time. The yard design can meet that need.
+Apply [ordinary allocation](../C09/12/02-allocation-and-public-control.md)
+at each opening. Assume the four families qualify first for suitable homes.
+
+**Choose the flats if all four matches work and the delay is safe.**
+Assume the housing steward already holds four suitable interim leases
+through spring at the same prepaid cost under either plan, with no
+displaced urgent use. Four tenants gain homes they prefer and six new
+households enter, four through the released homes. Ten moves add six
+dwellings. Families wait until autumn instead of summer. If delay
+would put even one at risk, secure a funded alternative first.
+
+With no transfers, six smaller households could enter and all four
+families would still lack suitable homes. If only two tenants express interest by the
+vote or the fourth home is unsuitable, **choose the four family homes**
+for winter, subject to access and allocation checks.
+Smaller households wait. At seven water units the yard is out. The
+flats still fit if all former homes already count at full occupancy.
+Where too few transfers are likely, price smaller designs or suitable
+leases before committing.
+
+Return to the eight-unit case. If plans change after building starts, protect [voluntary transfers](../C09/12/05-housing-preservation-and-net-supply.md).
+Two moves leave four flats for smaller households and two former homes
+for families. At most 6 initial units and 1 annual unit remain before
+cancellation costs. Two yard homes at the assumed rates need 36 and 4
+respectively, plus four water units where only two remain. The crew
+also cannot do both jobs. On the first failed match the housing steward
+must seek suitable leases or an extension from the council before the
+last renewal date. Keep interim duties open and report any missed
+winter target. No new lease counts until funded and accepted.
+
+### If the village shrinks
 
 If numbers fall, try sharing heated rooms and bringing services on
 different days before selling a hall. Budget the overlap, winter access,

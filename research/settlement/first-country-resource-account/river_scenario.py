@@ -45,8 +45,27 @@ def project(*, reform=True, collected=F(1), rate=F(28, 100),
                    other + 60, general - backing - other, hours, missing)
 
 
-def first_gap(years, *, annual_project_cost=3):
-    """Ring-fence all five payments before starting. Later surpluses are committed."""
+@dataclass(frozen=True)
+class Training:
+    """Two paid cohorts. Only verified additional workers count toward cover."""
+    start: int = 17
+    placed: int = 50
+
+    def __post_init__(self):
+        if self.start < 11 or not 0 <= self.placed <= 50:
+            raise ValueError("Invalid start or placements per cohort")
+
+    @property
+    def cost(self):
+        return F(2 * 50 * 50_000, 1_000_000)
+
+    def uncovered(self, point):
+        ready = min(2, max(0, point.year - self.start - 1))
+        return max(0, point.hours_missing - ready * self.placed * 1200)
+
+
+def first_gap(years, *, annual_project_cost=3, training=None):
+    """Reserve the full contract and any training costs in year ten. Later surpluses are committed."""
     path = list(years)
     if [r.year for r in path] != list(range(21)):
         raise ValueError("Supply each year from 0 to 20 once, in order")
@@ -54,6 +73,8 @@ def first_gap(years, *, annual_project_cost=3):
         if item.margin < 0:
             return item.year
     available = min(path[9].margin, 18) + min(path[10].margin, 12)
+    if training is not None:
+        available -= training.cost
     if not 0 <= annual_project_cost * 5 <= available:
         raise ValueError("Insufficient or invalid project allocation")
     reserve = available - annual_project_cost * 5
@@ -74,3 +95,8 @@ if __name__ == "__main__":
     for cost in (0, 3, 6):
         print(f"Weaker receipts, {cost} per year reserved for the project,"
               f" first uncovered year {first_gap(weak, annual_project_cost=cost)}")
+
+    for course in (Training(), Training(placed=40), Training(start=18)):
+        print(f"Start {course.start}, {course.placed} placed per cohort,"
+              f" first uncovered cash year with route {first_gap(weak, training=course)},"
+              f" hours missing in years 19 and 20: {[course.uncovered(p) for p in weak[-2:]]}")

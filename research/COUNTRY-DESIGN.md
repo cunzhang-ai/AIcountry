@@ -8,9 +8,11 @@ oppose the government and replace it without losing access to necessities.
 
 A public office must [justify its power](country/C01/01-design-premises.md).
 A majority cannot remove the rights that make the next contest possible.
-Once rights are secure, favor a [first independent option](country/C01/02-social-commitments.md).
-A meeting room could give one group a shorter walk and another its first chance to meet privately.
-Explain the tradeoff. If neighbors object, address a proven disturbance while protecting lawful dissent.
+Once rights and existing duties are protected, favor a [first independent option](country/C01/02-social-commitments.md).
+If two groups need the same room, one may be able to meet next week while the other loses its only chance to contest a lease.
+Offer the flexible group the later slot. Protect dissent and address any proven disturbance.
+
+[Ten decisions across twenty chapters](DESIGN-STATUS.md#when-two-commitments-collide) show when the answer changes.
 
 ## Who governs
 
@@ -32,12 +34,11 @@ rejections or 30 days without a government, one automatic repeat election
 follows. A caretaker carries existing duties and cannot launch a new
 programme. [Formation and deadlock](country/C03/06-government-formation-and-caretaker.md)
 
-**The government can lose.** The opposition has agenda time, access to
-evidence and leadership of public accounts scrutiny. Election commissioners
-come from three appointment routes, including the opposition and citizens
-drawn by lot. Ordinary courts hear urgent challenges. A separate constitutional
-court hears defined constitutional cases. Both require funding, evidence
-and enforcement outside the control of the office challenged.
+**The government can lose.** The opposition has agenda time, access to evidence and leadership of public accounts scrutiny.
+Ordinarily a mixed legal panel and the opposition each choose two election commissioners. Panels of electors drawn by lot choose three.
+Courts need funds and evidence outside the control of the office challenged.
+If a minister blocks a [verified election result](country/C03/09/03-founding-voting-and-failure.md), an ordinary court can order independent delivery under the proposed law.
+A disputed count requires proof. Constitutional questions go to a separate court.
 
 If the Speaker blocks a confidence vote, a majority can file through an
 independent office and use a reserve chair. Signatures secure a sitting.
@@ -56,8 +57,9 @@ The council still decides whether to offer that choice.
 
 ## What people can count on
 
-[Noor loses a phone on rent day](country/C13/27-a-stolen-phone-and-rent-due.md).
-The bank must restore a credibly disputed unauthorized debit provisionally by the end of the next working day unless there is specific evidence of claimant fraud. The benefits officer must act earlier if food or shelter is at risk. A missed reminder alone cannot cancel an accepted clinic visit.
+[Noor loses a phone on rent day](country/C13/27-a-stolen-phone-and-rent-due.md). Restore a credibly disputed unauthorized debit provisionally by the end of the next working day unless specific evidence points to claimant fraud. Act sooner on urgent food and shelter needs.
+[June wants to sing](country/C13/01-household-journey.md). The same care visit can get her to choir or leave her waiting at home.
+[Match workers to both households](country/C07/25/02-paid-capacity-and-accountability.md#two-visits-at-eight) before rationing. Where essential relief really runs short, safety comes first.
 
 | In ordinary life | When something goes wrong |
 |---|---|
@@ -105,17 +107,15 @@ A court can enforce a duty. It cannot supply a [missing driver](country/C06/01-r
 In the [ten-year account](settlement/first-country-resource-account/03-a-country-under-pressure.md),
 one factory closure costs [Valley](country/C13/26-two-towns-one-budget.md) tax revenue and its local bus crew.
 
-Protect water, food, energy, communications and transport through upkeep,
-reserves and accountable operators. Respect ecological limits, animal
-welfare and obligations to others abroad. Fund real replacements before
-relying on a trade route, power source or workforce that could disappear.
-Allow a [limited internal house conversion](country/C09/17-development-permission-and-serviced-land.md)
-without planning permission while protecting tenants, safety and shared
-infrastructure. [Restore essential access](country/C09/11-safe-infrastructure-and-mobility.md) before displacing repairs a second time for optional work. [Land and ecology](country/C09-land-and-ecology.md)
+Protect water, food, energy, communications and transport through upkeep, reserves and accountable operators.
+Fund [safe closure](country/C06/63/07-renewal-and-future-budget-capacity.md) and real replacements. Respect ecological limits, animal welfare and obligations abroad.
+Allow a [limited internal conversion](country/C09/17-development-permission-and-serviced-land.md) without planning permission while protecting tenants, safety and shared infrastructure.
+Count a home released by a [voluntary move](country/C09/12/05-housing-preservation-and-net-supply.md) when someone can actually move in.
+[Restore essential access](country/C09/11-safe-infrastructure-and-mobility.md) before displacing repairs a second time for optional work. [Land and ecology](country/C09-land-and-ecology.md)
 
 ## What is worth building over a generation?
 
-[Follow Mina from age fourteen to thirty-four](country/C13/28-twenty-years-on-the-river.md). Her town may need fewer classrooms and more care workers.
+[Follow Mina from age fourteen to thirty-four](country/C13/28-twenty-years-on-the-river.md). A care shortage can force her town to fund training years before the first missed visit.
 [Keep a room available](country/C15-population-and-generations.md) if demand could return faster than rebuilding.
 Let people decide whether to move or have children. When a [shorter path](country/C19-cities-and-settlements.md) opens an evening at the river,
 protect [time people can use together](country/C16-human-development-and-everyday-life.md) without requiring a class or a club.
@@ -131,7 +131,7 @@ Residents may ask a question nobody commissioned. [Support inquiry and independe
 
 Two towns can let [AI assistants exchange offers](country/C12/01-plural-communication-and-mediation.md) to find a timetable neither could deliver alone.
 Staff check actual access. Local authorities decide. For [housing repairs](country/C13/25-repairing-occupied-homes.md),
-residents can demonstrate why a plan leaves no safe way home and change the mediator.
+residents can [demonstrate a missed obstacle](country/C12/05-civic-media-and-democratic-replacement.md) and reach the same public audience through another mediator.
 Representation needs a [revocable mandate](country/C12/02-agent-mandates-and-public-acts.md). Copies confer no votes.
 
 [Public staff](country/C11/02-public-ai-capability.md) may reuse approved clerical tools within scope.
@@ -142,8 +142,7 @@ National electors can place [proposals](country/C03/16-public-national-initiativ
 before the Assembly. Once signature collection opens, the sponsor cannot
 cancel it. The Assembly owes qualifying proposals a hearing and a recorded
 answer. The public has a separate [constitutional route](country/C14/01/02-public-constitutional-change.md).
-Changes benefiting incumbents generally cannot govern their immediate
-succession. Every generation can challenge the arrangements proposed here.
+A [new veto](country/C14/08/01-delay-and-restoration.md) cannot govern the protected succession, even through a renamed office. Every generation can challenge the arrangements proposed here.
 
 [The last bus home](country/C13/24-the-last-bus.md) · [First government](OPERATING-BLUEPRINT.md)
 

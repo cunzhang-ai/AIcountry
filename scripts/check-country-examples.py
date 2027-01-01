@@ -17,6 +17,11 @@ def rows(text):
             for row in text.splitlines() if row.startswith("| ")][1:]
 
 
+def tables(text):
+    """Split independent examples before processing their column headings."""
+    return [rows(block) for block in text.split("\n\n") if block.startswith("| ")]
+
+
 def numbers(text):
     return [int(n) for n in re.findall(r"\d+", text.replace(",", ""))]
 
@@ -98,7 +103,7 @@ class IntegratedBudget(unittest.TestCase):
         path = RESEARCH / "settlement/first-country-resource-account"
         cls.book = runpy.run_path(str(path / "country_budget.py"))
         text = (path / "03-a-country-under-pressure.md").read_text()
-        cls.tables = [rows(p) for p in text.split("\n\n") if p.startswith("| ")]
+        cls.tables = tables(text)
 
     def test_bids_and_transfers(self):
         offers = list(self.book["operations"]().values())
@@ -328,14 +333,73 @@ class FutureChoices(unittest.TestCase):
         self.assertEqual(path[20].hours_missing, 120_000)
         self.assertEqual(path[20].obligations, 238)
 
+    def test_training_competes_for_the_same_reserve(self):
+        training = self.model["Training"]
+        first = self.model["first_gap"]
+        weak = list(self.model["project"](collected=F(4, 5), care_team_limit=900))
+        self.assertEqual(training().cost, 5)
+        self.assertEqual(first(weak, training=training()), 17)
+        self.assertEqual(30 - 15 - training().cost + sum(r.margin for r in weak[15:18]),
+                         -F("0.41"))
+        self.assertEqual(first(weak, training=training(), annual_project_cost=0), 19)
+        with self.assertRaises(ValueError):
+            first(weak, training=training(), annual_project_cost=6)
+        for course, gaps in [(training(), [0, 0]), (training(start=18), [60000, 60000]),
+                             (training(placed=40), [12000, 24000])]:
+            self.assertEqual([course.uncovered(r) for r in weak], [0] * 19 + gaps)
+        with self.assertRaises(ValueError):
+            training(placed=51)
+
+    def test_higher_rate_with_smaller_base(self):
+        year = list(self.model["project"](collected=F(3, 4), rate=F(32, 100)))[-1]
+        self.assertEqual((year.taxable_capital, year.margin), (375, -8))
+
     def test_school_capacity(self):
         case = (COUNTRY / "C15/02-paying-for-change-across-generations.md").read_text()
-        first, second = rows(case)
+        school, water = tables(case)
+        first, second = school
         care, teaching, low, high = map(int, second[1:])
         self.assertEqual((low, high), (care, care + teaching))
         self.assertEqual(int(first[1]) + 6 + 24, high)
         self.assertEqual(52 - 40, numbers(first[-1])[-1])
         self.assertEqual(int(first[1]) + 25, 37)
+
+        full, small = [list(map(int, row[1:])) for row in water]
+        self.assertEqual(full[2], full[0] - small[0])
+        self.assertEqual(small[2], small[1] - full[1])
+        self.assertLess(small[2], full[2])
+        # A late signal forces safe expansion even when demand stays low.
+        self.assertGreater(small[1] - small[0], full[2])
+        costs = rows((COUNTRY / "C06/63/07-renewal-and-future-budget-capacity.md").read_text())
+        for row, total, grant, discounted in zip(
+                costs, [full[0], *small[:2]], [36, 0, 42], [8766, 5250, 9214], strict=True):
+            opening, first_year, second_year = [sum(numbers(v)) for v in row[1:4]]
+            self.assertEqual(opening + first_year + second_year, int(row[-1]))
+            self.assertEqual(int(row[-1]), total)
+            self.assertEqual(38 + 8 + 8 + grant, total)
+            factor = F(20, 21)
+            value = opening + first_year * factor + second_year * factor**2
+            self.assertEqual(round(value * 100), discounted)
+
+    def test_june_can_leave_on_time(self):
+        case = (COUNTRY / "C13/01-household-journey.md").read_text()
+        normal, early = rows(case)
+        for _, minutes, cost, _ in (normal, early):
+            self.assertEqual(F(4 * 24 * sum(numbers(minutes)), 60), numbers(cost)[0])
+        self.assertEqual(numbers(early[2])[0] - numbers(normal[2])[0], 4 * 15 * 24 // 60)
+        start, minute = numbers(early[0])
+        ready = start * 60 + minute + numbers(early[1])[0] + 15
+        self.assertEqual(18 * 60 + 10 - ready, 10)
+        self.assertGreater(ready + 60, 18 * 60 + 10)
+        self.assertLessEqual(ready + 60, 19 * 60 + 10)
+
+    def test_workshop_ownership(self):
+        case = (COUNTRY / "C05/09/02-ownership-and-initial-capital.md").read_text()
+        wages, materials, closing, total = [int(r[1]) for r in rows(case)]
+        self.assertEqual(18 + 2 - 12, total)
+        self.assertEqual(wages + materials + closing, total)
+        self.assertEqual(closing + 9 - total - 3, 0)
+        self.assertEqual([8 * F(stake, 20) for stake in (18, 2)], [F("7.2"), F("0.8")])
 
     def test_library_offer(self):
         case = (COUNTRY / "C16/02-play-and-culture.md").read_text()
@@ -357,6 +421,11 @@ class FutureChoices(unittest.TestCase):
             self.assertEqual(sum(annual[:-1]), annual[-1])
         self.assertEqual([sum(col) for col in zip(*amounts[:-1], strict=True)], amounts[-1])
         self.assertEqual(amounts[-1], [100] * 5 + [500])
+        # What remains if an observer withdraws after season two?
+        remaining = [sum(award[2:5]) for award in amounts]
+        self.assertEqual(remaining, [200, 70, 30, 300])
+        text = case.split("Two years have cost ")[1].split("Unspent funds")[0]
+        self.assertEqual(numbers(text), [sum(amounts[-1][:2]), remaining[-1], *remaining[:-1]])
 
     def test_low_wage_choices(self):
         case = (COUNTRY / "C18/02-a-budget-with-almost-no-wages.md").read_text()
@@ -380,14 +449,42 @@ class FutureChoices(unittest.TestCase):
             self.assertLessEqual(int(first), 12)
             self.assertLessEqual(int(later), 3)
         case = (COUNTRY / "C19/02-the-village-and-its-hamlets.md").read_text()
-        for _, station, each, total in rows(case):
+        sessions, housing = tables(case)
+        for _, station, each, total in sessions:
             self.assertEqual(int(station) + 2 * 2 * int(each), int(total))
+
+        flats, houses = housing
+
+        def amount(cell):
+            return [F(v) for v in re.findall(r"\d+(?:\.\d+)?", cell)]
+
+        for flat, house, partial in zip(flats[1:3], houses[1:3], [6, 1], strict=True):
+            count, base, moves, extra, limit = amount(flat)
+            units, price, budget = amount(house)
+            self.assertEqual(count * base + moves * extra, limit)
+            self.assertEqual(units * price, budget)
+            self.assertEqual(limit, budget)
+            self.assertEqual(limit - count * base - 2 * extra, partial)
+            self.assertLess(partial, 2 * price)
+        # The same flats exceed peak capacity if four homes were undercounted.
+        self.assertGreater(int(flats[3]) + 4, 8)
+        self.assertGreater(2 * int(houses[3]) // 4, 8 - int(flats[3]))
+        self.assertLessEqual(int(flats[3]), 7)
+        self.assertGreater(int(houses[3]), 7)
 
     def test_shared_river(self):
         case = (COUNTRY / "C20/02-one-river-three-countries.md").read_text()
         costs = [list(map(int, row[1:])) for row in rows(case)]
         self.assertEqual([sum(col) for col in zip(*costs[:-1], strict=True)], costs[-1])
         self.assertEqual(costs[-1], [8, 4])
+        # Reuse the player once. Replacement observation needs its own team.
+        upstream = sum(costs[0])
+        support = sum(map(sum, costs[1:-1])) - F(1, 2)
+        local = costs[-1][0]
+        renewal = case.split("## If Highbank leaves")[1]
+        amounts = [F(n) for n in re.findall(r"\d+\.\d+", renewal)]
+        self.assertEqual(amounts, [support, upstream + support - local,
+                                   upstream + support, support, 2 + support])
         new, old, last = [int(h)*60 + int(m)
                           for h, m in re.findall(r"(\d\d):(\d\d)", case)[:3]]
         self.assertEqual([old - new, last - new], [40, 20])

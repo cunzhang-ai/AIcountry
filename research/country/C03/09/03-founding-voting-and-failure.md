@@ -1,33 +1,35 @@
-# EA09–EA12: legitimate bootstrap, fixed votes and explicit failure
+# Who can certify and publish an election result?
 
-**EA09 — Inauguration without fictitious predecessors.** Where a legitimate existing Assembly
-and lawfully constituted electoral legal-source formation can exercise their expressly
-authorized mandates, use EA05–EA07 for the seven drawn inaugural term slots. Where no such
-predecessor Assembly and legal-source formation exist,
-the lawful C14 founding public may instead **expressly authorize all seven inaugural
-primary/reserve appointments through one paid36-person public panel**, under
-EA03/EA07's27present/24fixed-vote and separate approval rules for each of14places.
-Initial1–7year seat terms and long-run L/O/P labels are publicly drawn before nominations.
-Within an inaugural seat term the selecting source remains this public route, including its
-same-source reserve/replenishment; at scheduled expiry its recorded long-run L/O/P source takes
-over. Creation of a later Assembly cannot reselect all initial commissioners early. The
-inaugural panel expires after180days; failed places require a fresh panel with no approval
-transfer, not a founder's acting appointee.
+**EA09 — Choosing the first commission.** Use the [ordinary appointment routes](02-selection-and-reserves.md)
+where a legitimate predecessor Assembly and an authorized legal selection
+body can exercise them. If both are absent, the lawful founding public
+under C14 may explicitly authorize a single paid panel of 36 electors
+drawn by lot to appoint all seven commissioners and their reserves. Apply EA03
+and EA07. At least 27 panel members must attend. Each of the 14 selections
+requires its own vote with at least 24 approvals.
 
-Before that draw, the legitimate founding instrument fixes and funds a **provisional founding
-participation roll** under the actual C14 public/territorial process, its
-eligibility/evidence/challenge rule and cutoff; this is not the election commission certifying
-its own selectors. It names temporary paid roll/recruitment/draw custodians chosen under that
-publicly authorized instrument, disclosed controllers, open application/verification and
-auditable random draw. Original roll evidence, exclusions and source applications have protected
-access and a competent predesignated ordinary judicial challenge route. No project-owner list,
-website accounts, future commission, AI score or invented opposition creates that
-public/authority. If lawful public mandate, usable roll, competent independent judges,
-consenting qualified panel/candidates or actual funded custodians do not exist, those are real
-founding failures; no selection or operational legitimacy is claimed. Preparation failure cannot
-postpone an already lawfully fixed poll or extend an old mandate. One inaugural panel
-concentrates fourteen choices and may share a founder's sponsors; disclose that risk against
-divided lawful-predecessor selection, rather than label it three-source independence.
+Before nominations, draw the initial terms of one through seven years and
+the long-term legal, opposition or public source of each seat in public.
+During each initial term the panel route also supplies replacements.
+At scheduled expiry the regular source takes over. A newly elected Assembly
+cannot reopen every seat. After 180 days the panel expires. A fresh draw
+must fill outstanding places with fresh votes. A founder cannot appoint
+a substitute.
+
+Before any panel draw, the founding instrument must authorize and fund
+a temporary roll through the actual public and territorial process.
+Specify eligibility, evidence, cutoff and challenges. Name the paid
+officials who maintain the roll, recruit and run the draw. Publish their
+interests and allow open applications, verification and an auditable draw.
+Protect original evidence and provide independent court review of exclusions.
+The commission cannot certify its own selectors. Project accounts and AI
+scores have no role in establishing the founding public.
+
+One panel concentrates fourteen choices. A common sponsor could influence
+them all. Without a legitimate mandate, usable roll, independent judges,
+paid officials and willing qualified participants, report the failure.
+If only one ordinary source is missing, use the existing vacancy rules.
+A failed appointment cannot delay a fixed election or extend an old mandate.
 
 **EA10 — Five present, four affirmative.** A valid commission decision requires at least **five
 lawful members present and four affirmative votes of the fixed seven**, including ordinary
@@ -51,7 +53,7 @@ source-preselected lawful reserve replaces an established inability/conflict. No
 loophole supplies eight seats, a lower vote or a new party-selected temporary voter.
 
 An ordinary independent court may remove a commissioner on petition by a person with ordinary
-standing, one fifth of full Assembly membership or an existing competent integrity investigator
+standing, one fifth of the full Assembly membership or an existing competent integrity investigator
 for proved serious misconduct, persistent material statutory breach or inability after
 reasonable accommodation. Notice, defense, protected source disclosure, direct-conflict recusal,
 reasoned judicial suspension, appeal and applicable B/P process prevail. Lawful dissent, an
@@ -60,20 +62,63 @@ suspension. Removal takes effect after unused appeal time or one ordinary appeal
 subject to competent further review/stays. The commission appoints neither the judges nor their
 replacement and cannot deem misconduct to make its own quorum.
 
-**EA12 — No vote is no commission decision.** Below5lawful members, or below4agreeing votes,
-publish no valid decision, exact missing/disputed matters, continuing prior-law effects and next
-lawful step. Already appointed local/secretariat officers continue only their own statutory
-roll, filing, preservation, polling, mechanical count/reconciliation, public provisional-result
-and funding duties; they neither claim commission powers nor infer a winner from a deadline.
-Candidates/voters may directly obtain urgent ordinary-court factual/statutory/rights relief and
-correction/enforcement against actual actors. Within express pre-enacted ordinary electoral
-competence, a court can determine proved count/eligibility facts and the specific
-certification/publication duty and require its named existing career executor to act; an order
-does not manufacture four commission votes, settle an unresolved fact without proof, change
-count law or acquire CJ's national constitutional jurisdiction. If neither a lawful commission
-decision nor a competent judicial determination can be reached, national disposition remains
-unresolved; current poll/caretaker/formation limits and continuing claims still apply. No
-executive/vendor/commander/AI, poll estimate, source defect or missed deadline creates a winning
-mandate.
+**EA12 — If the vote fails.** With fewer than five lawful members present
+or fewer than four agreeing, announce that the commission reached no
+decision. Explain the dispute, prior rules still in effect and next lawful
+step. Local and career staff continue their own duties for registration,
+filing, preservation, polling, counting, reconciliation, provisional
+publication and funding. No deadline makes a winner.
 
-*Part of [EA01–EA25](../09-electoral-administration-and-public-control.md); proposed law, not enacted authority.*
+Voters and candidates can seek urgent ordinary court relief directly.
+Only under express prior law may a court determine proven facts about
+eligibility or the count, identify a specific certification or publication
+duty and order the designated officer to perform it. The court cannot
+supply commission votes, change the law or assume constitutional jurisdiction.
+Without a lawful decision or competent judicial determination the national
+result remains unresolved. Poll, caretaker and formation limits still apply.
+Existing claims continue.
+
+## Can a contractor block a result?
+
+A minister controls the supplier's release code for a national count.
+Even a day's delay could cost a challenger a hearing. **Reject the
+release condition.** A supplier can flag a discrepancy. No contract can
+give it a veto. A statute changing who can block certification faces
+[protected succession](../../C14/08/01-delay-and-restoration.md).
+
+Before switching, the career secretariat must demonstrate a complete
+count without the supplier or minister. Verify [local originals](../13/05-receipt-count-and-vacancies.md),
+record the commission vote and deliver the result and safe evidence
+to contestants and the Assembly Clerk. Test the loss of the secretary's
+cooperation too. Fund independent custody, publication and court access
+from the [election budget](04-funding-finance-and-review.md). Let every
+list challenge the test. Retain a working paid route if the new one fails.
+
+**Five lawful members meet and four approve the same verified result.**
+If the supplier blocks release, the secretary or a deputy with prior
+statutory authority publishes through the independent route. Local officers
+compare it with their returns. Confirm usable receipt outside the blocked
+system. Preserve the original decision time. The ordinary contest period
+runs from [usable result and source notice](../10/07-result-validity-and-repeat-poll.md).
+
+Voters and contestants can go directly to an unconflicted ordinary court
+even before both officers refuse. Give it the recorded decision and independent
+originals. For future national contests expressly extend the
+[preassigned civil executor's](../10/06-paid-execution-and-pre-vote-remedies.md)
+paid duty to deliver the exact verified publication on court order.
+Neither commission nor minister picks that officer. The executor cannot
+resolve a disputed tally. If four commissioners endorsed a false total,
+preserve the conflicting returns for judicial correction. Four votes
+cannot cure a false count. A challenge alone creates no stay.
+
+**Change one fact.** Only three commissioners agree. Report the unresolved
+question and continue reconciliation. Under EA12 a competent court
+on proof can compel a specific statutory certification duty despite the
+missing vote. Refer any necessary [constitutional question](../08/01-jurisdiction-and-access.md)
+without delaying lawful individual protection. Failed publication alone
+cannot justify a rerun. If review or execution fails, disclose the loss.
+A certified Assembly result still leaves [investiture](../06-government-formation-and-caretaker.md)
+to lawmakers. An unresolved mandate starts no new formation clock and
+renews no expired power.
+
+*Part of [EA01–EA25](../09-electoral-administration-and-public-control.md).*

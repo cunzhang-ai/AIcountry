@@ -6,6 +6,31 @@ The proposal selects a parliamentary democracy, local self-government,
 individual freedom, reliable services and a mixed economy. The public
 would have to authorize each institution. Publication gives nobody power.
 
+## When two commitments collide
+
+The examples below pair all twenty chapters. Each row gives a choice and
+a reason to change it. The examples have separate budgets. Their numbers
+illustrate the decisions and supply no authority to spend or compel.
+
+| Decision | Proposed outcome | What changes it |
+|---|---|---|
+| [C01 · Who gets the first turn?](country/C01/02-social-commitments.md) · [C07 · Two visits at eight](country/C07/25/02-paid-capacity-and-accountability.md#two-visits-at-eight) | Offer the only useful room slot to the group that cannot wait. For essential home relief, first match workers so both visits can happen. | If only one worker can go, compare preventable danger, then the last safe time. At equal urgency consider consecutive missed visits before a draw. Continue seeking help for the other person. |
+| [C02 · Leaving a sponsor](country/C02/06/05-admission-and-independent-status.md) · [C04 · An overlooked request](country/C04/06/09-usable-public-service-guarantees.md) | Count a timely oral application even if staff log it late. A recruiter authorized to help file cannot withdraw it. | A private request for advice alone leaves the choice open. Correct earlier errors without canceling another person's valid booking. |
+| [C03 · A blocked count](country/C03/09/03-founding-voting-and-failure.md#can-a-contractor-block-a-result) · [C14 · A new veto](country/C14/08/01-delay-and-restoration.md) | Keep an independently funded publication route. Carry succession protections through resignation, renaming and reruns. | A dispute over the count needs evidence. An executor can deliver the court's exact order. A blocked publication cannot turn three votes into the four needed for a commission decision. |
+| [C05 · A cooperative's first machine](country/C05/09/02-ownership-and-initial-capital.md) · [C18 · A first order](country/C18/01-income-and-ownership.md) | Let people share control despite unequal cash stakes. A customer can fund a trial while the maker keeps the design. | Decline financing that lets the investor shut down rival orders. Prefer a rented trial if demand is uncertain. Directed work still earns wages. |
+| [C06 · Pay for closure](country/C06/63/07-renewal-and-future-budget-capacity.md) · [C15 · Build for possible return](country/C15/02-paying-for-change-across-generations.md#which-generation-carries-the-risk) | Protect cleanup funds. Start small if expansion can be ordered in time with a reliable signal, money and a crew. | If demand may remain unknown at the ordering deadline, the worst avoidable loss rises from 6 to 42. Full capacity risks 36. Choose full in that case. |
+| [C08 · A threatened witness](country/C08/27/03-independent-investigation-and-own-abuse.md#when-a-witness-is-being-threatened) · [C10 · A flood](country/C10/13/02-accessible-dispatch-and-ordinary-readiness.md#when-a-responder-is-implicated) | Let the witness bypass a compromised dispatcher. Protect the pickup location and seek a separate crew. | If time runs out, limit any implicated team's role to lawful, indispensable rescue. Preserve defense access to testable evidence and arrange independent handover. |
+| [C09 · Voluntary moves](country/C09/12/05-housing-preservation-and-net-supply.md) · [C19 · Housing before winter](country/C19/02-the-village-and-its-hamlets.md#six-small-flats-or-four-family-homes) | Build six flats if four voluntary moves would also free suitable homes in time. Keep interim leases funded. | If the only four-bedroom home is inaccessible, prefer direct construction where water permits. Never force a move to balance the plan. |
+| [C11 · Leaving a platform](country/C11/03-digital-power-and-contributions.md) · [C12 · Challenging a shared model](country/C12/05-civic-media-and-democratic-replacement.md#a-route-that-disappears-after-dark) | Give material dissent a route to the same public audience. Preserve separate objections to a locked gate and a latch someone cannot use. | If the gate works for every affected household at the relevant time, the original route can stand. Stopping alerts leaves a filed objection intact. |
+| [C13 · Four Thursdays with June](country/C13/01-household-journey.md) · [C16 · Time of one's own](country/C16/01-time-and-chosen-relationships.md) | Spend an extra hour of paid travel so June can reach rehearsal without asking her daughter to drive. | If rehearsal and the last return both move later, June can use the wider window and a neighbor can use the hour. |
+| [C17 · A private notebook](country/C17/02-replication-and-correction.md) · [C20 · A warning across borders](country/C20/02-one-river-three-countries.md) | Buy the limited access needed to check a finding. Fund the handover and check whether the warning still arrives in time. | If access ends, narrow the claim or close the study. If the broadcaster leaves, verify permission, equipment, funds and receipt through a substitute before claiming coverage. |
+
+[One twenty-year budget](country/C13/28-twenty-years-on-the-river.md#when-must-training-start)
+combines several choices. Reserve five million for two training cohorts if
+recruitment stalls. Under weak collections, buying the route as well leaves
+410,000 unpaid in year 17. Defer the route if new receipts arrive only in
+year 18. Recheck staffing when trainees actually take up work.
+
 ## Six choices over a generation
 
 These proposals use existing institutions. They require their own

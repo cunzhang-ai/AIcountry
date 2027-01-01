@@ -1,14 +1,16 @@
 # Electoral administration that can be replaced and challenged
 
-10 November 2026 · Design97 core and Design288 electoral selection · Working research selection, not enacted law, actual
-public consent, staffed independence or a ready election. Same-controller AI assistance; no new
-external-source/compliance claim. All numerical thresholds/terms are normative reference
-choices.
+*Edition 2 working proposal · [Democratic government](../C03-democratic-government.md)*
 
-Complete the existing **seven-member, seven-year, annually staggered electoral commission**,
-with professional career administration, dispersed local evidence and direct ordinary courts.
-Its job is lawful election administration, not selecting acceptable opponents, changing counted
-ballots or giving itself a sovereign mandate. Compare and retain chief/ministry rivals in EA18.
+Seven commissioners serve staggered seven-year terms. Career officers
+run elections and retain independent local records. Ordinary courts hear
+challenges. The commission cannot choose its opponents or change the
+counting rules. Its size and voting thresholds remain untested.
+
+[Can a contractor block a result?](09/03-founding-voting-and-failure.md)
+Suppose a minister controls the only code that releases a certified count.
+Require an independent way to publish it. A commission decision still requires
+at least five members present and four votes in favor.
 
 | Module | Proposed rules |
 |---|---|

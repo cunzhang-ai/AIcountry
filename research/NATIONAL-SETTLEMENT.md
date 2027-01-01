@@ -55,6 +55,12 @@ offer help while requiring the same device. Each must have a way to act
 without it. A resident can stop an assistant from changing a booking
 and keep the appointment.
 
+[June wants to get to choir](country/C13/01-household-journey.md).
+For the price of an extra paid hour over four weeks, a care team can
+give her a reliable start. If rehearsal moves later and she can still get
+home, her neighbor can use the hour instead. Neither has to explain
+their private plans to a committee.
+
 ## What would we build with time to spare?
 
 A child should have time to play before the last bus. A club should
@@ -65,8 +71,9 @@ decline all three.
 
 In [twenty years on the river](country/C13/28-twenty-years-on-the-river.md),
 fewer workers support more care visits. The proposed country protects
-those visits first. It buys evening access while holding back money
-against future losses. Sharing the results of a river study abroad
+those visits first. If the town can staff them, it buys evening access
+and retains a reserve. If recruitment stalls and new revenue comes too
+late, it pays for training and defers the route. Sharing river findings abroad
 is worth considering even without a foreign contribution. Voters
 can also [change how income is guaranteed](country/C18-life-beyond-paid-work.md)
 if the cost of assessment outweighs its savings and the alternative

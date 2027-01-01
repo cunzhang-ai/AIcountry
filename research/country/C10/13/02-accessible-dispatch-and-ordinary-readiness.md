@@ -58,6 +58,56 @@ responsible receiving officer pursuing available safe help. Bad connectivity,
 private-provider failure or a disputed address cannot make the person an ownerless
 case. Later investigation/charges need their own grounds and due process.
 
+## When a responder is implicated
+
+If a caller identifies a specific danger from an assigned responder,
+the shift officer takes the safety request privately and checks who can
+see the proposed contact point. Send only the location and task details
+each accepted responder needs. Keep the complaint and onward destination
+off general dispatch screens. If the usual channel exposes them, use a
+staffed alternative. Seek an unimplicated qualified crew and confirm
+safe contact directly. Never send a complaint back to the accused for
+clearance. Use the [outside investigator](../../C08/27/03-independent-investigation-and-own-abuse.md#when-a-witness-is-being-threatened)
+for serious official abuse and [independent review](03-scene-authority-communication-and-review.md)
+if dispatch itself is implicated.
+
+Publish a direct way to reach the [designated duty alternate](01-public-employer-and-bounded-leadership.md)
+if the shift officer is implicated. Check whether anyone implicated can
+read both desks' messages, including delayed copies after reconnection.
+If so, use a separately controlled route under an existing mutual aid
+agreement where available. Keep exposed details out of automatic retries. Confirm a qualified
+receiver and the safe way to reply before relaying a new location. Retain
+protected evidence of any leak. Keep seeking immediate help within each
+service's powers while independent review proceeds.
+
+**Example.** A threatened witness asks to leave a shelter during a flood.
+The ordinary pickup list reaches the accused officer's patrol. A second
+accessible crew can get the witness past the hazard in twelve minutes,
+including boarding. With twenty minutes left, the alternate has at most
+eight minutes for contact and dispatch combined. If a private handover
+takes five, send that crew. Check safe arrival with the witness or the
+accepting team. Keep the new shelter off the patrol list.
+
+**If the road closes in six minutes**, even immediate dispatch of the
+second crew fails. Use the closest qualified safe response now. If only
+a team including the accused can reach a life in immediate danger,
+an unimplicated scene lead must justify any indispensable contact and
+arrange direct supervision. Respect court orders and access restrictions. The accused
+cannot select an escort, interview the witness or receive onward details.
+The accused officer's emergency role ends at the first safe point. Arrange
+independent handover and seek immediate review. Police status alone
+confers no power of [compulsory rescue](03-scene-authority-communication-and-review.md).
+Respect refusal unless the distinct legal grounds for extraction hold.
+If no safe response exists, warn the witness, seek mutual aid and record
+the unmet need. Nobody gains new powers because time ran out.
+
+Pay for alternative contact, relief shifts and confidential travel in
+the existing rescue and protection budgets before relying on them.
+Test whether a local dispatcher can actually restrict a shared screen
+during an outage. Check arrival times, unsafe disclosures and other calls
+left uncovered. A blanket ban on all implicated teams could cost a life.
+Reconsider the exception if it repeatedly exposes witnesses to retaliation.
+
 **RC08 — Everyday preparedness is paid work.** Director maintains actual risk-
 and travel-sensitive stations, shift/relief competence, maintained protective and
 rescue equipment, usable communications/water/access routes and qualified practice.

@@ -27,17 +27,17 @@ A majority of valid votes chooses the representative or no recognition; no
 turnout quorum rewards abstention. Use a runoff between the leading options
 if a multi-option first ballot has no majority. Rejection leaves members-only
 voice, organizing and a fresh lawful challenge; no sole union permission gate.
-Ordinary repeat recognition/decertification ballots are at least12 months apart,
+Ordinary repeat recognition/decertification ballots are at least 12 months apart,
 except proved coercion/material defects or a real changed unit needing correction.
 Recognition covers the unit with fair representation, minority voice and no
 membership compulsion. A tied runoff certifies no new mandate; existing lawful
 rights/representation continue, with members-only voice and independent correction.
-Registrar normally determines process within30 calendar
+Registrar normally determines process within 30 calendar
 days of a usable request; records/authority disputes retain interim protection,
 reasons and direct courts, not automatic recognition by timeout.
 
 **WL23 — Bargain, do not manufacture agreement.** Recognized employer/worker
-representatives meet within14 calendar days of a usable request, exchange
+representatives meet within 14 calendar days of a usable request, exchange
 necessary protected information and negotiate in good faith on pay, time, safety,
 work rules and consequential change. No duty to accept the other's proposal,
 waive individual floors or preserve every business. Give protected reasons for
@@ -49,6 +49,44 @@ dates, signatories, amendment/exit and accrued-claim survival. Minority/free cho
 and stronger individual rights remain. Ordinary collective peace commitments
 need exact scope; they cannot waive immediate safety refusal or enforce new work
 by force. A different actual mandate can be chosen through lawful procedures.
+
+## A buyer controls the rate but calls everyone a seller
+
+A furniture platform chooses the customers, sets the price and assigns
+repairs to individual makers who depend on it for work. They own tools.
+Some even hold small shares in the platform. They want to negotiate
+payment for waiting when a customer fails to arrive.
+
+**Hear the claim while the work is still available.** Under the
+[status test](01-status-and-agreement.md), the makers can show directions,
+orders and dependence. The Registrar can verify support privately.
+An excluded maker may ask the [ordinary court](06-enforcement-and-wage-protection.md)
+to preserve dispatch records and stop retaliatory loss of assignments
+while status is disputed. Compare available work, past allocations,
+qualifications and the platform's explanation. A genuine drop in
+demand creates no right to a fictitious order.
+
+If the facts establish employment, bring the employer that can change
+the rate to the table under WL22–WL23 once workers win recognition.
+A maker ordered to wait at the address for 30 minutes, unable to take
+another job, has [half an hour of paid time](../10/01-hours-rest-and-disconnection.md)
+even when the customer never arrives. At a hypothetical 12 per hour the
+employer owes six for that wait. If the maker is released immediately
+and genuinely free to leave, there is no such half hour. Pay travel and
+work already owed and honor any existing minimum shift or cancellation
+terms. Workers can seek a stronger cancellation guarantee. A software vendor cannot bind either side
+without authority. A court can enforce a duty to negotiate and collect
+wages due. A new premium still requires agreement or law.
+
+**Change the facts.** Three independent firms set their own prices,
+hire staff and use the site only to list services. They may buy inputs
+together on [limited terms](../11/01-agreements-and-automation.md).
+They cannot agree on minimum bids to customers. Economically dependent
+solo workers keep their separate right under MP05 to bargain over their
+own pay even where employment remains unproved. That protection alone
+creates no compulsory bargaining duty for a customer.
+
+## Who represents the workforce?
 
 **WL24 — Workers choose the form of representation.** At any size,
 workers can elect a council, use an existing independent representative

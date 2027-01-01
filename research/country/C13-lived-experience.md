@@ -16,7 +16,7 @@ numbers remain stable so readers and contributors can refer to them.
 - [24 · The last bus home and a binding local vote](C13/24-the-last-bus.md)
 - [25 · Repairing homes while people live there](C13/25-repairing-occupied-homes.md)
 - [23 · A warm room and care at the same address](C13/23-household-protection-and-usable-receiving.md)
-- [01 · A working household across services and crises](C13/01-household-journey.md)
+- [01 · Four Thursdays with June, a care visit and the last bus](C13/01-household-journey.md)
 - [20 · Exclusion across work, housing and care](C13/20-cross-sector-exclusion-and-remedy.md)
 - [05 · Market exit and unsafe products](C13/05-market-exit-and-product-failure.md)
 

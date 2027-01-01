@@ -18,6 +18,48 @@ next election.” Unaffected prospective provisions may start separately only
 where the approved text expressly makes them severable. No executive decree,
 readiness opinion or mediator may decide to accelerate a protected provision.
 
+## Can a majority create a new office to escape the delay?
+
+**Follow the power.** Apply the delay to any transfer of a protected
+decision, new binding veto or change of voting threshold. Ask who can
+actually block the decision after [related steps](04-cumulative-impairment-of-democratic-control.md)
+including contracts, temporary staffing and software permissions. Renaming
+an office creates no new founding. Waiting cannot legalize an attack on
+meaningful competition.
+
+For a fixed seat protect the current term and selection for the next
+scheduled term, including replacements for the remainder of either term.
+Resignation or reserve service consumes no succession. A veto over the
+whole body must wait at least until the last affected seat reaches its
+next scheduled term. Fix those dates in advance, even for vacant seats.
+If a protected election is still in litigation then, keep the prior
+rules for its entire disposition, including any lawful repeat. Never
+let the new veto govern a challenge to its own validity.
+
+**A commissioner resigns in March.** A qualified reserve serves until
+July. The selector designated by [prior law](../../C03/09/02-selection-and-reserves.md)
+chooses for July. In an inaugural term that may be a different selector
+from the founding panel. Neither side can bring the new rule forward by
+resigning or hold it back by leaving the seat empty.
+
+**A blocked count needs help today.** Keep the [certified result](../../C03/09/03-founding-voting-and-failure.md)
+publishable through any already authorized independent route. A court
+can enforce an existing duty. Neither the supplier nor a court may
+insist on an extra signature as the price of relief. A proposed new
+executor can act only after lawful commencement. Added staff or equipment
+can help now within existing powers if the lawful officers retain control.
+Give challengers the actual terms before transfer.
+
+Suppose one amendment restores accessible registration and gives an
+appointed monitor power to stop certification. The monitor can block
+the very contest being repaired. Exclude that veto from early effect.
+Only an expressly severable, independently approved repair can qualify
+under RR02–RR07. After the call, enforce existing rights under
+[the rules already in force](02-review-electorate-and-time.md).
+A missing or conflicted court cannot authorize the package by silence.
+
+## When can a repair take effect early?
+
 **RR02 — A closed early-effect test.** Earlier effect is possible only after the
 RR05 forum finds all of the following on the actual approved provision:
 
@@ -42,9 +84,10 @@ adopted prospectively without disguising that value choice as existing law.
 
 **RR03 — No institutional replacement hidden in repair.** The exception cannot
 extend current terms, reset term limits, add/remove court seats, alter current
-appointment sources or voting thresholds, install/dismiss reviewers, grant
+appointment sources or voting thresholds, add a veto over certification,
+install or dismiss reviewers, grant
 incumbent immunity, validate unlawful past acts or erase accrued remedies,
-  narrow opposition access, alter seat conversion or district
+narrow opposition access, alter seat conversion or district
 boundaries, or change the amendment/certification procedure approving itself.
 Such provisions take the ordinary delayed route even when packaged with a
 restoration. A sponsor cannot compel an immediate mixed package by making it

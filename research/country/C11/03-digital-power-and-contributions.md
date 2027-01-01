@@ -1,6 +1,62 @@
-# C11. Knowledge, culture and AI as public capability: Digital power and contributions
+# C11. Digital power and contributions
 
-*Part of [C11. Knowledge, culture and AI as public capability](../C11-knowledge-culture-and-ai.md); integrated design 96 research, not enacted law.*
+*Edition 2 proposal · [Knowledge, culture and AI](../C11-knowledge-culture-and-ai.md)*
+
+## Leave a platform without losing the people working on a question
+
+A council can replace its meeting software and still leave one company
+in control. Suppose a map, an audio room and three AI assistants all
+use the same supplier's list of people following a project. A dissenter
+can download the map. Only the supplier can invite people to examine
+a different plan before the council decides.
+
+**For publicly commissioned forums, give people a way to follow the
+question through a channel they choose.** The responsible office keeps
+a short, accessible project notice available outside the supplier's
+control, through its ordinary public counter and a reusable public
+source. Include the current question, decision date, how to participate,
+material changes and where to find qualified competing proposals.
+Anyone can relay the public notice. A community station could read it
+on air. A personal assistant could identify changes to one street.
+
+People can check for updates privately. A person wanting direct alerts
+can choose a safe, revocable contact with the office. Keep only the topic,
+route and permissions needed for that purpose under [privacy law](../C02/07-private-life-and-personal-data.md).
+Use a neutral invitation where disclosing a topic could expose the person.
+Offer a private inquiry instead if even that is unsafe. Expire optional
+contact details at closure unless separately authorized. A subscription
+grants no endorsement, representation or authority to receive legal notice.
+
+**A public copy can still be invisible.** If the sponsor advertises
+its case on the council's audio service, a correction at the counter
+alone misses those listeners. Carry the disputed consequence and a
+route to reply through every commissioned channel used for that case.
+If a supplier refuses or fails, use a separately controlled way to
+reach the affected audience while a reply can still matter. Have
+staff outside the sponsor check an actual attempt to hear and answer
+the notice. Report who may still be missed. When timing or reach
+fails, apply [CM04](../C12/05-civic-media-and-democratic-replacement.md)
+to the affected decision. Private speakers remain free to choose
+what they relay.
+
+A person can stop alerts directly at the counter. Cancel queued
+optional messages and confirm the change with contracted senders.
+If a sender cannot verify the current permission, hold the affected
+optional messages. Keep the person's filed objection, appointments
+and separate [mandates](../C12/02-agent-mandates-and-public-acts.md)
+unless the person changes them through the relevant route. Changing
+a mediator alone authorizes no transfer of subscriber details.
+
+Before buying a new forum, fund the counter, accessible notices and
+corrections in its operating cost. Test whether a resident can learn
+of a [disputed change](../C12/05-civic-media-and-democratic-replacement.md)
+and reply in time after the supplier withdraws. A second brand sharing
+its mailing service can fail the same test. If a staffed meeting and
+existing public notices reach people equally well at lower cost, use them.
+A supplier's private contact list stays private. Existing groups may
+invite members to opt in, and the office must disclose gaps in reach.
+
+## Who controls the shared infrastructure?
 
 The selected [digital-power arrangement](https://github.com/cunzhang-ai/AIcountry/blob/edition-1/research/2026-10-core-institutions/digital-ai-power.md)
 uses publicly governed, replaceable shared infrastructure. The Assembly sets legal

@@ -1,6 +1,6 @@
 # C02. Protection and residence
 
-*Part of [C02](../C02-membership-and-rights.md); integrated design 58 research, not enacted law.*
+*Edition 2 working proposal · [Membership and rights](../C02-membership-and-rights.md)*
 
 The state must not make essential protection conditional on ideological loyalty,
 employment, a digital identity or acceptance of an AI intermediary. Residence and
@@ -9,10 +9,14 @@ At a border or other control point under this country's authority, a person's
 protection claim has an individual, reviewable route before an irreversible return.
 Neither lack of documents nor a contractor's screening result settles the claim.
 Admission and protection do not themselves confer a national vote; actual habitual
-residence can later count under the ordinary franchise rule. Work-residence rules
-need a reviewable change-of-employer path so a sponsor cannot control legal status,
-wages, housing and access to complaint at once. C10 specifies the receiving and
-review duties; C07 specifies the funded service path.
+residence can later count under the ordinary franchise rule. A worker can change employers without the former employer's consent.
+
+**What if a recruiter backdates the end of the job?** The [180 days of
+independent permission](06/05-admission-and-independent-status.md) run
+from the actual end of the job or qualifying relationship. A person can
+challenge the report privately and obtain proof for a new employer.
+Wage claims and [housing protections](../C09/18/06-employment-linked-housing.md)
+continue on their own terms.
 
 The [candidate income scope](../C05/06/01-coverage-needs-and-housing.md)
 separates ordinary factual residence from citizenship, admission and the

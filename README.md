@@ -8,6 +8,8 @@ AIcountry proposes a parliamentary democracy with enforceable rights, elected lo
 
 ## Try a decision
 
+[Ten decisions across twenty chapters](research/DESIGN-STATUS.md#when-two-commitments-collide) range from a minister blocking an election result to a witness who needs rescue from the very team they fear.
+
 [Twenty years on the river](research/country/C13/28-twenty-years-on-the-river.md) follows Mina from school to a future with fewer jobs. Should her town spend a surplus on an evening route, an independent research project and an international partnership, or keep it for future care?
 
 [A stolen phone and rent due today](research/country/C13/27-a-stolen-phone-and-rent-due.md) follows a tenant who needs money before the bank must restore it. Can the clinic give away an appointment when a message goes unanswered?

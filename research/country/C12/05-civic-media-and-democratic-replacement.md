@@ -1,6 +1,72 @@
 # CM01–CM05. Keep democratic choices usable when civic media change
 
-*Design458 · Part of [future collaboration](../C12-future-collaboration.md).*
+*Edition 2 proposal · [Future collaboration](../C12-future-collaboration.md)*
+
+## Can a minority take the work in another direction?
+
+Yes. Participants may develop a rival version of a public proposal
+without the original group's permission, using materials they may
+lawfully reuse. A council commissioning a shared simulation should
+secure rights to reuse its public assumptions, constraints and draft
+alternatives. People keep control of private demonstrations. Recreate a
+disputed condition safely when the original cannot travel.
+
+**Give a material disagreement a way back to the same audience.**
+For a commissioned forum, a concrete example or other support must
+show how the issue could change who receives a service, bears a cost
+or can exercise a right. No expert report is needed. The public receiver
+must put the disputed consequence and a route to the competing
+accounts in the next [project notice](../C11/03-digital-power-and-contributions.md)
+while people can still respond. Send an earlier correction if needed.
+Explain exclusions promptly and flag unresolved facts in the notice.
+People can ask the independent reviewer under CM04 to correct an omission
+directly. A project leader cannot suppress the notice by retaining the
+group account. Group repeated claims by reason. No new hearing slot,
+extra vote or right to message participants privately follows.
+[Limited formal examination](03-finite-attention-and-lawful-closure.md)
+keeps its own selection rules.
+
+### A route that disappears after dark
+
+Imagine a variation on [the housing repairs](../C13/25-repairing-occupied-homes.md).
+The residents' association endorses a route in a shared model. Two members
+walk it at night and find a locked gate. The model records only distance.
+Every planning assistant using that map repeats the same result.
+
+The two members choose another facilitator. At the council counter they
+mark the gate and its hours on a tactile plan and demonstrate the return
+journey. An officer reads back the disputed hours, records the objection
+with its original receipt and offers private correction. The project
+notice asks people using the route after dark to test competing accounts
+without revealing anyone's home or work schedule. The association keeps
+its endorsement. The two members can speak for themselves.
+
+Suppose a thousand assistants repeat the association's map and one
+resident adds a different objection. Even when unlocked, the gate
+needs two hands to open. A summary grouping all gate reports under
+“hours” would erase that claim. Group by what would resolve each
+objection. Repetition adds no independent observation or priority.
+Preserve distinct personal claims and lawful signatures. Let people
+challenge a mistaken grouping by demonstrating the missing distinction
+directly to the reviewer. If the facilitator withdraws, the office
+can still test the latch without replaying a private demonstration.
+
+The works engineer checks both claims at the actual return time. If
+the gate is locked or a resident cannot operate it, arrange an accepted
+accessible route or postpone the affected work where safe. Preserve
+booked rooms and pay already due. A second model cannot promise the
+same rooms to other households. If every returning household
+can open the gate independently and the route meets
+the other requirements, the original plan can proceed. Explain the
+finding to both groups and retain their disagreement about the design.
+
+A single editable plan is easier to keep current. Allowing alternatives
+costs staff time and can confuse people about which plan governs. Mark
+the authorized plan separately and publish only material changes through
+this route. A new color scheme alone belongs in ordinary discussion.
+If a change in color hides the only accessible exit, the duty applies.
+
+## Who can correct the process?
 
 **CM01 — Keep the civic act with its lawful public receiver.** When a
 public decision depends on a mediator, the commissioning body names

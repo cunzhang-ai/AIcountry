@@ -1,6 +1,6 @@
 # AP19–AP23. Make designated service guarantees usable without private advances
 
-13 November 2026 · Integrated design 446 · Candidate ordinary law
+*Edition 2 working proposal · [Reachable administration](../06-reachable-administration-and-finite-decisions.md)*
 
 **AP19 — Make the covered access path part of the public duty.**
 In adopting or materially changing a time-sensitive essential service,
@@ -30,6 +30,53 @@ person's ability to refuse, with independent review of disputed
 suitability. Home or local delivery may remove the failed access
 dependency where lawful and acceptable. Neither an offer awaiting
 acceptance nor an unsolicited referral establishes coverage.
+
+**Check whether the apparent shortage can be avoided.**
+
+When several covered requests compete for the same unassigned capacity,
+the booking officer checks the requests already in hand together before
+refusing one. Give a person with two suitable choices the chance to use
+the one that leaves another person their only workable route. Where the
+service can meet both duties with accepted alternatives inside its powers
+and budget, it must do so. No one has to volunteer a booked place, private
+transport, unpaid time or sensitive information to make the plan work.
+
+Apply this check within the existing response time. Do not wait for
+possible later requests or delay urgent dispatch. Staff can compare
+required features, times and voluntary alternatives without exchanging
+names or diagnoses between households. Keep assisted requests in view
+even if the booking system has yet to enter them. Require equivalent
+access, including return, preparation and support. Confirm each person's
+own arrangement privately. Do not move an existing booking without the
+necessary consent and legal authority.
+
+If a conflict remains, apply only the authorized priority for that
+resource. A total of completed appointments cannot justify denying a
+longer visit, skipping an interpreter or displacing a protected duty.
+See [two simultaneous home visits](../../C07/25/02-paid-capacity-and-accountability.md#two-visits-at-eight)
+for the difference between a scheduling error and a genuine shortage.
+
+**When a request surfaces late.** A request already made at an
+authorized desk counts from [first receipt](01-receipt-proof-and-public-responsibility.md).
+Check evidence of that contact even if the booking screen is blank.
+If an intermediary says the person canceled, check [authority to withdraw](03-paid-operation-media-and-succession.md)
+and resolve any conflict through [safe contact](05-safe-public-contact-and-notice.md).
+An employer who arranged the trip cannot give up the passenger's right
+to assistance on that basis. A missed call proves no refusal.
+
+Suppose two accessible trips are due at nine. A rider who can use either
+van has accepted the only one with a lift. A desk request for the lift
+made earlier reaches dispatch late. Offer the first rider the other van.
+Switch only after confirming consent, equivalent arrival and return,
+and both drivers' acceptance. Release the old assignment as the new one
+takes effect. If the rider cannot be reached, keep the booking, seek
+paid cover for the second rider and give immediate access to
+[independent review](02-finite-decisions-and-reviewable-omission.md).
+
+Check what could have been done when the desk first knew of both needs.
+Record a preventable delay even if every van is busy now. Apply AP22 to
+any unmet duty. A genuinely later request still receives timely help,
+without attributing an earlier omission or undoing a lawful booking.
 
 **AP21 — Give the payer a lawful and usable way to commit funds.**
 Before a new class starts, the elected source owner funds ordinary

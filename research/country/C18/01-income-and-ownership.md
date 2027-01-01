@@ -63,7 +63,7 @@ Repeal needs the same protection in reverse.
 - **A private workshop** keeps the residual gain after contracts and taxes.
   A cheaper chair benefits buyers. Only collected taxes enter the budget.
 - **A cooperative** can give users votes and a share of the surplus under
-  its rules. Members put capital at risk. Nonmembers keep their income and
+  its rules. Investors risk their contributions. Nonmembers keep their income and
   access to public services even if the cooperative turns them down.
 - **A public workshop** makes sense where a shared facility opens a first
   independent route to production. Try buying access from competing shops
@@ -74,14 +74,18 @@ Repeal needs the same protection in reverse.
   ownership stake on disclosed terms. Keep investment decisions separate
   from benefit awards.
 
-**A job for someone outside the club.** Suppose a publicly funded workshop
-has ten safe hours left after essential repairs. A cooperative wants ten
+## Can a newcomer actually take a turn?
+
+Suppose a publicly funded workshop has ten safe hours left after
+essential repairs and earlier bookings. A cooperative wants ten
 for a repeat order. Two newcomers each need two for a viable first run.
-Offer each newcomer two and the cooperative six if it can use them. Honor
-earlier bookings. For equally placed first users, rotate access and draw
-lots for the first turn. Publish actual waiting times. Let applicants
-challenge favoritism through the funding authority and court. If the
-larger job alone can deliver a due repair, put the repair first.
+Count setup and cleanup inside each request. Offer each newcomer two
+and the cooperative six if it can use them. For equally placed first
+users, rotate access and draw lots for the first turn. Publish waiting
+times. If the repeat order requires ten uninterrupted hours, offer the
+six to the next feasible users. Disclose the lost order and any idle
+time. Let applicants challenge favoritism through the funding authority
+and court. If only the larger job can deliver a due repair, put it first.
 
 This choice sacrifices some output to keep entry open. Apply it to
 discretionary capacity purchased for [shared access](../C05/07-production-learning-and-capacity.md).
@@ -89,3 +93,53 @@ Ordinary firms keep their own schedules. Where multiple suppliers offer
 affordable independent access, end the special purchase on its agreed
 terms. Keep the right to organize, bargain and refuse unsafe work even
 if only a few paid shifts remain.
+
+### A booking is useless if the maker has to pay first
+
+Assume each two-hour run costs six units for staff, materials and wear
+after any existing subsidy. The first maker can pay. The second cannot.
+
+**Let a willing customer commission the experiment directly.** A shop
+wants to test the second maker's folding chair. It prepays the operator
+six and separately owes the maker four for independent design work.
+The shop bears all ten even if the completed sample proves unsuitable.
+It gets the sample and findings. The maker keeps the design, can show
+the results to other buyers and owes no production license.
+
+For an assessed supplement count the maker's [usable net earnings](../C05/06/02-resources-and-benefit-formula.md).
+The six buys the shop a service. The maker never owed that bill, so it
+adds neither earnings nor a deductible expense. If the shop instead
+directs the maker's shifts and methods, apply the [employment test](../C05/12/01-status-and-agreement.md).
+Four cannot cap wages due. Once employment is established, pay for
+required preparation and controlled waiting even if the machine fails.
+
+For new shared access contracts allow split payment without extra turns
+or authority over admission. A shop sending employees to make its own
+chairs competes under its own booking history. Check who directs the
+project. Give reasons and an independent challenge before reallocating.
+A maker paying directly needs no sponsor. Confirm funds before work.
+If the operator fails, honor earned pay and provide replacement or
+refund under the [access terms](../C05/07/01-purpose-investment-and-authority.md).
+Return unused fees to the payer and preserve the maker's own remedy.
+
+**When nobody will fund an independent maker**, release unused time
+before the next applicant's deadline. Count the exclusion even if all
+hours sell. Where this recurs, compare buying trials with buying hours.
+Suppose two eligible makers lack funding and the council has twelve
+discretionary units. It can cover two runs at six, using four existing
+hours. The council gives up twelve of other work. Charge no second fee.
+
+What if neither maker can attend without four units of paid care each?
+Assume no existing entitlement covers it. Two free runs reach nobody.
+If the vote allows both uses, spend six on one run and four on care,
+leaving two units unused. Apply the same fair draw and offer the released time to
+others. Show who still cannot enter. If the makers can both attend a
+different session at no extra cost to anyone, use it first. Check that
+relatives are free to decline and no earlier booking is displaced.
+These are voluntary personal trials. Any commissioned work needs its
+own pay, and review and backup need real staff in the original award.
+
+Prefer customer funding again when makers can reach independent buyers
+on usable terms. For repeated production, compare renting with
+[owning the machine together](../C05/09/02-ownership-and-initial-capital.md).
+Neither route requires a person to turn a private hobby into a job.

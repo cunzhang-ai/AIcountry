@@ -14,6 +14,11 @@ exposed area, the [local shift officer](C10/13/02-accessible-dispatch-and-ordina
 sends help while there is still time to leave. An unanswered door alone
 gives no right to enter. See [how a second crew changes a pickup](C10/13/07-accessible-evacuation-and-protected-transport.md#the-last-safe-pickup).
 
+**What if the danger comes from a responder?** A witness can request a
+[private pickup](C10/13/02-accessible-dispatch-and-ordinary-readiness.md#when-a-responder-is-implicated)
+without seeking clearance from the officer they accuse. A closing road
+can change which crew may safely help.
+
 A government can silence a meeting by closing one route after another.
 [Repeated closures](C10/01/02-declaration-expiry-and-ordinary-law.md#when-closures-block-public-dissent)
 now put the burden on officials to bring the combined loss before a judge

@@ -2,14 +2,11 @@
 
 *Edition 2 exercise · [Life in the country](../C13-lived-experience.md) · [Run the annual account](../../settlement/first-country-resource-account/river_scenario.py) · [Check the figures](../../../scripts/check-country-examples.py)*
 
-At fourteen, Mina helps a volunteer group mark the shade along a river
-path. At twenty-four she has a part-time job repairing automated looms.
-Her father needs help to eat before she leaves for work. By thirty-four
-she may have no paid shifts. She still wants the path, a way to make
-things and some evenings of her own.
-
-Should the country use two good years to pay for a five-year project
-while the tax base that supports her father's care is changing?
+At fourteen, Mina maps shade on a river path. At twenty-four she repairs
+automated looms part time. Her father needs help to eat. At thirty-four
+she may have no paid shifts. She still wants a way to make things and
+some evenings of her own. Can two good years buy a five-year project
+while the tax base supporting care changes?
 
 ## Start with the people
 
@@ -67,12 +64,10 @@ three columns show annual balances before the project.
 | 15 | 88,750 | 27,500 | 45,000 | −7.625 | 22.375 | −0.025 |
 | 20 | 85,000 | 30,000 | 40,000 | −26 | 12 | −16 |
 
-Without reform the first recurring gap comes in year 14. With reform but weak collections
-the gap begins in year 15. At year 20 even the higher rate on the weaker base
-leaves 16 uncovered. Closing that year's gap through the same base alone
-would require collecting 32% of 400 at the same cost. That calculation
-confers no taxing power. Show voters who pays and how a further change
-might reduce the base again. [Funding decisions](../C06/59/06-income-shift-and-public-finance.md)
+The first recurring gaps appear in year 14 without reform and year 15 with
+weak collections. In year 20, collecting 32% on 400 would close the latter
+gap at unchanged cost. If the base shrinks again to 375, even 32% leaves
+eight unpaid. [Show voters who pays](../C06/59/06-income-shift-and-public-finance.md).
 
 ## Spend the surplus or keep it?
 
@@ -96,37 +91,45 @@ decides whether to participate. The resident group proposes three uses.
   for [anyone to use](../C20-global-cooperation-and-commons.md). This
   buys no water rights and relies on no foreign payment.
 
-**Select only the route for now.** It restores an independent evening
-option for people who otherwise cannot return. A joint research and sharing offer would cost the same 15 over
-five years as the route. Assume an existing observation site is available
-to both teams without the shortcut. Their work may benefit many more
-people, but no urgent warning depends on it. Here the first usable way
-home takes priority. If the teams could prevent an imminent loss of
-irreplaceable observations, hear that evidence before choosing.
+**Choose the route if the country can sustain care.** Research and sharing
+together cost the same 15 over five years and could help many more people.
+Both teams can use another site. Here the first usable way home takes
+priority. Reconsider if waiting would destroy irreplaceable observations.
 
-Before signature, the fiscal office publishes both tax paths and the
-opposition can put retaining all 30 to the same vote. Require funding
-for the full contract. Keep the whole reserve if care staffing or funding
-is uncertain through year 15.
+The fiscal office publishes all paths. The opposition can propose keeping
+all 30 before signature. Commit the full contract price up front. Defer
+the route if care staff or funding through year 15 are uncertain. Assume
+the Assembly authorizes remaining reserves to cover annual gaps before
+year end. Later positive balances already have other uses.
 
-Keeping all 30 would protect more future payments. Under weaker collections,
-the remaining 15 can cover the first three annual gaps in years 15–17,
-totaling 10.41. It runs short in year 18. Reserving all 30 buys one
-more year. Spending all 30 exposes the first gap in year 15. Here we
-assume all remaining positive margins are committed elsewhere, gaps are paid
-before year end, and the Assembly authorizes this limited reserve use.
+With weaker collections, the remaining 15 covers the first three gaps in
+years 15–17 totaling 10.41. It runs short in year 18. Keeping all 30 buys
+one more year. Spending all 30 leaves a gap in year 15. Without tax reform,
+holding 15 leaves a gap in year 16 and holding 30 defers it to year 17.
 
-If the tax reform fails, holding 15 leaves a gap in year 16 and
-holding 30 defers it to year 17. A year of reprieve has a cost.
-Require the Assembly to reconsider the source in year 14, while
-there is still time to make a change. Apply [the shortfall rules](../C06/04-shortfall-and-continuity.md)
-if lawmakers cannot agree. The figures assume no corrective vote.
+## When must training start?
 
-Open the other two offers only if recurring cover has been secured
-under the adverse case, a new vote covers their full terms and
-the teams can work independently. Otherwise let the questions stay open.
-Pay signed commitments through expiry. A shortfall goes back to the
-Assembly before the first missed obligation. No grant renews itself.
+Change one fact. Local teams expect recruitment to stop at 900 extra
+workers. Year 19 needs 950 workers. Year 20 needs 1,000.
+**Reserve 5 million of the 30 million in year 10 before buying the route.** At 50,000
+per place including pay, tuition and replacement cover, enroll 50 willing trainees
+in year 17 and another 50 in year 18. Each course takes two full years.
+Assume total taxable pay stays fixed during training. Ongoing pay is already
+in the table. Check [who covers the work they leave](../C07/25/02-paid-capacity-and-accountability.md).
+
+If all qualify, accept jobs and stay, annual hours suffice. Start a year
+late and 60,000 hours go missing in each year. Place only 40 from each
+on-time course and the gaps are 12,000 then 24,000 hours. Seek paid relief
+as soon as a gap is likely. Verify the skills, travel and actual visits on each shift.
+
+Buying the route and training leaves a reserve of 10. Weak collections leave
+0.41 unpaid in year 17. Training alone leaves 25 at the start, enough
+to cover gaps through year 18. **Choose training alone** if new receipts
+will start in year 18. Require a credible earlier remedy to keep the route.
+Put the correction to a vote by year 14 or earlier if implementation
+requires it. If no correction passes, use [the shortfall rules](../C06/04-shortfall-and-continuity.md).
+Honor signed terms. Reopen optional offers only with recurring cover under
+stress and a fresh vote. These gap dates assume no corrective vote.
 
 ## Return to Mina
 
@@ -134,15 +137,12 @@ Falling wages alone cannot tell us who qualifies for the ordinary basket.
 Check individual resources and [compare income guarantees](../C18-life-beyond-paid-work.md).
 The table funds only the existing guarantee.
 
-Suppose a paid worker helps Mina's father eat at 18:00.
+Suppose the route opens. On Mina's day off in year 12, a paid worker helps her father eat at 18:00.
 At 18:40 Mina and her father reach the river. The last accessible return
 is at 19:50 and boarding takes ten minutes. A visit delayed by half an
 hour cuts their hour together to thirty minutes. Both services count as delivered.
 Count the lost time too.
 
-At renewal ask who could actually use an evening, whose care was missed
-and what the losing projects would have offered. If an existing path and
-bus already give the same access, keep the money. If no qualified care
-team is available, compare spending on training and cover first. The
-figures test the choices. They establish no demographic forecast, labor
-supply, full pension valuation or measured improvement in anyone's life.
+At renewal check who used the evening and who lost care. If an existing
+path and bus give the same access, keep the money. This exercise cannot
+establish a forecast, labor supply, pension valuation or improvement in life.
