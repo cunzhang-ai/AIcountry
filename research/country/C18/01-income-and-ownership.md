@@ -4,43 +4,46 @@
 
 ## When to change the income guarantee
 
-Test this choice at each annual budget using the [earnings and ownership
-account](../C05/04-automation-income-and-power.md), even when earnings have
-stabilized at a low level. Retain faster responses to sudden losses.
-Bring the universal option to a recorded Assembly vote when independent
-accounts show that most residents would receive the full ordinary amount
-even under a simplified individual assessment, and that this is likely to
-persist through the next budget cycle. Include people who never applied.
-Compare the ordinary basket alone at common prices using the same
-earnings disregard and protected assets. Exclude additional needs from
-this test. A housing top-up worth the whole basket does not establish
-that the person would qualify for the full basket on its own. Use safe
-estimates from existing sources. Give residents and opposition members
-access to challenge omissions. If uncertainty could reverse the majority,
-publish both bounds and keep the current guarantee pending better evidence.
+At each budget use the [earnings and ownership account](../C05/04-automation-income-and-power.md)
+to compare individual assessment, simpler automatic renewal and an
+ordinary payment for everyone. Bring the universal option to a recorded
+Assembly vote on either finding, if likely to persist into the next budget.
 
-Publish how much of the pattern comes from low pay, missing hours,
-ownership or an economic slump. The reason matters for how long it may
-last. Keep urgent support running through any dispute.
+- Most ordinary residents qualify for the full ordinary amount. Compare
+  the basket alone with the same earnings disregard and protected assets.
+  A housing award worth the whole basket cannot establish this.
+- Even with simpler renewal, assessment itself repeatedly leaves people
+  without timely support or forces them to expose sensitive personal
+  relationships. Show how universal payment could prevent the harm.
+  A failed payment network needs repair under either method.
 
-Choose the universal option in that durable case if lawmakers can fund
-the difference without compromising essential services or existing
-claims. The Assembly must separately enact the amount, recurring sources
-and start date. Compare a simpler declaration with automatic renewal on
-the same budget. If it offers comparable freedom and reaches people in
-time for less, keep it. An automation forecast changes no one's rights.
+Count every ordinary resident once, including children, older people,
+new arrivals and people without an address. Estimate missing residents
+and unclaimed awards independently. Hold prices and matching payments
+constant. Publish the range of plausible shares. If plausible shares include both a majority
+and a nonmajority, the first finding remains unresolved. Hear the second finding separately,
+including protected evidence from people deterred from applying. Never
+require public testimony. Keep immediate relief and correction available.
+
+Cabinet must present both findings and [costs](02-a-budget-with-almost-no-wages.md).
+Allow opposition members to put a disputed finding to the Assembly
+with independent estimates before it closes the budget debate. A slower
+study cannot postpone the vote when either test is already met.
+
+Prefer universal payment if the extra independence over simpler renewal
+justifies the cost. Otherwise retain assessment. Record reasons and keep
+awards until separate law sets amounts and dates and funds transition,
+recurring costs and continuing claims.
 
 ## What each person receives
 
 Use the [ordinary basket](../C05/06/01-coverage-needs-and-housing.md)
 for each age and place. Pay it monthly in advance, free of income tax
-and ordinary means tests. Credit matching goods once, only on actual suitable receipt by that
-person for the same period. Preserve the protected cash minimum and
-a practical cash alternative when a person declines the goods.
-Children have their own claims. Keep immediate protection for visitors
-in need. An ordinary resident may decline a job, study, care for someone,
-sell a design or simply rest. No service hours, public profile or
-proof of creativity are due in exchange.
+and ordinary means tests. Credit matching goods once, only when suitable
+goods reach that person in the same period. Preserve the protected cash
+minimum and a practical cash alternative. Children have their own claims.
+Visitors retain urgent protection. A resident may decline work, study,
+care for someone or rest. Nobody owes service hours or public proof.
 
 Apply the [continuity rule](../C05/09/01-personal-foundation-and-continuity.md).
 For a younger resident owed six under the existing assessment, a base

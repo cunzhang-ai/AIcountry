@@ -10,9 +10,10 @@ a customer fails to pay. A public investment needs its own mandate,
 funding and limit on losses.
 
 Use [services and individually assessed protection](15-service-first-personal-security.md)
-today. If most residents persistently qualify for the full ordinary
-basket, [compare a payment for everyone](../C18/01-income-and-ownership.md)
-under the separate funding and choice conditions there. Keep existing
+today. [Compare a payment for everyone](../C18/01-income-and-ownership.md)
+when most residents keep qualifying for the full ordinary basket or
+when simpler renewal still leaves persistent failures that universal
+payment could prevent. Keep existing
 claims until people receive their replacements. No income guarantee
 depends on an investment succeeding.
 

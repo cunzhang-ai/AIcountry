@@ -47,6 +47,34 @@ valid claims exceed physical capacity, apply the relevant
 the harm. When lawful improvements compete for the remaining budget,
 the choice belongs to the [public and its representatives](../C14/03/03-local-project-ballot.md).
 
+## What may the next majority undo?
+
+People need time to benefit from a public decision and a real chance
+to replace it. Start by asking what, exactly, was promised.
+
+- **A right belongs to the person.** A passenger can demand a due
+  journey without collecting signatures. If a temporary route becomes
+  the only way to deliver that journey, secure another way home before
+  ending it. The operator has no right to the next contract.
+- **A hearing belongs to affected people.** A [qualifying petition](../C03/14/03-agenda-urgency-and-continuity.md)
+  can bring an alternative before the council. Children and neighbors
+  across the boundary can join. Councillors must explain their choice.
+  Only the council can commit local money to the proposed ballot.
+- **A project vote binds a particular choice for a stated period.**
+  If voters reject a [night bus](../C14/03/03-local-project-ballot.md),
+  the mayor cannot relabel it a shuttle. A newly elected council can
+  still hear a proposal for a different route. It can decide what runs
+  after the period ends without holding another referendum.
+- **The power to choose outlasts the decision.** National electors can
+  require a [recorded Assembly decision](../C03/16-public-national-initiatives.md)
+  on ordinary legislation. Abolishing [effective local self-government](../C04/01/04-protected-local-competence.md)
+  would require the protected constitutional process.
+
+A council should offer a binding vote only on an improvement it would
+actually deliver if voters chose it. Putting a project with an impossible
+deadline on the ballot can shut out both today's proposal and tomorrow's
+alternative.
+
 ## Can the building vote to stop a meeting?
 
 Imagine a tenant hosting a lawful opposition group at home. Most

@@ -16,15 +16,11 @@ and net outward migration is 500. The population aged 65 and over grows by 500
 a year. Departures and automation reduce paid employment by 1,000 a year.
 These groups overlap. Neither age nor employment measures the need for care.
 
-Suppose a survey finds 100 additional people needing
-regular visits each year. At 600 paid hours per person each year, that
-adds 60,000 hours to the annual requirement at every step. By year 20,
-1.2 million extra hours require 1,000 additional qualified workers at
-1,200 available hours each. They are part of the remaining 40,000 workers.
-If only 900 can be retained, **120,000 hours remain uncovered** even
-under a balanced budget. Publish the missed visits, seek funded cover
-and keep [individual relief](../C07/01-effective-access.md) available.
-Mina can refuse unpaid care. An hour saved in a factory cannot fill a care shift by itself.
+Suppose 100 more people each year need 600 paid hours each. In year 20
+this takes 1.2 million extra hours, or 1,000 qualified workers at 1,200
+hours each, included in the remaining 40,000. With only 900, **120,000
+hours remain uncovered**. Report missed help, seek funded cover and keep
+[individual relief](../C07/01-effective-access.md) available. Mina can refuse unpaid care.
 
 ## Follow the same money
 
@@ -71,12 +67,10 @@ eight unpaid. [Show voters who pays](../C06/59/06-income-shift-and-public-financ
 
 ## Spend the surplus or keep it?
 
-Assume balances before year 9 are already committed. After all bills and
-protected reserves, the legislature can set aside 18 in year 9 and 12 in
-year 10. Assume no interest, and that the money clears before contracts
-start. The full package costs six a year from years 11 through 15 under three separable contracts, including
-exit and restoration. The Assembly votes national funds and the council
-decides whether to participate. The resident group proposes three uses.
+The Assembly can set aside 18 in year 9 and 12 in year 10. Assume cleared
+cash, no interest and other surpluses committed. Prices below are annual
+for years 11–15, including exit and restoration. The Assembly votes funds.
+For a multi-year offer the council votes directly under [ordinary rules](../C14/03/03-local-project-ballot.md).
 
 - **Three for the route.** Lease a [step-free passage](../C19-cities-and-settlements.md)
   and pay for evening access, upkeep and a return ride. Mina and her
@@ -91,21 +85,16 @@ decides whether to participate. The resident group proposes three uses.
   for [anyone to use](../C20-global-cooperation-and-commons.md). This
   buys no water rights and relies on no foreign payment.
 
-**Choose the route if the country can sustain care.** Research and sharing
-together cost the same 15 over five years and could help many more people.
-Both teams can use another site. Here the first usable way home takes
-priority. Reconsider if waiting would destroy irreplaceable observations.
+**Prefer the first usable route home** if care is secure. Research and
+sharing together cost the same 15 over five years. Both teams can use
+another site. Reconsider if waiting destroys irreplaceable observations.
 
-The fiscal office publishes all paths. The opposition can propose keeping
-all 30 before signature. Commit the full contract price up front. Defer
-the route if care staff or funding through year 15 are uncertain. Assume
-the Assembly authorizes remaining reserves to cover annual gaps before
-year end. Later positive balances already have other uses.
-
-With weaker collections, the remaining 15 covers the first three gaps in
-years 15–17 totaling 10.41. It runs short in year 18. Keeping all 30 buys
-one more year. Spending all 30 leaves a gap in year 15. Without tax reform,
-holding 15 leaves a gap in year 16 and holding 30 defers it to year 17.
+Before signature let the opposition propose retaining all 30. Reserve each
+full contract. Use the rest for annual gaps with Assembly approval. Under
+weak collections the first three gaps total 10.41 through year 17. With
+no training and no further correction, keeping 15 covers them until year 18.
+Keeping 30 buys one more year. Keeping zero leaves a gap in year 15.
+Without reform, 15 runs short in year 16 and 30 in year 17.
 
 ## When must training start?
 
@@ -122,14 +111,27 @@ late and 60,000 hours go missing in each year. Place only 40 from each
 on-time course and the gaps are 12,000 then 24,000 hours. Seek paid relief
 as soon as a gap is likely. Verify the skills, travel and actual visits on each shift.
 
-Buying the route and training leaves a reserve of 10. Weak collections leave
-0.41 unpaid in year 17. Training alone leaves 25 at the start, enough
-to cover gaps through year 18. **Choose training alone** if new receipts
-will start in year 18. Require a credible earlier remedy to keep the route.
-Put the correction to a vote by year 14 or earlier if implementation
-requires it. If no correction passes, use [the shortfall rules](../C06/04-shortfall-and-continuity.md).
-Honor signed terms. Reopen optional offers only with recurring cover under
-stress and a fresh vote. These gap dates assume no corrective vote.
+## Is losing the whole route necessary?
+
+Before signing, assume the Assembly has voted a rise from 28% to 32% in
+year 18 at unchanged cost. With four fifths collectible, annual
+balances from then through year 20 are 4.66, 2.255 and zero. None can pay
+a bill due in year 17. After training and the five-year route only 10 is
+free. That leaves 0.41 of the 10.41 due through year 17 unpaid.
+
+Ask for a shorter offer before rejecting the route. Suppose the operator
+quotes 13 for years 11–14, including one extra for early closure. The
+same hours and return ride are guaranteed through the final evening.
+**Choose four years if the correction holds.** The reserve of 12 covers
+10.41 with 1.59 left. Residents lose the fifth year. If no shorter bid
+works, keep the 25 after training. No renewal is automatic.
+
+If only three quarters remain collectible at the higher rate, the next
+three deficits total 16.125. Even training alone falls 1.535 short by
+year 20. If that risk is credible, defer the route and seek a funded
+correction before commitment. Compare [other revenue and spending choices](../C06/62/10-recurring-revenue-and-budget-choices.md).
+Honor signed contracts and apply [shortfall rules](../C06/04-shortfall-and-continuity.md)
+before any missed payment. Test actual payment dates as well as annual totals.
 
 ## Return to Mina
 

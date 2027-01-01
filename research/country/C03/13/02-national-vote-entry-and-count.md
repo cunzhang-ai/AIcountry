@@ -36,8 +36,8 @@ if that barrier proves decisive.
 
 Each list names between one and twice the number of seats in consenting
 candidates. Each person may appear on only one list. Disclose nomination,
-order and succession rules. Give every list access to a neutral preliminary
-directory. Require no existing seat, deposit, party registration or
+order and succession rules. Make every verified filing [easy to find and endorse](../10/01-persons-lists-and-independent-entry.md)
+before qualification. Require no existing seat, deposit, party registration or
 ideological test. Apply [open nominations](../23-contestable-list-nominations.md)
 to collective lists.
 

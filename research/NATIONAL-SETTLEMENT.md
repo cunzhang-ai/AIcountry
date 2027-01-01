@@ -11,8 +11,9 @@ connecting bus departs. The accessible transfer takes six. A planner calls
 it a connection. The worker is stranded.
 
 If the journey is guaranteed, the transport authority owes a way home now.
-If residents want a new night route, they can ask their council to commit
-a budget and put it to a binding vote. An assistant can compare routes.
+For an extra night route, residents can seek a binding vote on up to
+one year of service. The council must first approve the question and
+the money. An assistant can compare routes.
 The passenger can challenge the map. Neither the software nor the mayor
 gets to invent a spare driver. [Follow the decision, the vote and the money](country/C13/24-the-last-bus.md).
 
@@ -35,6 +36,13 @@ We choose guaranteed services with individual income protection, room for
 different providers and a public duty to correct failure. Assessing need
 can itself shut people out. That risk is a reason to [stop repeated proof](country/C04/06/01-receipt-proof-and-public-responsibility.md)
 and to keep a simpler cash alternative open.
+
+**Would you take an extra shift if you came home poorer?** In a
+[worked pay example](country/C06/53/01-foundation-tax-and-work.md#where-the-extra-100-goes),
+an extra 100 leaves 36 after contributions, tax and reduced support.
+Two local programmes could each take another 20 in fees. Together
+they turn a raise into a loss. Changing how the two charges rise lets
+the worker keep 12. The public budget must cover the difference.
 
 ## When people need more than another provider
 
@@ -70,14 +78,15 @@ lending equipment or funding an independent experiment. Leave room to
 decline all three.
 
 In [twenty years on the river](country/C13/28-twenty-years-on-the-river.md),
-fewer workers support more care visits. The proposed country protects
-those visits first. If the town can staff them, it buys evening access
-and retains a reserve. If recruitment stalls and new revenue comes too
-late, it pays for training and defers the route. Sharing river findings abroad
-is worth considering even without a foreign contribution. Voters
-can also [change how income is guaranteed](country/C18-life-beyond-paid-work.md)
-if the cost of assessment outweighs its savings and the alternative
-can be funded through a downturn.
+fewer workers support more care visits. After reserving the training
+budget, a town can still buy four years of evening access if the
+new revenue holds. With weaker receipts it must defer even that.
+Safe river warnings remain worth sharing with neighbors who cannot pay.
+
+A [payment for everyone](country/C18-life-beyond-paid-work.md) deserves
+a vote when most residents repeatedly qualify for the whole amount or
+when repeated checks themselves keep excluding people despite simpler
+renewal. Ask what would actually change for people missed by both plans.
 
 ## What starts first
 

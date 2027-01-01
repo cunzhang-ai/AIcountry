@@ -101,6 +101,28 @@ amount for preparation and standby, the extra half needs new funding.
 Keep the public feed open and tell Delta which settlement remains
 unreached. A posted guide cannot restore the missing warning.
 
+## If the partner wants command
+
+During the season Highbank asks our paid relay staff to take orders
+from its joint military command for a specific foreign campaign.
+It calls this a schedule change. Assume no immediate defense grounds
+and no mission vote. **Decline.** Our minister keeps staff on the
+agreed civilian warning, verifies receipt in Delta and gives the
+Assembly the original request. Neither a joint majority nor a
+[security agreement](../C10/15/01-mandate-disclosure-and-vote.md#security-agreements)
+can authorize the assignment. If Highbank cuts the readings in response,
+pursue the agreement's remedies and warn Delta immediately of lost
+coverage. The next section shows why money alone cannot restore it.
+
+Changing the payee leaves the answer intact. Suppose an intermediary
+offers to pay for a replacement civilian shift on condition that our
+government releases the original team to that campaign. Decline even
+if the warning would arrive on time. The offer still commits our staff.
+
+**Change the request.** Highbank asks for its joint command to receive
+the same public alert as everyone else. Share it. No new assignment,
+exclusive control or diversion of a paid shift is involved.
+
 ## If Highbank leaves
 
 Return to the case where the local broadcaster stays. Highbank

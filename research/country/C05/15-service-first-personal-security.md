@@ -9,10 +9,13 @@ allowance. Remove the presumption that this architecture must eventually be
 replaced by full universal ordinary cash. A rights-preserving U+C2 package
 remains a substantive rival, open to future democratic selection.
 
-[Life beyond paid work](../C18-life-beyond-paid-work.md) identifies a specific reason
-to reconsider the ordinary payment if most residents persistently qualify
-for the full basket. It requires a separate funded decision and preserves
-the guarantee through any change. The worked example retains assessment.
+[Life beyond paid work](../C18/01-income-and-ownership.md) calls for
+a recorded Assembly vote if most residents persistently qualify for
+the full ordinary basket. The same vote is due if simpler renewal
+still leaves recurring gaps or intrusive demands that universal
+payment could prevent. Either route requires a separate funded
+decision and preserves existing claims. The [twelve-adult example](../C18/02-a-budget-with-almost-no-wages.md)
+retains assessment.
 
 This revises design 88/131/135's preferred *destination*, not people's rights,
 the existing tax/benefit formula, pension qualifications or any actual law.

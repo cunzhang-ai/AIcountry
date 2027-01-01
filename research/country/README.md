@@ -33,6 +33,10 @@ design gaps.
 
 ## When several chapters apply
 
+[Where a rule can defeat its purpose](../DESIGN-STATUS.md#where-a-rule-can-defeat-its-purpose)
+connects elections, work, education and other choices to the people the
+rules can inadvertently exclude.
+
 [Ten decisions across all twenty chapters](../DESIGN-STATUS.md#when-two-commitments-collide)
 show what happens when one choice constrains another. Try changing one
 fact, such as the last time a crew can leave or whether a family can

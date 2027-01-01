@@ -23,7 +23,7 @@ shift and travel costs and voluntary accounts of missed help. If a simpler
 standing assignment serves both just as safely, prefer it. A calculation
 alone establishes neither staffing nor acceptance.
 
-Before extending a five-year programme, [vary age, employment and tax receipts together](../country/C13/28-twenty-years-on-the-river.md).
+Compare a shorter funded offer with deferral. Before extending a five-year programme, [vary age, employment and tax receipts together](../country/C13/28-twenty-years-on-the-river.md).
 Check whether an additional care shift is qualified, paid and available
 at the required hour. Compare the use of the same funds for access,
 discovery, shared knowledge or future obligations.

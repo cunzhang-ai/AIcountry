@@ -97,6 +97,25 @@ work changes. Others may carry out separable work on their own. Material
 changes return to each competent public authority. No common power to
 tax, command crews or deploy force follows.
 
+Keep civilian work usable when partners disagree over a military
+request. For a new shared service, agree who can decline extra tasks
+and test whether the public can still receive its service after that
+refusal. Where one operator could divert the whole service, secure
+independent control or limit the offer to what can be protected.
+[Assigning resources to a campaign](../C10/03-defense-intelligence-and-war.md#when-an-ally-asks-for-help)
+requires separate authority even through another funder. Check the
+agreement, instructions and actual allocation. No inference from
+nationality, occupation or the identity of a reader can justify
+withholding a public warning or requiring registration.
+
+A partner may ask its own military rescue service to deliver the same
+civilian alert to isolated communities. That alone leaves the warning
+within the civilian agreement. Check the mandate, local permission,
+receiving arrangements and any extra cost as for any other public
+receiver. Share only authorized information. Preserve civilian access
+and independent delivery wherever possible. Any new material transfer
+of authority requires [fresh approval](../C10/15/01-mandate-disclosure-and-vote.md).
+
 Keep a civilian contact on each side. Exchange original observations
 safely, seek an agreed independent check, then offer mediation and use
 any applicable settlement procedure. Either side can reject a proposed

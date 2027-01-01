@@ -63,3 +63,33 @@ safeguard.
 Silence, a procedural vote, absent staff or an unavailable sitting
 does not authorize the commitment. Prior lawful routine and protective
 activity continues within its own scope.
+
+## Security agreements
+
+Before opening negotiations, rule out automatic participation in an
+ally's campaign. Offer consultation and defined assistance. Require
+terms that let our public authorities decline a mission or end our
+part in it without leaving the entire agreement. Reject a penalty
+for exercising that choice. Pay for work already accepted, safe
+withdrawal, repair and other surviving obligations.
+
+Before approval or material renewal, ask the partner to confirm the
+effect of a refusal. Test whether a successor can actually stop our
+contribution, retain independent evidence and keep essential civilian
+services running. Include contractors and shared facilities. If a
+partner holds the only means of stopping our work, negotiate a
+narrower offer or decline. No vote on an agreement can substitute
+for [a mission vote](../03-defense-intelligence-and-war.md#when-an-ally-asks-for-help).
+
+If joining a mission would also change a material agreement, require
+both decisions before that change binds. The mission's seven-day limit
+does not waive TR04's 30-day interval or supply its two-thirds vote for
+shortening review. If the time runs out, decline or stop the unauthorized
+work. Keep the original civilian agreement where lawful. A
+[caretaker](../../C03/06-government-formation-and-caretaker.md)
+cannot bind a material treaty through provisional application, a public
+contract or an option left to renew automatically.
+
+This choice may cost reciprocal guarantees. Tell the Assembly whose
+protection would be weaker and what the alternatives would cost.
+Credit only assistance partners have actually committed to provide.

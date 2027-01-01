@@ -7,20 +7,20 @@ week. Ten of twelve residents own no machines. The owners can wait for
 better prices. What can the other ten live on? Who gets to make a chair
 of their own design?
 
-**If most people persistently qualify for the full ordinary basket,
-prefer paying it to every ordinary resident alongside guaranteed services
-when the change is sustainably funded and a simpler assessment cannot
-give people the same independence.** Keep extra help for needs such as rent and disability. Pay the
-ordinary amount without asking how a person spends the day. Leave firms,
-cooperatives and public workshops free to try different ways of producing
-things. Give people a practical chance to use productive tools themselves.
+**Keep the individual guarantee today.** A person can refuse a job or
+a request to volunteer without losing ordinary support. People with
+different housing and care needs can still claim additional help.
 
-This is a choice for a possible future. In the [current proposal](C05/15-service-first-personal-security.md)
-people already have a claim independent of employment. The amount depends
-on what they can use. When most people would qualify for the whole ordinary
-amount anyway, we would pay a premium to let them live without repeatedly
-accounting for small gifts, savings or occasional sales. That premium goes
-partly to people who already own plenty. Voters deserve to see its price.
+Put a payment for everyone to a recorded Assembly vote if most residents
+persistently qualify in full. Also hold that vote if simpler assessment
+still causes lasting interruptions or intrusive disclosure that universal
+payment could prevent. Compare people who never got through the door.
+Keep existing awards until law funds the transition and continuing costs.
+
+In [two small economies](C18/02-a-budget-with-almost-no-wages.md#why-a-majority-cannot-decide-the-economics),
+extending the ordinary payment costs 0.51 a month in one and 196 in
+the other. Look at the size of the existing payments. A person already
+receiving 3.99 of four needs just 0.01 more.
 
 | Question | Decision |
 |---|---|

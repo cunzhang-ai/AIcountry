@@ -6,6 +6,21 @@ The proposal selects a parliamentary democracy, local self-government,
 individual freedom, reliable services and a mixed economy. The public
 would have to authorize each institution. Publication gives nobody power.
 
+## Where a rule can defeat its purpose
+
+| Question | What the country would do | Limit or cost |
+|---|---|---|
+| [Can voters find a newcomer](country/C02/03-political-membership.md#can-someone-stand-without-a-party) before endorsements close? | Open the [directory](country/C03/10/01-persons-lists-and-independent-entry.md) during collection. Accept a private, timely choice while verification is pending. | Late processing cannot erase timely support. A new choice after close is too late. |
+| [Can one vote bind the next council](country/C01/01-design-premises.md#what-may-the-next-majority-undo)? | Honor the [fixed term](country/C14/03/03-local-project-ballot.md), including a rejection. | Neither delay nor relabeling changes it. Required journeys continue after expiry. |
+| [Who follows up on a judgment](country/C04/06/03-paid-operation-media-and-succession.md)? | A missed report or disputed delivery goes back to [the court in the same case](country/C08/30/01-order-and-shared-failure.md). | Check actual receipt before a substitute pays. Protect the unpaid remainder. |
+| [Can two fees swallow a raise](country/C05/06/09-coordinated-benefit-withdrawal.md#two-fees-can-absorb-more-than-one-raise)? | Coordinate the published prices. Keep the same price for someone taking just one class. | The [funding vote](country/C06/53/01-foundation-tax-and-work.md#where-the-extra-100-goes) must cover a return to lower pay too. |
+| [Can a town steer pupils into its main industry](country/C15/01-family-movement-and-belonging.md)? | Give pupils a real [choice of available electives](country/C07/21/02-learning-freedom-and-learner-power.md). | Fund shared access. Recognize equivalent work without pretending a missing practical was completed. |
+| [Can a tenant take paid orders](country/C09/17/01-elected-plans-and-permission.md#can-a-resident-earn-money-at-home)? | Treat ordinary home activity alike whether paid or unpaid. | Check the lease separately. Stop a [blocked doorway](country/C19/01-an-hour-after-school.md#the-tailor-and-the-loading-bay) at its source. |
+| [Can an ally direct public staff](country/C20/02-one-river-three-countries.md#if-the-partner-wants-command)? | Continue civilian warnings. Require a [separate mandate](country/C10/03-defense-intelligence-and-war.md) for campaign support outside immediate defense. | Even reimbursement through an intermediary can commit staff. Refusal risks losing cooperation. |
+| [Must everyone use one system](country/C12/02-agent-mandates-and-public-acts.md#agree-on-a-handover-without-translating-a-whole-practice)? | Agree only on the handover. Retain local control when an assistant misunderstands or loses authority. | [Live interpretation](country/C11/04-shared-places-and-association.md#when-a-live-interpreter-also-records) needs an accessible alternative if it records without permission. |
+| [Can a perfect booking record hide exclusion](country/C17/01-choosing-questions.md#when-an-experiment-changes-who-can-be-counted)? | Test [the same trips](country/C13/24-the-last-bus.md#what-the-booking-log-missed) before changing services. | Late shifts can miss the booking cutoff. A reliable walk-up service can win. |
+| [Must people earn public access by volunteering](country/C16/01-time-and-chosen-relationships.md#can-the-town-ask-people-to-earn-a-place-in-public-life)? | Preserve access and income. Include people deterred by demands for unpaid work. | Pay for staffing or scale back optional sessions. [Changing cash payments](country/C18/02-a-budget-with-almost-no-wages.md) cannot fill a missing shift. |
+
 ## When two commitments collide
 
 The examples below pair all twenty chapters. Each row gives a choice and
@@ -25,11 +40,11 @@ illustrate the decisions and supply no authority to spend or compel.
 | [C13 · Four Thursdays with June](country/C13/01-household-journey.md) · [C16 · Time of one's own](country/C16/01-time-and-chosen-relationships.md) | Spend an extra hour of paid travel so June can reach rehearsal without asking her daughter to drive. | If rehearsal and the last return both move later, June can use the wider window and a neighbor can use the hour. |
 | [C17 · A private notebook](country/C17/02-replication-and-correction.md) · [C20 · A warning across borders](country/C20/02-one-river-three-countries.md) | Buy the limited access needed to check a finding. Fund the handover and check whether the warning still arrives in time. | If access ends, narrow the claim or close the study. If the broadcaster leaves, verify permission, equipment, funds and receipt through a substitute before claiming coverage. |
 
-[One twenty-year budget](country/C13/28-twenty-years-on-the-river.md#when-must-training-start)
-combines several choices. Reserve five million for two training cohorts if
-recruitment stalls. Under weak collections, buying the route as well leaves
-410,000 unpaid in year 17. Defer the route if new receipts arrive only in
-year 18. Recheck staffing when trainees actually take up work.
+[One twenty-year budget](country/C13/28-twenty-years-on-the-river.md#is-losing-the-whole-route-necessary)
+tests a choice between shortening and canceling a project. With training
+reserved, a five-year route leaves 410,000 unpaid before new receipts.
+A four-year bid leaves 1.59 million. At a smaller taxable base even
+training alone needs another 1.535 million by year 20.
 
 ## Six choices over a generation
 
@@ -42,7 +57,7 @@ tests which offers can run together. Local example budgets are separate.
 | [Population and generations](country/C15-population-and-generations.md) | Share the cost of keeping essential capacity available when replacement would come too late. Let people move freely within their rights. | Stop the extra allocation if an accessible successor can cover the same needs in time. |
 | [Everyday life](country/C16-human-development-and-everyday-life.md) | Protect overlapping free time and let people borrow materials for self-directed activity. | A later taught workshop can serve more beginners when instruction is the obstacle. |
 | [Science](country/C17-science-and-discovery.md) | Protect investigator choice and independent replication in national discovery budgets. Allow an outside check on a serious minority case. | The extra review can favor insiders or lose a season. Compare a single independent panel. |
-| [Income beyond paid work](country/C18-life-beyond-paid-work.md) | Keep individual guarantees today. Put a universal ordinary base to a vote if full eligibility becomes the lasting majority condition. Require funded transition, reliable recurring cover and an advantage over simpler assessment. | Better-off owners also receive cash. In the [twelve-adult example](country/C18/02-a-budget-with-almost-no-wages.md) keep assessment because two reserve units cannot cover a lasting gap. |
+| [Income beyond paid work](country/C18-life-beyond-paid-work.md) | Keep individual guarantees today. Vote on universal payment if most residents persistently qualify in full or if [assessment keeps causing avoidable harm](country/C18/01-income-and-ownership.md) despite simpler renewal. Require funded transition, reliable recurring cover and an advantage over simpler assessment. | Better-off owners also receive cash. In the [twelve-adult example](country/C18/02-a-budget-with-almost-no-wages.md) keep assessment because two reserve units cannot cover a lasting gap. |
 | [Cities and villages](country/C19-cities-and-settlements.md) | Prefer a usable route and time at the destination. Move activities between villages where late transport fails. | Protect sleep, deliveries and staff time. A dependable return bus can make a common meeting place preferable. |
 | [Global cooperation](country/C20-global-cooperation-and-commons.md) | Share safe warnings openly, fund work in agreed stages and let affected people abroad challenge domestic decisions. | Reject a diversion that consumes protected water. A partner leaving can end the early warning even if domestic funding continues. |
 
@@ -55,7 +70,7 @@ tests which offers can run together. Local example budgets are separate.
 | An agency demands the same facts again. | The [office must justify reopening proof](country/C04/06/01-receipt-proof-and-public-responsibility.md). Continue ongoing care through routine review. | People may hesitate to report a change. Retain private offers of reassessment and check missed needs. |
 | Technology saves work. | Negotiate pay, time off or increased output under [binding protections](country/C05/10-work-rest-and-paid-capability.md). Workers choose representation. | Weak bargaining may leave the least powerful workers behind. Compare actual pay and control over time with a universal shorter week. |
 | There is a structural funding gap. | After genuine reallocations, propose a [higher marginal rate on upper incomes](country/C06/01-revenue-and-budget.md) before fees for essential access. | Revenue can fall with realized gains. Test net receipts, costs and household effects before relying on the source. |
-| A council wants to improve a service. | Allow a [binding project vote](country/C14/03/03-local-project-ballot.md) within a preapproved local budget. Keep rights outside the vote. | The council can filter proposals and participation costs real money. Compare the ordinary council route. |
+| A council wants to improve a service. | Allow a [binding project vote](country/C14/03/03-local-project-ballot.md) for one reversible improvement lasting up to a year. A petition earns a hearing. Require council approval and funding before the vote. | The council can filter proposals and participation costs real money. Compare the ordinary council route. |
 | A person faces danger at home. | Provide immediate voluntary help. Reserve [home exclusion](country/C08/10-interpersonal-violence-protection-and-fair-process.md) to a judge with a short hearing deadline. | A court unavailable overnight can leave people unsafe. Test real duty coverage, defense and safe return. |
 | A household wants to create a second home. | Allow a [limited internal conversion](country/C09/17/01-elected-plans-and-permission.md) while retaining safety, capacity and tenure protections. | Losing a family-sized home may worsen access. Count rents, forced moves and who actually moves in. |
 | Officials close successive protest sites. | The [combined restriction](country/C10/01/02-declaration-expiry-and-ordinary-law.md) goes to court immediately. Keep rescue and safe assembly access running. | Overloaded courts can miss the political deadline. Test a second closure with the main channel unavailable. |

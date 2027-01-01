@@ -47,12 +47,32 @@ Choose the kits here. Offer two for advance requests at the desk or
 remotely and two on arrival. Keep each for the evening on site.
 Four weekly sessions permit up to sixteen loans, each of which people
 may share. Four full classes could offer 32 places, a substantial
-advantage for people who want instruction. The extra desk hour each
-week covers issuing, checking and putting away four kits. Pay the
-actual cost of loss from the reserve and return unused money to the
-budget. If a kit breaks beyond that
-limit, report the reduced supply. Nobody has to make a deposit or
-surrender an identity document.
+advantage for people who want instruction. Assume the extra desk hour
+extends a paid shift. The regular team can issue kits during opening
+and the extra hour covers stock checks and cleaning. Nobody must wait
+unpaid between loans and returns. If the desk needs continuous extra
+cover, reprice the full shift. Pay repairs from the reserve and return
+unused money to the budget. If a kit breaks beyond that limit, report the reduced supply.
+Nobody has to make a deposit or surrender an identity document.
+
+**What if the paid desk worker needs cover?** Suppose another qualified
+worker can cover all four hours for 45 per hour, including evening travel,
+and the original hire can no longer take the job. Before signing either
+contract, the cost rises by 60 to 540. Keep the loss reserve intact.
+Three kits still cost 495. Two cost 450 and leave 30. Offer up to
+eight loans, one advance and one on arrival each week. This works
+only if a qualified colleague can still do setup for 60 in total.
+If all six hours cost 45 each, even two kits cost 480. The workshop
+alternative also needs a confirmed desk team at its quoted price.
+
+If the original worker is already owed 120, the two-kit plan with
+separate setup now costs 570. Suppose nothing else is committed.
+Three weeks with one kit cost 120 owed, 45 for equipment, 60 for
+setup, 135 for cover, 40 for supplies and 80 for loss. That uses all
+480 for three loans. If this would exclude most people, settle the
+120 and return the unspent 360 to the council for a fresh choice.
+[Volunteer priority](01-time-and-chosen-relationships.md) cannot
+repair a staffing shortfall.
 
 ## Keep the invitation open
 

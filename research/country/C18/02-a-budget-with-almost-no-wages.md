@@ -99,3 +99,47 @@ of a machine and a simpler payment process delivers equal security,
 choose the sessions. Ask people without earnings or ownership directly.
 A balanced account cannot tell us how much privacy or independence
 they gained.
+
+## Why a majority cannot decide the economics
+
+Compare two hypothetical towns of 100 working-age adults. Use a monthly
+ordinary basket of four, no goods in kind, no extra needs or other
+resources and the [individual formula](../C05/06/02-resources-and-benefit-formula.md).
+The first 0.80 of net earnings is disregarded. Each further unit
+reduces the top-up by half a unit until it reaches zero.
+
+- In East, 49 people have no earnings. The other 51 each earn 0.82
+  and receive 3.99. Current awards total 399.49. A universal 400
+  costs another **0.51** per month.
+- In West, 51 people have no earnings. The other 49 each earn ten,
+  enough to receive nothing. Awards total 204. Paying everyone costs
+  another **196** per month.
+
+Treat each town as a miniature country. Apply the tests nationally.
+With stable figures West warrants a vote by headcount. Suppose a check
+finds two ordinary residents missing from East's population and payment
+records. Both filed in person before the month began. Both qualify for
+the full four but received nothing. At 51 of 102, East is exactly half.
+It still falls short of a majority.
+
+Pay the missing eight for this month under either system and separately
+address any earlier claims. East now owes 407.49 under assessment or
+408 universally. A comparison against the old payments alone would
+mistake eight of existing obligations for the cost of reform. The
+difference remains 0.51.
+
+If volatile earnings repeatedly interrupt payments despite assisted
+renewal and that problem is likely to persist, East qualifies for a
+vote on that ground. Check whether universal payment would reach the
+two people the register missed. Repair that failure in either case.
+All amounts here compare awards alone. Price taxes, administration,
+lost services, transition and actual payment before choosing.
+
+Test what happens to the person selling a first design too. In East,
+moving from 0.80 to 0.82 in net earnings raises cash after the top-up
+from 4.80 to 4.81. A fee increase of 0.03 at that boundary would leave
+4.78. Even a universal payment would leave only 4.79 if the fee remained.
+For a [covered fee](../C05/06/09-coordinated-benefit-withdrawal.md), reject
+the proposed jump. Keeping the fee unchanged leaves the seller ahead
+under either system. Lawmakers must account for any other funding needed
+before they promise the service. A person remains free to [decline it](../C16/01-time-and-chosen-relationships.md).

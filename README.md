@@ -8,7 +8,7 @@ AIcountry proposes a parliamentary democracy with enforceable rights, elected lo
 
 ## Try a decision
 
-[Ten decisions across twenty chapters](research/DESIGN-STATUS.md#when-two-commitments-collide) range from a minister blocking an election result to a witness who needs rescue from the very team they fear.
+[Why would a raise leave you poorer?](research/DESIGN-STATUS.md#where-a-rule-can-defeat-its-purpose) Two public fees can take back more than a worker gains. Explore this and nine other choices where a rule can defeat its purpose.
 
 [Twenty years on the river](research/country/C13/28-twenty-years-on-the-river.md) follows Mina from school to a future with fewer jobs. Should her town spend a surplus on an evening route, an independent research project and an international partnership, or keep it for future care?
 

@@ -5,6 +5,13 @@ The [chapters](../../country/README.md) give the detailed rules. These compariso
 identify alternatives and unresolved objections. Adoption, delivery and outcomes
 each require separate evidence.
 
+[Two grounds for a vote](../../country/C18/01-income-and-ownership.md)
+keep a universal base open when most residents persistently qualify in
+full or when evidence shows repeated harm that simpler renewal cannot
+cure and universal payment could prevent. Correct missed claims under
+either plan. Show the [combined effect of charges](../../country/C05/06/09-coordinated-benefit-withdrawal.md)
+before adopting new fees. A person may decline unpaid community work.
+
 | Decision | Current choice and substantive alternative | Remaining objection / actual owner |
 |---|---|---|
 | Basic personal security | Individual I05/SD05 need-based protection with universal essential services and earned rights is the continuing preference | Means/privacy/nonclaim dependence remains; rights-preserving U+C2 is a real alternative, no presumed destination; [SG](../../country/C05/15-service-first-personal-security.md) |

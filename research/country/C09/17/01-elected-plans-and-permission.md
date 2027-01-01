@@ -1,36 +1,29 @@
-# LU01–LU05. Public rules govern development, not a private favor
+# LU01–LU05. What can people do with a home?
 
 *Part of [development permission](../17-development-permission-and-serviced-land.md).*
 
-**LU01 — Elected plans and actual competence.** Existing local planning authority
-prepares and Council adopts land-use plans/rules under LR, national rights and
-C03–C04 scope. Actual material shared/territorial/foreign questions keep their
-own competent route; no map makes a regional sovereign. Existing qualified C04
-planning officers apply rules, give reasons and preserve records; no new board,
-ministerial individual rezoning or public/private AI allocator is created.
-This route applies where exact prior published law requires planning consent
-for new building/subdivision/material use or intensity change. It adds no
-universal certificate for existing lawful use, ordinary noncritical repair or
-already-permitted minor activity; actual source exemptions remain.
-Council controls general purposes, lawful budgets and plan amendments, not a
-compliant applicant's political affiliation or bargaining payment.
+**LU01 — Who decides.** Local planning staff prepare the plan. The
+elected council adopts it within [local powers](../../C04/01/04-protected-local-competence.md)
+and national rights. Keep shared and territorial decisions with their
+competent authorities. Officers apply published rules, explain decisions
+and preserve records. Require planning consent for building, subdivision
+or material changes of use or intensity only where the law specifies it.
+Preserve lawful existing uses and exemptions for minor work.
 
-**LU02 — Plan usable space, source and access together.** Publish actual allowed
-uses/intensity/envelopes, protected nature/heritage/hazards, streets/access,
-water/sanitation/power, housing/service needs, cumulative effects and feasible
-repair/infill/expansion/no-change alternatives before adoption. Distinguish land
-capacity on paper, titled usable land, financially/source-accepted infrastructure
-and delivered safe occupation. Actual geometry/engineering/access standards need
-lawful place-specific instruments; no universal lot size or height is invented.
-Restrictions need a legitimate purpose, proportionate evidence, distributional
-reasons and less-burden options, not an incumbent property-price objective.
+**LU02 — Show what can be built and occupied.** Before a vote publish
+permitted uses, sizes and intensities, protected places, hazards, streets
+and access, utilities, housing and service needs. Compare repair,
+building within existing streets, expansion and leaving things as they
+are. Distinguish land shown on a map from land with title, funding
+and usable services. Justify each restriction with local evidence,
+cumulative effects, who bears the cost and less restrictive alternatives.
+Maintaining incumbent property prices alone cannot justify exclusion.
 
-Tenants, unconnected/new applicants, workers, downstream/receiving communities
-and materially affected outsiders can contribute/challenge with accessible safe
-source information. Existing residents retain actual local votes; affectedness
-is no fictitious extra franchise, property-weighted poll or automatic consent.
-Public evidence/meaning and conflicting values remain visible, not settled by
-an AI's density/supply score. No compulsory shared household or relocation.
+Hear renters, applicants, workers, prospective neighbors and communities
+downstream. Give them accessible evidence and a way to challenge it.
+Preserve local voting rights. Owning more land buys no extra votes.
+An AI estimate cannot settle conflicts over growth or require anyone
+to move or share a home.
 
 **LU03 — Divide an existing house without a planning application.**
 Where the only dwelling on a residential parcel is a lawful house, the
@@ -65,20 +58,16 @@ and all applicable rights of return. A tenant may refuse an amendment.
 Any independent claim for possession still needs its own grounds and court
 order. The prospect of a second rent supplies no such ground.
 
-**Projects that still require permission.** Under
-operative exact rules, grant the planning component when its defined tests are
-met, with only LU07's lawful necessary conditions. A case officer has bounded
-qualified judgment about actual facts, not an extra undefined 'public interest'
-veto, ministerial favor or a fresh Council vote for every conforming project.
-State each operative provision, source fact and permitted condition; publish
-reasoned refusals and uncertainty. AP proof/help/reply and direct review apply;
-missing facts/official silence are not automatic approval or invented compliance.
+**Projects that still require permission.** Grant the planning decision
+when the published tests are met. Apply only necessary lawful conditions
+under LU07. Identify the provision, supporting facts, uncertainty and
+reasons for any refusal. Keep assistance, response and review under
+LU11. Silence grants no consent. No additional council vote, ministerial
+favor or bargaining payment applies to a compliant project.
 
-This entitlement covers public/private/cooperative proposals equally under actual
-law. It does not compel an owner to build, promise market demand/finance, exempt
-a public project from rules or guarantee rent/land value. A plan can itself be
-exclusionary: applicants/affected people can challenge its lawfulness and seek
-actual elected revision, not merely ask the same officer for a political waiver.
+Apply the same tests to public, cooperative and private projects.
+People can challenge the plan itself and seek elected revision. A
+permission gives no guarantee of financing or return.
 
 **LU04 — Limit exclusion, retain actual neighbor and access rights.** Ownership,
 prior local residence, expected tax contribution or a private neighbor's approval
@@ -97,6 +86,39 @@ ordinary parking a developer chooses. No quota removal waives actual access,
 creates a free curb entitlement or confiscates existing private parking rights.
 Council still manages lawful public streets/parking under its proper authority;
 public alternative journeys require actual capacity/source under MO, not a wish.
+
+### Can a resident earn money at home?
+
+**Treat work as ordinary residential use while its effects remain
+ordinary for a home.** Apply this default to employees, sole traders
+and people starting together. A resident may write software, mend
+clothes or sell prints from a kitchen table without a planning filing,
+fee or neighborhood vote. Compare paid and unpaid versions of the
+same activity. Income, a business address or a single delivery cannot
+on their own establish a change of use.
+
+Keep a home available for living. Consider actual visitor and delivery
+patterns, noise, emissions, storage, fire risk and obstruction together.
+When a room becomes a public shop or a dispatch yard takes over an
+entrance, apply local rules for that change. A neighbor can seek
+[relief from a harmful activity](../14/04-neighbor-use-remedies-and-transition.md)
+even below the planning threshold. A resident's account can start
+the case. Before restricting work, identify the specific harm, who
+controls its source and what would stop it. Where several businesses
+share a dispatch service, test its combined impact. Direct relief
+at the operator controlling a harmful delivery pattern. Do not charge
+the first tenant named with all the traffic. Preserve urgent powers
+to clear an unsafe route.
+
+A resident can [contest a permit demand](04-remedies-source-and-succession.md)
+without first applying. This rule authorizes no routine home inspection
+or demand for customer lists.
+
+Adopt through elected local plans, subject to the same autonomy limits
+as LU03 on any national intervention. Keep stronger existing freedoms,
+professional, safety, work and care rules, and prior property rights.
+The [tenancy provision](../12/01-home-tenure-and-repair.md) protects
+renters separately. See [the tailor and the loading bay](../../C19/01-an-hour-after-school.md).
 
 **LU05 — Separate the permissions before physical reliance.** The planning
 decision identifies site/use/envelope/phase/conditions and the applicant's claimed

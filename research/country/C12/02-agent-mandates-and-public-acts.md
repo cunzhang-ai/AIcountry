@@ -2,19 +2,17 @@
 
 *Edition 2 proposal in [C12 future collaboration](../C12-future-collaboration.md).*
 
-People can explore a plan together, rehearse a choice or use a tool to draft
-a proposal without appointing a representative. They can present the result
-themselves. **Giving someone power to act must leave a practical way to
-take that power back.**
+People can explore, rehearse or draft a proposal together without
+appointing a representative. **Anyone who delegates power needs a
+practical way to take it back.**
 
 ## What the person delegates
 
-Specify who grants authority, for what purpose, for how long, with what
-resources, which decisions remain personal and who else may act. A single
-instruction can cover routine bookings or purchases within these limits.
-Copies and subcontractors share one allowance. A signature can help identify
-a source. The person relying on the act still needs grounds for believing
-the act was authorized and voluntary.
+Specify the principal, agents, purpose, duration, resources and decisions
+reserved to the person. One instruction can cover routine bookings or
+purchases. Copies and subcontractors share one allowance. Even with a
+signature, anyone relying on the act needs grounds for believing it
+was authorized and voluntary.
 
 Keep the original instruction distinct from what the assistant understood,
 what it sent, what the other party received, what a competent officer decided
@@ -28,6 +26,36 @@ It binds another party on receipt or when that party knows the authority
 has ended. A private party claiming apparent authority must show reasonable
 good-faith reliance on the principal's own representation. An agent's badge
 alone is insufficient. A valid obligation made before revocation survives.
+
+## Agree on a handover without translating a whole practice
+
+In the [library hall](../C11/04-shared-places-and-association.md), a
+storyteller's raised hand means “wait for the audience.” The next
+group's assistant reads “start the scene.” Keep that gesture within
+the performance. Agree only on what crosses between groups.
+
+The first group tells the steward when the stage is clear. The
+steward checks the reset and releases the stage. The next group
+decides when to start. Rehearse with the supplier disconnected.
+A spoken cue, tactile signal or chosen intermediary can work.
+Stage access conveys no [recording rights](../C11/04-shared-places-and-association.md#when-a-live-interpreter-also-records).
+
+Suppose the second group withdraws its assistant's authority to start
+and tells the steward directly. An earlier queued cue arrives during
+reset. Ignore it. If the assistant can still start the projection,
+disconnect it and let the group operate the projector locally.
+If the steward misreads a signal, stop the premature display and
+check directly. Neither error cancels a booking.
+
+A staffed 120-minute slot fits two 50-minute blocks including accessible
+entry and departure, with a 20-minute reset. If a trial shows the reset
+takes 30, ask whether either group freely accepts a 40-minute block.
+If neither can shorten, preserve prior bookings. For a vacant slot use
+the [booking priorities](../C11/04/01-open-access-and-usable-succession.md)
+with timely challenge. At the original reset time, a five-minute delay
+leaves 45 for the second block. Keep the safe reset and
+closing time. Offer the shorter block only if accessible and accepted.
+Record lost access and settle pay and replacement under the agreed terms.
 
 ## One lost phone and two conflicting bookings
 

@@ -39,6 +39,18 @@ class CountryExamples(unittest.TestCase):
         self.assertEqual(ready - arrival, 6)
         self.assertEqual([t - ready for t in (departure, change, extra)], [-3, 2, 6])
 
+    def test_repeat_can_outlast_the_option(self):
+        timing = BUS.split("exercise of")[1].split("Hold the required")[0]
+        cutoff, start, first, opened, closed, later, late_close = numbers(timing)
+        self.assertEqual((opened, closed), (first + 106, first + 120))
+        self.assertEqual(late_close, later + 120)
+        self.assertLess(closed, cutoff)
+        self.assertLess(cutoff, late_close)
+        self.assertLess(cutoff, start)
+        eligible, total = map(int, re.search(r"Only (\d+) of the (\d+) meet", BUS).groups())
+        self.assertEqual(total - eligible, 8)
+        self.assertEqual(F(eligible, total), F(3, 4))
+
     def test_local_choice(self):
         tally = next(p for p in BUS.split("\n\n") if "eligible electors" in p)
         electorate, yes, no, invalid, absent = numbers(tally.split(".")[0])
@@ -354,6 +366,25 @@ class FutureChoices(unittest.TestCase):
         year = list(self.model["project"](collected=F(3, 4), rate=F(32, 100)))[-1]
         self.assertEqual((year.taxable_capital, year.margin), (375, -8))
 
+    def test_route_length_and_late_revenue(self):
+        model = self.model
+
+        def account(cost, fraction=F(4, 5)):
+            corrected = model["with_correction"](collected=fraction)
+            return dict(model["balances"](corrected, contract_cost=cost,
+                                          training=model["Training"]()))
+
+        base = list(model["project"](collected=F(4, 5), care_team_limit=900))
+        revised = list(model["with_correction"]())
+        self.assertEqual(base[:18], revised[:18])
+        self.assertEqual([r.margin for r in revised[18:]], [F("4.66"), F("2.255"), 0])
+        self.assertEqual(account(15)[17], -F("0.41"))
+        self.assertEqual(account(13)[20], F("1.59"))
+        self.assertEqual(account(0, F(3, 4))[20], -F("1.535"))
+        self.assertEqual(account(13, F(3, 4))[20], -F("14.535"))
+        with self.assertRaises(ValueError):
+            account(26)
+
     def test_school_capacity(self):
         case = (COUNTRY / "C15/02-paying-for-change-across-generations.md").read_text()
         school, water = tables(case)
@@ -492,6 +523,78 @@ class FutureChoices(unittest.TestCase):
         available, committed, protected = numbers(
             prose.split("dry-season account shows")[1].split("Ten extra")[0])
         self.assertEqual(available - committed - protected - 10, -5)
+
+
+class HouseholdChoices(unittest.TestCase):
+    def test_more_work_and_two_bills(self):
+        payroll = rows((COUNTRY / "C06/53/01-foundation-tax-and-work.md").read_text())
+        charges = rows((COUNTRY / "C05/06/09-coordinated-benefit-withdrawal.md").read_text())
+        for i in (1, 2):
+            gross, pension, taxable, tax, net, reduction, grant = [
+                numbers(row[i])[0] for row in payroll]
+            self.assertEqual(pension * 10, gross)
+            self.assertEqual(taxable, gross - pension - 12000)
+            self.assertEqual(tax * 5, taxable)
+            self.assertEqual(net * 12, gross - pension - tax)
+            self.assertEqual(2 * reduction, net - 200)
+            self.assertEqual(grant, 1300 - reduction)
+            self.assertEqual([net, grant], [numbers(row[i])[0] for row in charges[:2]])
+        for i in (1, 2, 3):
+            net, award, language, music, result = [numbers(row[i])[0] for row in charges]
+            self.assertEqual(net + award - language - music, result)
+            self.assertEqual(result - 2020, [0, -4, 12][i-1])
+            self.assertEqual(80 - music - language, [60, 20, 36][i-1])
+
+    def test_council_funding_and_recognized_care(self):
+        case = (COUNTRY / "C05/06/09-coordinated-benefit-withdrawal.md").read_text()
+        amounts = [[numbers(v)[0] for v in row[1:]] for row in rows(case)]
+        before, proposed, revised = zip(*amounts, strict=True)
+        city = [80 - sum(column[2:4]) for column in (before, proposed, revised)]
+        steady = 12 * (city[2] - city[1])
+        fallback = 12 * (city[0] - city[1])
+        self.assertEqual((steady, fallback, fallback - steady), (192, 480, 288))
+        for values, expected in ((before, 2030), (proposed, 2046)):
+            pay, award, care, music, _ = values
+            revised_award = award + care
+            self.assertEqual(pay + revised_award - care - music, expected)
+
+    def test_fees_at_every_cent(self):
+        # The award is rounded half up. Only whole cents of its reduction count.
+        previous = (0, 0, 0)
+        for cents in range(12001):
+            rounded_award = (2 * 76000 - cents + 1) // 2
+            gain = cents + rounded_award - 76000
+            total = 2 * gain // 3
+            language, music = (total + 1) // 2, total // 2
+            kept = (gain - language, gain - music, gain - total)
+            if any(a < b for a, b in zip(kept, previous)):
+                self.fail(f"Loss at {cents} cents above starting pay")
+            if cents == 8:
+                self.assertEqual((language, music, kept[2]), (1, 1, 2))
+            if cents == 9:
+                self.assertEqual((language, music, kept[2]), (2, 1, 2))
+            if cents == 7200:
+                self.assertEqual((language, music, kept[2]), (1200, 1200, 1200))
+            previous = kept
+        self.assertEqual((language, music, kept[2]), (2000, 2000, 2000))
+        # Rounding two identical increments separately loses one cent.
+        def separate(cents):
+            return cents - cents // 2 - 2 * ((cents + 3) // 6)
+
+        self.assertEqual(separate(9) - separate(8), -1)
+
+    def test_universal_cost_and_missing_people(self):
+        case = (COUNTRY / "C18/02-a-budget-with-almost-no-wages.md").read_text()
+        example = case.split("## Why a majority")[1]
+        for value in ("399.49", "407.49", "0.51", "196"):
+            self.assertIn(value, example)
+        east = 49 * 4 + 51 * (4 - (F("0.82") - F("0.80")) / 2)
+        west = 51 * 4
+        self.assertEqual(400 - east, F("0.51"))
+        self.assertEqual(400 - west, 196)
+        self.assertEqual(east + 8, F("407.49"))
+        self.assertEqual(102 * 4 - (east + 8), 400 - east)
+        self.assertEqual(F(49 + 2, 102), F(1, 2))
 
 
 if __name__ == "__main__":

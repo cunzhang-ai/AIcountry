@@ -30,6 +30,33 @@ Changes cannot govern the incumbents' next contest except under the narrow
 Founding requires a legitimate prior agreement with affected people on who
 can ratify the settlement. The proposed electorate cannot authorize itself.
 
+## Can someone stand without a party?
+
+Yes. A person can file alone, and an elector can help them reach the
+ballot without joining a party or promising a vote. Ask an election
+office to show **all verified filings seeking endorsements**, including people
+who have yet to qualify. A staffed desk must be able to find an entry
+without a party name, an account or a campaign link. Browse privately.
+The campaign cannot demand a list of the people who looked it up.
+
+You can endorse up to two different lists in one contest. Endorsements
+close **40 days before the first vote can be cast**, including early
+voting. Check the published closing time. You can change either choice
+privately until then. You never have to prove support to a candidate,
+employer or helper. Your ballot is secret even if you openly endorsed
+someone else.
+
+**What if the desk cannot find a new filing?** Give its exact reference
+or identify the list unambiguously. You can [record your choice now](../C03/10/01-persons-lists-and-independent-entry.md)
+while the office checks a timely filing. If both places are taken,
+say which one to replace. A mere inquiry changes neither. Ask for a
+private check of what the office recorded or report a forgery directly.
+
+An entrant can seek immediate correction. If the office verifies the
+filing after close, it can still count support given in time. Nobody
+gets extra time to make a new choice. A campaign guide published later
+cannot restore the chance to be discovered.
+
 ## When one error affects many people
 
 Suppose a housing office changes the address of a shelter. The electoral
@@ -46,11 +73,9 @@ A party may flag a defect without learning who lives at the shelter or gaining
 authority to act for them. Each person keeps the right to contest the finding.
 A change of address alone establishes neither loss nor acquisition of a vote.
 
-This proposed remedy costs staff time during a poll. A general freeze on roll
-changes would also block genuine moves and first registrations. Correct the
-faulty decision while other updates continue. Test whether residents can
-still nominate, register or cast a timely ballot in the example above. A
-later apology cannot restore a missed opportunity.
+A freeze on all updates would block genuine moves and first registrations.
+Keep the other work running. Check whether residents can still nominate,
+register and vote in time.
 
 ## Can a campaign challenge me at the polls?
 

@@ -28,6 +28,41 @@ entry in either public programme. Protect [participants and their data](../C02/0
 regardless of sponsor. Permission to hear a community's account does
 not convey [permission to publish it](../C11/07/03-lawful-use-ai-and-collective-knowledge.md).
 
+## When an experiment changes who can be counted
+
+A service can improve its success rate by making itself harder to request.
+For a [public trial](../C14/03/01-parallel-local-trials-and-shared-obligations.md)
+whose renewal turns on access, say before it starts what people need to
+finish, who could disappear from the figures and what result would favor a
+cheaper alternative. Include the cost of checking in the pilot budget.
+
+**Compare the same needs over the same period.** Recruit volunteers
+outside the booking system as well as inside it. Ask what they intended
+before applying, what they tried and whether they got there. Count a
+journey once even after several attempts. Distinguish advance exclusion,
+refusal, voluntary alternatives and help shifted to families. With
+permission, check reports against records held independently. Keep
+unverified answers and missing outcomes visible. Never infer a completed
+trip from dispatch alone.
+
+Compare the [night bus and van](../C13/24-the-last-bus.md#what-the-booking-log-missed)
+without taking away anyone's ride. A documented late shift can disprove
+the claim that a noon booking rule accommodates every existing trip.
+Passing that rule cannot prove a van would arrive. Separate what happened
+from what a timetable permits. A voluntary sample cannot measure townwide
+demand. Report gaps by place and time without identifying workers. If
+missing cases could reverse the choice, seek them before the spending
+deadline or show both possible outcomes.
+
+A resident can demonstrate an omission directly. The commissioning office
+pays a qualified reviewer independent of the provider and first evaluation
+to check material disputes. Give both accounts to the council in time for
+[renewed public input](../C03/14/02-input-vote-and-commencement.md) on
+material changes. [Correct affected claims](../C11/11-evidence-corrections-and-public-reliance.md).
+Withdraw unsupported assurances of equal access. After any binding term
+the council may choose less optional service if it explains the loss and
+uncertainty. No study extends a grant or ends a duty.
+
 ## When the people who made the observations say no
 
 A grant applicant may have a copy of years of work assembled by others.

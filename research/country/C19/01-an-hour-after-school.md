@@ -72,3 +72,57 @@ Publish the council's answer. If the route is locked when needed, have
 the street team restore the agreed hours or reopen the choice. A person
 denied required access can seek [timely correction](../C04/08/05-neighborhood-access-and-local-allocation.md)
 without waiting for that review.
+
+## The tailor and the loading bay
+
+Across the yard, a tailor rents a flat. She mends her family's clothes
+there. The shop now wants to pay her to mend customers' clothes at the
+same table. The council has adopted [ordinary work at home](../C09/17/01-elected-plans-and-permission.md)
+in its plan and her [new lease](../C09/12/01-home-tenure-and-repair.md)
+covers it. She can accept an order, take the finished goods to the shop
+and leave the rest of the flat alone. The owner cannot insist she
+lease a second room downstairs. She can also decline.
+
+If an earlier covenant still bars commercial sewing, the planning
+decision alone cannot free her to take the order. Show her the exact
+term. She can seek urgent review before accepting work. A ban on signs
+and customer visits alone leaves her free to sew at home. If an actual
+ban survives, compare the shop room with declining the order.
+
+**What if the shop wants a pickup point?** Suppose it proposes twelve
+daily collections from the flat. Couriers leave parcels across the
+only step-free entrance and the doorbell wakes a night worker. Stop
+the obstruction now. If the shop directs the obstructive pickups, require it
+to move the handoffs and pay for the change. A quieter bell cannot
+clear a doorway. Check both access and daytime sleep on the next run.
+An affected resident can seek a [targeted remedy](../C09/14/04-neighbor-use-remedies-and-transition.md).
+The owner cannot use the complaint to ban sewing. Local rules can
+require separate approval for a depot. Twelve is an illustration of
+the pattern here. One blocked entrance is enough to require action.
+
+Now assume home sewing is allowed. The tailor runs her own business
+and charges 48 per batch. Materials, power and machine wear cost 12
+in either place. A courier charges 6 to collect the whole
+batch from the tailor by appointment and deliver it to the shop's
+existing bay without storing anything in the entrance. A separate
+room at the shop costs 20 per batch and avoids the trip. With equal
+working and travel time, she keeps 30 before tax at home or 16 in the
+room. The shop already has the right to use the bay. Schedule collection
+outside school crossing times and include the cost in this order.
+The public path budget pays none of it.
+
+Suppose the bay reopens at 16:00 and the courier can collect at 16:05
+and arrive at 16:15. The shop accepts until 16:30. The tailor has
+to leave at 16:10. With a firm handoff at 16:05 and no doorbell, the
+30 is achievable. A carrier promising only a 16:00 to 17:00 window
+cannot guarantee either deadline. Assume a reliable second carrier
+charges 11. She keeps 25, still nine more than in the room. No neighbor
+has to hold parcels, answer the door or provide free care. If the
+only feasible quote exceeds 20, the room pays more.
+
+If four timely trips at 6 each are needed, delivery leaves 12.
+The room leaves four more. Let the tailor choose. If the shop actually
+directs her work as an employee, [employment protections](../C05/12/01-status-and-agreement.md)
+apply. A batch price cannot erase wages or turn required travel into
+an unpaid favor. If neither option preserves the public path and safe
+access, the shop must find another pickup point or forgo the order.

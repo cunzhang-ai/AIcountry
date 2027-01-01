@@ -55,24 +55,35 @@ and services are illustrative and separate from the [national tax example](../C0
 | One annulment and a timely valid yes on repeat | 2 for voting, 1 for the hold and 8 for service | 1 unit remains. |
 | A valid yes but no qualified crew by the deadline | 1 for the vote and 1 for the hold | 10 units remain. No new route starts. Investigate the failure. |
 
-The offer covers both voting periods, backup, wages, charging, insurance
-and shutdown. Assume a separate standing election appropriation covers
-further compulsory repeats and challenges. The hold buys an option through
-the stated start cutoff. A vote after expiry cannot restore the option.
-If legal review extends past the cutoff, the option still lapses.
-Account for the cost of any required further polls in the separate
-election budget even if the transport option has expired.
+The balances show money left after costs. Only a lawful release and
+budget decision can put it to another use. A rejected night route
+cannot restart under a new name during the protected period.
 
 ## What binds the next council
 
-Assume a published council electorate of 1,000. Under the [petition rule](../C03/14/03-agenda-urgency-and-continuity.md),
-ten affected people secure a hearing. Two are local teenagers with no
-vote. Neither needs a voting proxy to explain the missed ride.
-After hearing the market users and
-disclosing the tradeoff, the council chooses the [binding project ballot](../C14/03/03-local-project-ballot.md).
-It considers the extra cost justified because the allocation has divided
-two neighborhoods over successive budgets. The council could instead have
-spent those two units on other work by deciding directly.
+Suppose the [petition threshold](../C03/14/03-agenda-urgency-and-continuity.md)
+uses a published electorate of 1,000. Ten affected people, including two
+teenagers without votes, secure consideration within 30 calendar days.
+They cannot compel a ballot. After hearing market users and completing
+[local scrutiny](../C03/14/02-input-vote-and-commencement.md), a majority
+of all council seats approves the exact instrument and conditional funds.
+The council considers the extra two units justified after successive
+budgets divided the neighborhoods.
+
+Assume the [project question](../C14/03/03-local-project-ballot.md) is
+certified and called 120 days before ordinary local polls close. Voting
+opens 14 days before close. Count forward from that close as day zero.
+
+- A certified yes with conditions met and no stay requires exercise of
+  the option by day 150. Service starts on day 180 and ends twelve
+  months after that scheduled start. A late start cannot
+  move the end. The price covers staff, charging, backup, insurance,
+  independent evaluation and closeout. No automatic extension applies.
+- A final annulment on day 20 would reopen voting on day 126 and close
+  it on day 140. A valid yes in time can still work. A final annulment
+  on day 40 puts the repeat close on day 160, too late. Hold the required
+  repeat even then. Assume standing election funds cover challenges and
+  further compulsory repeats beyond the first repeat priced above.
 
 Of 1,000 eligible electors, 308 vote yes, 302 no, 15 submit blank or
 invalid project ballots and 375 do not cast one. The commission certifies
@@ -81,18 +92,54 @@ officer must exercise the funded night option while it is usable. A change
 in political preference cannot masquerade as a staffing failure. Riders
 can seek a court order to enforce the result before the option expires.
 
-If a separately verified driver shortage really blocks the start, use
-the stated fallback of ordinary service. Neither the mayor nor software
+If a driver shortage threatens the option, offer independent review
+before the deadline. On verified failure keep ordinary service. Neither the mayor nor software
 can divert the allocation to the market route. A future lawful budget
 can consider it. If the vote was too late because the council withheld
 records, pursue a remedy for that failure even if the lost service
 cannot be recovered.
 
-After a year, compare completed journeys, missed connections for both
-groups, time, worker rest and full cost with ordinary paid rides.
-Ask separately about people who stopped trying. Retain the cheaper route
-if it provides equally dependable access and no other benefit justifies
-the difference. Keep the missed trips visible on either result.
+## What the booking log missed
+
+Take the timely yes with a full year of service. Before expiry, compare
+a new year of night buses for eight units with a van for six and longer
+market opening hours for two. Assume eight fresh units after all duties.
+Both transport prices cover staff, rest, backup, checks and closure.
+Market users have a usable daytime route. Longer hours need no driver.
+
+The van provider cites a nearby service that delivered all 24 bookings.
+Its proposed service here requires a confirmed finish time by noon.
+Who never gets to book? Test [the same journeys under both offers](../C17/01-choosing-questions.md#when-an-experiment-changes-who-can-be-counted)
+before the next budget vote.
+
+**Assume these figures for the exercise.** An independent reviewer paid
+from the original eight invites volunteers at stops and workplaces and
+through a community group to reach people who gave up trying. No employer
+list is required. Across four nights volunteers identify 32 distinct
+intended trips outside the protected service. Suppose the volunteers report reaching
+home by bus on all 32 trips. With permission, check departure records, when each worker
+learned their finish time and whether each trip fits the proposed roster.
+
+Only 24 of the 32 meet the noon rule. On eight trips workers learn too late.
+Even those 24 represent possible bookings. The nearby provider's 24
+completed rides concern different trips. No local van ran. Neither sample
+establishes annual demand, and people who avoided the exercise remain
+unaccounted for.
+
+**Choose another year of buses** if the eight excluded trips lack a safe,
+affordable alternative. Here that loss outweighs the extra market hours.
+Publish the comparison in time for objections and fresh scrutiny.
+The council can approve a funded successor before expiry for the period
+afterward. Without approval, the optional service ends. Preserve booked
+returns and fund any [essential continuation](../C03/19/11-essential-service-renewal-and-elected-choice.md)
+separately.
+
+**Change one term.** For the same six the van accepts walk-up riders.
+Choose it and the extra hours if independent checks confirm accessible
+capacity, travel times and paid backup even on crowded nights. Check
+arrivals and people left behind from the first night. Enforce the
+backup on a missed ride and return persistent failures to the council.
+The old contract cannot restart by itself.
 
 [Check the arithmetic](../../../scripts/check-country-examples.py).
 The exercise tests consistency. It supplies no observed demand, election,

@@ -51,6 +51,76 @@ authorities under [continuity rules](../C04/09-cross-local-service-continuity.md
 Appeal a status decision through the [membership route](../C02/06/07-proof-process-and-remedies.md)
 and a missing service through the relevant service office or court.
 
+## A town wants apprentices. A pupil wants a different future.
+
+Suppose Ivo, 15, returns with family midway through the school year.
+The town funds a popular boatbuilding course to keep its yards open.
+Ivo's parents want a place close to home. Ivo wants to try physics
+before choosing between the yard and further study. A distant school
+has a laboratory. Its last bus leaves before this term's introductory
+practical ends. Next term's main course meets earlier. Assume it has a
+place, a funded round trip and no fee, subject to showing the necessary
+skills. The schools share teaching. Ivo can attend the laboratory
+without transferring schools or changing residence.
+
+**Keep the choice with Ivo.** Offer a private conversation and let Ivo
+[choose the elective](../C07/21/02-learning-freedom-and-learner-power.md)
+without promising to stay, work in the yard or leave for college.
+An earlier workshop project can demonstrate measurement skills even
+if the previous school used different course names. Check the actual
+work. The teacher sends the relevant measurements and explanation
+under the school privacy rules. The yard receives no list of pupils
+who chose physics. Keep the common science curriculum open to everyone.
+
+Suppose the local school already pays a qualified teacher for four
+90-minute introductory sessions on forces and motion. The yard course
+uses those skills to test model hulls. A student preparing for physics
+can use the same apparatus to design and defend an experiment. The
+school offering the next physics course confirms in advance what
+work it can recognize. Its teacher agrees to review the portfolio
+within paid assessment time.
+
+The room has ten safe workstations and nine enrolled pupils. Offer Ivo
+the tenth if no other claim competes. Six hours of shared instruction
+can keep both routes open. It still takes an equipped place, feedback
+and the next school's acceptance. Ivo can choose the yard later without
+having to repeat the common work. Choosing physics gives Ivo no
+reservation in the yard's specialist course. A school workshop cannot bind
+anyone to [paid employment](../C07/22/05-portable-apprenticeships-and-paid-continuity.md).
+
+### Is the last bus deciding who can study physics?
+
+**Change one fact.** The next course requires an experiment that the
+local room cannot support. The distant school has two introductory
+places. Ivo and another qualified pupil need them. Only one family has
+a car. Its driver works those evenings. Neither pupil has yet been
+promised the optional class. Assume both can attend next term if
+qualified, the outward trip is covered and moving the practical earlier
+would displace a required lesson.
+
+Suppose the council has 12 discretionary units left. Four shared trips
+home at three each cover both pupils for the whole introduction. The
+price includes a qualified driver, suitable seats and safe handover.
+Equipping the local room for both pupils, with instruction, costs 16. **Buy the rides**
+and verify both pupils get home. The council forgoes an extra open day
+at the yard costing 12. Existing classes, staff and commitments stand.
+
+If the return vehicle has only one suitable seat, four trips cannot
+cover both pupils. Running twice each evening would cost 24, even if
+both journeys were safe. Seek another vehicle or four more units for
+the equivalent local course before choosing a smaller intake. With only one usable
+place, apply the [school's draw for equal claims](../C07/21/02-learning-freedom-and-learner-power.md).
+No preference goes to the family with a car or the pupil willing to
+promise a future local job. If both pupils had already been accepted,
+protect both places. Seek urgent funding for the missing trip and keep
+the missed lesson open for correction until delivered.
+
+Keep [foundational teaching](../C07/13/02-learning-and-educational-freedom.md)
+available regardless of the elective budget. Explain any lost specialty
+while an appeal could still change the outcome. If this recurs, compare
+the next yard subsidy with shared laboratory access. Include pupils who
+would otherwise have to leave town.
+
 ## Let places shrink without forcing anyone out
 
 A town can welcome volunteers and invest in useful work. It cannot make

@@ -1,6 +1,6 @@
-# AP09–AP12: received decisions, plural media and continuing claims
+# AP09–AP12. Who follows a decision through to delivery
 
-*Part of [reachable administration](../06-reachable-administration-and-finite-decisions.md); design 140 research selection.*
+*Edition 2 working proposal · [Reachable administration](../06-reachable-administration-and-finite-decisions.md)*
 
 **AP09 — Use accountable existing roles and pay for their work.** The C04
 career receiving/sector case officer owns intake, assistance and a reasoned
@@ -35,14 +35,45 @@ disconnection preserves earlier acts, uncertainty and objections, not last-write
 priority or a compulsory identity graph. Retain sensitive records only under
 their lawful purpose/period, not permanently public because they supported review.
 
-**AP11 — Report delay without rewarding exclusion.** Existing sector and
-public-conditions accounts retain first receipt, help, evidence requests,
-extension grounds, disposition, usable notice and actual execution separately.
-Show pending age, unresolved/withdrawn/adverse cases, review/corrections and
-known nonclaimant/third-party/worker burdens with safe uncertainty. No public
-personal dossier or ranking by raw closure speed. A revised category cannot
-erase old pending time. Examine denial/withdrawal spikes, inaccessible proof
-and displaced ordinary work before calling a shorter queue an improvement.
+**AP11 — The office must report its own failure.** The responsible officer
+tracks the promised act to the person or service due to receive it. If
+the office approves a payment but the payer rejects the instruction,
+correct the failure under the original claim. Preserve the date,
+pay any independently established and safely payable balance
+and give [safe notice](05-safe-public-contact-and-notice.md) of what is
+missing and how to challenge it. A person can report an error orally or
+offline. Asking for an update creates no new application.
+
+For a covered [court order against the state](../../C08/30/01-order-and-shared-failure.md),
+send the Registrar the minimum evidence for each act by the ordered
+time. Report a threatened failure immediately, including a missed
+handoff, disputed receipt or loss of funds. State what remains possible
+and by when. Confirm that the court received the warning. If the usual
+channel fails, use the [court's alternative](../../C08/25/10-shortfall-relief-and-court-repair.md)
+before the last useful start. Record any failure to reach it.
+
+**What if the office already reported success?** A person saying
+“the money never arrived” is enough to report disputed delivery.
+Preserve the first report and send the correction to the court even
+if staff disagree or marked the case complete. Distinguish a dispute
+from a proven error. Keep the original evidence, identify who supplied
+it and check for a reversal, inaccessible balance or wrong recipient
+through lawful channels. An agency screen and its supplier's printout
+may reflect a single instruction. Do not demand a signature, a full bank
+statement or proof of nonreceipt as the price of review.
+
+Give a safe reference and a direct route to the court at first notice
+of the order and again on dispute. The person can bypass the office.
+Explain any [separate appeal deadline](../../C08/25/01-courts-jurisdiction-and-access.md)
+and help with a timely filing if requested. Reporting failed delivery
+alone neither files that appeal nor stops its clock.
+
+Report first receipt, assistance, proof demands, extensions, decisions,
+usable notice and delivery separately in safe aggregates. Show the ages
+of unresolved cases and burdens on people who never applied, workers
+and third parties. Check withdrawal and denial rates before treating
+shorter queues as progress. Never reward staff for closing unverified
+cases or relabelling old delay.
 
 **AP12 — Adopt and migrate prospectively, without a new readiness veto.**
 An actual competent Act must reconcile scope, calendars, special source laws,

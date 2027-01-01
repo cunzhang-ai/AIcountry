@@ -64,25 +64,45 @@ class Training:
         return max(0, point.hours_missing - ready * self.placed * 1200)
 
 
-def first_gap(years, *, annual_project_cost=3, training=None):
+def with_correction(*, start=18, collected=F(4, 5)):
+    """Hold earlier collections fixed. Only future receipts change."""
+    if not 11 <= start <= 20:
+        raise ValueError("Correction must start within the post-reform years")
+    before = project(collected=F(4, 5), care_team_limit=900)
+    after = project(collected=collected, rate=F(32, 100), care_team_limit=900)
+    for old, new in zip(before, after, strict=True):
+        yield old if old.year < start else new
+
+
+def balances(years, *, contract_cost, training=None):
     """Reserve the full contract and any training costs in year ten. Later surpluses are committed."""
     path = list(years)
     if [r.year for r in path] != list(range(21)):
         raise ValueError("Supply each year from 0 to 20 once, in order")
-    for item in path[:11]:
-        if item.margin < 0:
-            return item.year
+    if any(item.margin < 0 for item in path[:11]):
+        raise ValueError("Earlier deficits must be resolved before commitment")
     available = min(path[9].margin, 18) + min(path[10].margin, 12)
     if training is not None:
         available -= training.cost
-    if not 0 <= annual_project_cost * 5 <= available:
+    if not 0 <= contract_cost <= available:
         raise ValueError("Insufficient or invalid project allocation")
-    reserve = available - annual_project_cost * 5
+    reserve = available - contract_cost
     for item in path[11:]:
         reserve += min(0, item.margin)
-        if reserve < 0:
+        # A negative result is cumulative unmet need, never assumed borrowing.
+        yield item.year, reserve
+
+
+def first_gap(years, *, annual_project_cost=3, training=None):
+    """First uncovered year for a level five-year offer."""
+    path = list(years)
+    if [row.year for row in path] != list(range(21)):
+        raise ValueError("Supply each year from 0 to 20 once, in order")
+    for item in path[:11]:
+        if item.margin < 0:
             return item.year
-    return None
+    account = balances(path, contract_cost=5 * annual_project_cost, training=training)
+    return next((year for year, remaining in account if remaining < 0), None)
 
 
 if __name__ == "__main__":
@@ -100,3 +120,10 @@ if __name__ == "__main__":
         print(f"Start {course.start}, {course.placed} placed per cohort,"
               f" first uncovered cash year with route {first_gap(weak, training=course)},"
               f" hours missing in years 19 and 20: {[course.uncovered(p) for p in weak[-2:]]}")
+
+    for base in (F(4, 5), F(3, 4)):
+        for bid in (0, 13, 15):
+            path = with_correction(collected=base)
+            account = dict(balances(path, contract_cost=bid, training=Training()))
+            print(f"Year 18 correction at {float(base):.0%} base, bid {bid},"
+                  f" balances at 17 and 20: {float(account[17]):.3f}, {float(account[20]):.3f}")

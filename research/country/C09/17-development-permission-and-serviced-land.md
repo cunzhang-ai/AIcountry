@@ -18,7 +18,7 @@ stay where they are.
 
 | Canonical part | Positive selection |
 |---|---|
-| [LU01–LU05: rules and entitlement](17/01-elected-plans-and-permission.md) | An internal conversion right, elected plans, participation, permission for conforming projects and no general residential parking quota |
+| [LU01–LU05: rules and entitlement](17/01-elected-plans-and-permission.md) | Internal conversion, ordinary work at home, local plans, permission for conforming projects and no general residential parking quota |
 | [LU06–LU10: actual serviced capacity](17/02-capacity-conditions-and-costs.md) | Honest capacity/milestones, attributable works/charges/credits, independent owners/receivers and maintenance/abandonment |
 | [LU11–LU15: decisions and continuity](17/03-decisions-terms-and-change.md) | AP receipt/reply, reasoned source conditions, no negotiated waiver, finite new permissions and protected old claims |
 | [LU16–LU20: remedy and source](17/04-remedies-source-and-succession.md) | Actual courts/receiving, plural evidence, paid prospective migration and genuine rival models |

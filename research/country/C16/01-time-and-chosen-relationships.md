@@ -104,3 +104,39 @@ group. Private friendships need no admission policy. A club entrusted
 with a public facility must still honor the public access terms.
 Someone excluded from ordinary use can challenge the operator before
 the next session without asking an official to decide who must like them.
+
+## Can the town ask people to earn a place in public life?
+
+Suppose a library keeps its doors open to everyone but gives first
+choice of every evening booking to residents who work an unpaid desk
+shift. The evening rooms are always full. A person who needs support
+to get there has no way to earn a turn. Someone with no paid job is
+told they have time to spare.
+
+**Keep public access independent of service to the provider.** Apply
+the [shared-place rules](../C11/04/01-open-access-and-usable-succession.md)
+to the scarce hours people can actually use. A council or its operator
+cannot sell priority for ordinary access in return for donated time,
+money, publicity or a record of community activity. Use the ordinary
+queue, rotation or draw. A person can decline without giving a reason.
+Neither a club referral nor a missed volunteer shift changes eligibility
+under [either income guarantee](../C18/01-income-and-ownership.md).
+
+A resident can ask privately for correction or go directly to independent
+review. Some people never applied because the notice said volunteers
+always win. Correct the notice wherever it appeared, reopen the affected
+unassigned hours through the same assisted channels and include earlier
+requests without requiring a second application. Use the published
+[rotation and timing rules](../C01/02-social-commitments.md).
+Protect valid bookings. Offer an equivalent opening and a hearing while
+the event can still happen. Record any lost opportunity and preserve
+claims for loss. Keep volunteers' details out of benefit files.
+An officer who has stopped support on that ground must restore it,
+pay arrears and check receipt through the [ordinary remedy](../C05/06/03-payment-correction-and-transition.md).
+
+**What people may still do together.** Players can take turns setting
+up their own games. A private club can share chores among willing
+members within ordinary law. It cannot control the public queue. If the
+library needs a scheduled desk worker, [pay for the shift](02-play-and-culture.md).
+Check any unpaid work already required under the [employment rules](../C05/12/01-status-and-agreement.md).
+A library card cannot discharge wages.

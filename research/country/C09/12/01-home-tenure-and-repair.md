@@ -1,6 +1,6 @@
 # H01–H05: a home and an enforceable tenancy
 
-*Part of [C09/12](../12-secure-housing-and-repair.md); design91 proposed law.*
+*Edition 2 · [Secure homes and repair](../12-secure-housing-and-repair.md) · Proposed housing law*
 
 **H01 — People, homes and privacy are different units.** Assess actual safe
 occupancy, private sleeping/living space, sanitation, accessibility, climate,
@@ -38,30 +38,60 @@ evacuation/protection, not a presumption of guilt or permanent forfeiture.
 structure, essential systems and repair; tenants pay lawful actual rent, avoid
 proved damage and respect others' safe use. No lockout, document seizure,
 utility disconnection or automated score removes possession. Entry normally
-needs agreed timing and48 hours' notice; actual emergency allows only necessary
+needs agreed timing and 48 hours' notice; actual emergency allows only necessary
 entry with a record and challenge. No political, intimate-life or household-head
 monitoring. New deposits are capped at one month's lawful rent, held separately
-from landlord operating money, and returned within14 days of surrender except
+from landlord operating money, and returned within 14 days of surrender except
 an itemized genuinely disputed amount. A dispute does not freeze the balance.
 
+### Keeping a home while earning a living
+
+For new covered tenancies under [H19](04-renewal-transition-and-choice.md),
+include [ordinary work at home](../17/01-elected-plans-and-permission.md)
+in residential use. A landlord cannot exclude it by contract, charge
+a business premium or demand separate consent. New building rules
+cannot recreate that veto. Existing valid covenants and lease conditions
+retain their legal effect until lawfully changed. Disclose a known
+restriction before agreement. If an owner promised a use blocked
+by a binding third-party right, the tenant can seek [relief against
+the owner](../../C08/13/02-performance-property-and-restitution.md)
+for the broken promise. A new lease cannot erase that third party's
+right. The tenant can contest the restriction without leaving home.
+
+Starting or stopping work cannot reset the rent. Replacement paperwork
+alone neither starts the new regime nor ends existing protection.
+Keep [ordinary utility terms](../18/01-initial-rent-and-continuing-tenure.md).
+A tenant may owe the documented additional electricity under a valid
+metered arrangement. The owner cannot bill it again where rent already
+includes it or use a flat equipment fee to evade the rule.
+
+A co-tenant retains the same use of shared rooms. Nobody acquires a
+right to put stock in a hallway, alter the building or pass extra bills
+to housemates. An employer gains no right of entry or claim on domestic
+space. A tenant can refuse to host equipment. Working from home alone
+supplies no ground for possession. If a landlord demands an unlawful
+premium, the tenant can seek an order and a refund while paying
+undisputed rent. Keep the [private rent remedies](../18/03-hardship-evasion-and-receiving.md)
+for private lettings.
+
 **H04 — Repair with a receiver.** Address imminent serious danger immediately
-and arrange safe receiving before useful protection time expires;24 hours is
+and arrange safe receiving before useful protection time expires. 24 hours is
 an outer response bound, not permission to wait. For ordinary defects acknowledge
 within two working days, provide a dated reasoned plan within seven calendar
-days and complete necessary repair within30 calendar days unless a specifically
+days and complete necessary repair within 30 calendar days unless a specifically
 justified safe extension is independently challengeable. Inspectors under C08
 technical law may order repair/restricted use; independent courts enforce it.
 Fund inspection and the actual repair/receiving contractor. Authorized escrow,
 abatement and repair-and-deduct require evidence and prompt independent review;
 do not compel tenant labor or leave emergency work waiting for reimbursement.
 
-**H05 — Leave, separation and death.** A covered tenant may leave on28 days'
+**H05 — Leave, separation and death.** A covered tenant may leave on 28 days'
 notice without a public-option exit charge; violence protection can shorten it.
 One joint tenant's notice cannot surrender others' homes: sever only separable
 obligations, otherwise obtain prompt judicial allocation without forcing an
 unsafe tie or releasing third-party debts. B26 occupancy does not transfer title.
 Existing co-tenants retain their own rights on death, without requalification.
-For a new successor require actual primary-home occupancy for12 months, except
+For a new successor require actual primary-home occupancy for 12 months, except
 birth, recent dependent care or recognition wrongfully denied. Recognize notified
 residence with the affected private household's consent; a landlord may object
 only on specific lawful safety/occupancy/third-party grounds, with direct court

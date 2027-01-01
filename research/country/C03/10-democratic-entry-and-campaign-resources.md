@@ -1,16 +1,21 @@
 # C03. Entering an election and receiving a usable public opportunity
 
-2 November2026 · Integrated design166 (EL111 / EN-CF-ER101 predecessors) · Working selection, not enacted law
+*Edition 2 working proposal · [Democratic government](../C03-democratic-government.md)*
 
-Democratic replacement needs usable entry and support before voting. [EL01–EL24](13-equal-franchise-and-usable-elections.md)
-now selects one national proportional-list track and the seat-related/1%-bounded
-gate, retaining two active endorsements, objective records, actual paid list access,
-one national credit and direct courts. The old national territorial route is a
-preserved rival, not a second current count. PC continuous/other-vote rules remain.
+**Can voters find a new independent while their support still matters?**
+The public [directory of entrants](10/01-persons-lists-and-independent-entry.md)
+opens before qualification. The filing office must make a verified entry
+available within 24 hours or sooner if necessary. Staff must take timely support
+for a precise filing even while verification is pending or search fails.
+
+The [proportional count](13-equal-franchise-and-usable-elections.md) uses
+one nationwide list choice. Two endorsements, one campaign credit and one
+secret ballot serve different purposes. Local elections and referendums
+keep their own rules.
 
 | Single canonical part | Operative selection |
 |---|---|
-| [People, lists and independent entry](10/01-persons-lists-and-independent-entry.md) | EN01–EN04: C02 candidacy, one list/person,2N pool and frozen lawful nominations |
+| [People, lists and independent entry](10/01-persons-lists-and-independent-entry.md) | EN01–EN04. Who can stand and how to challenge an omission before endorsements close |
 | [Active support and common cutoff](10/02-active-support-and-common-cutoff.md) | EN05–EN12: two active list endorsements, EL06 threshold, corrected-person bound and explicit common-close E16 revision |
 | [Proof and useful-time review](10/03-qualification-proof-and-urgent-review.md) | ER01–ER09: V−40 freeze/V−35 decision/V−30 proof/V−21 production before earliest voting V, direct courts |
 | [Paid access and voter-directed cash](10/04-paid-access-and-voter-directed-cash.md) | CF01–CF04:100-word guide plus pool names, five-minute presentation plus two-minute Q&A, one B*/200 national credit and positive whole-credit principal cap |
