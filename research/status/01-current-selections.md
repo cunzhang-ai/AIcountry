@@ -6,7 +6,7 @@ The 61 original selections are preserved with their initial scope and unresolved
 dependencies. They are not a closed census of current country choices, automatic
 renewed approval or complete price/authority for later duties. Current active
 preferences and supersessions are in [design status](../DESIGN-STATUS.md) and
-its four subject registers; canonical C01–C14 topics own the detailed choices.
+its four subject registers; [current country chapters](../country/README.md) own the detailed choices.
 
 | Inherited original map | Scope |
 |---|---|

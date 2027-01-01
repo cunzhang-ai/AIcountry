@@ -6,16 +6,11 @@
 People should be able to leave a harmful job or home, choose how to live,
 oppose the government and replace it without losing access to necessities.
 
-The difficult part is deciding who can make someone else do something.
-A public office must point to a power it has been given. People can act
-freely within the law. A majority cannot remove the rights that make the
-next contest possible. [First principles](country/C01/01-design-premises.md)
-
-When rights are secure, give extra weight to a [first independent option](country/C01/02-social-commitments.md).
-A meeting room can mean a shorter walk for one group and the first chance
-to meet without a sponsor listening for another. Elected bodies must explain
-the tradeoff. If neighbors object to a political meeting, the court can
-[address a proven disturbance](country/C01/01-design-premises.md) while protecting the right to meet.
+A public office must [justify its power](country/C01/01-design-premises.md).
+A majority cannot remove the rights that make the next contest possible.
+Once rights are secure, favor a [first independent option](country/C01/02-social-commitments.md).
+A meeting room could give one group a shorter walk and another its first chance to meet privately.
+Explain the tradeoff. If neighbors object, address a proven disturbance while protecting lawful dissent.
 
 ## Who governs
 
@@ -80,22 +75,16 @@ from home for protection. A short emergency direction at the scene has a
 separate limit. Continued restrictions require timely evidence and a real
 chance to answer. [Protection on a Friday night](country/C08/10-interpersonal-violence-protection-and-fair-process.md)
 
-Police preserve evidence. Prosecutors must justify charges. The defense
-has counsel and access to challenge the case. Independent courts decide
-guilt under defined offenses, defenses and proof requirements. Custody and
-release are reviewable. Civil courts address contracts, family, property,
-discrimination and compensation. A remedy remains open until someone
-executes it. For [ordinary theft](country/C08/03-criminal-justice-and-custody.md),
-return the goods promptly when safe, preserve the defense and offer a
-civil claim. No prison for ordinary theft or remand for theft alone.
-[Returning a phone](country/C08/15/07-proceeds-records-and-limitation.md) gives no permission to search it.
-[Everyday justice](country/C08-everyday-law-and-justice.md)
+Police preserve evidence. Prosecutors justify charges. The defense has counsel and access to challenge the case.
+Independent courts decide guilt and review custody. Civil courts resolve contracts, family, property, discrimination and compensation.
+For [ordinary theft](country/C08/03-criminal-justice-and-custody.md), protect the defense, return goods promptly when safe and allow a civil claim.
+No prison for ordinary theft or remand for theft alone. [Returning a phone](country/C08/15/07-proceeds-records-and-limitation.md) gives no permission to search it.
+[Remedies](country/C08-everyday-law-and-justice.md) stay open through actual execution.
 
-Civilian leaders direct defense. The Assembly must approve sustained
-campaigns and material treaty commitments. Lawful rescue continues during
-political disputes. Rescue crews [reach people who cannot call](country/C10/13/02-accessible-dispatch-and-ordinary-readiness.md). Refuse to [block lawful civilian supplies](country/C10/02-external-relations-and-migration.md)
-to a neighbor as the price of our own access. Officials closing several routes to a protest must
-bring the combined effect before a court while arranging safe access.
+Civilian leaders direct defense. The Assembly must approve sustained campaigns and material treaty commitments.
+[Rescue crews](country/C10/13/02-accessible-dispatch-and-ordinary-readiness.md) reach people who cannot call even during political disputes.
+Refuse to [block lawful civilian supplies](country/C10/02-external-relations-and-migration.md) to a neighbor as the price of our own access.
+Officials closing several routes to a protest must bring the combined effect before a court while arranging safe access.
 [Public safety and external duties](country/C10-safety-and-international-relations.md)
 
 ## How the country pays its way
@@ -108,15 +97,13 @@ Negotiate shorter hours and the division of productivity gains within
 binding pay, rest and safety protections. A uniform 36-to-32-hour timetable
 is a comparison only. [Time and pay](country/C05/10-work-rest-and-paid-capability.md)
 
-The Assembly votes taxes, borrowing and spending. Recurring sources fund continuing services. For a lasting shortfall
-after realistic savings, propose higher marginal taxation of upper earnings
-and realized gains before charging people for essentials. The exact rates
-and thresholds require a public vote in the Assembly. A court can enforce a
-duty. It cannot produce a missing driver. [A budget with one crew for two routes](country/C06/01-revenue-and-budget.md)
+The Assembly votes taxes, borrowing and spending. Recurring sources fund continuing services.
+After realistic savings, address a lasting shortfall by raising marginal rates on upper earnings and realized gains
+before charging for essentials. The Assembly votes on the rates and thresholds in public.
+A court can enforce a duty. It cannot supply a [missing driver](country/C06/01-revenue-and-budget.md).
 
-See the [ten-year account](settlement/first-country-resource-account/03-a-country-under-pressure.md)
-and [two Mondays in Valley](country/C13/26-two-towns-one-budget.md).
-The same factory closure takes away tax revenue and the local bus crew.
+In the [ten-year account](settlement/first-country-resource-account/03-a-country-under-pressure.md),
+one factory closure costs [Valley](country/C13/26-two-towns-one-budget.md) tax revenue and its local bus crew.
 
 Protect water, food, energy, communications and transport through upkeep,
 reserves and accountable operators. Respect ecological limits, animal
@@ -125,6 +112,20 @@ relying on a trade route, power source or workforce that could disappear.
 Allow a [limited internal house conversion](country/C09/17-development-permission-and-serviced-land.md)
 without planning permission while protecting tenants, safety and shared
 infrastructure. [Restore essential access](country/C09/11-safe-infrastructure-and-mobility.md) before displacing repairs a second time for optional work. [Land and ecology](country/C09-land-and-ecology.md)
+
+## What is worth building over a generation?
+
+[Follow Mina from age fourteen to thirty-four](country/C13/28-twenty-years-on-the-river.md). Her town may need fewer classrooms and more care workers.
+[Keep a room available](country/C15-population-and-generations.md) if demand could return faster than rebuilding.
+Let people decide whether to move or have children. When a [shorter path](country/C19-cities-and-settlements.md) opens an evening at the river,
+protect [time people can use together](country/C16-human-development-and-everyday-life.md) without requiring a class or a club.
+
+If most residents persistently qualify for the full ordinary basket, [consider paying everyone that base](country/C18-life-beyond-paid-work.md).
+Keep individual assessment unless a separate vote funds the switch through bad years and simpler relief falls short.
+Care, housing needs and earned claims survive either choice.
+
+Residents may ask a question nobody commissioned. [Support inquiry and independent checks](country/C17-science-and-discovery.md) through separate awards.
+[Share safe results across borders](country/C20-global-cooperation-and-commons.md), including with those who cannot pay. Shared knowledge confers no claim on a neighbor's water.
 
 ## How people change it
 

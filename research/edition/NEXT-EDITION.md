@@ -16,5 +16,10 @@ and include people who could not use the proposed route.
 | Optional public-works AI | Use competent staff and fixed checks. A new trial needs separately voted support. | Compare both arms starting from identical raw documents, including parsing, validation and rework. Hold out whole project or source families where feasible. Verify any extra timely finding or net cost advantage, retaining paid ordinary capacity. [Calibration](../settlement/first-public-ai-programme/02-an-ordinary-check-on-public-works.md) |
 | Transition to new tax, monetary, labour, enterprise and delivery arrangements | Carry lawful existing sources and arrangements. Give any materially different policy its own lawful decision. | A qualified, financed alternative showing the effect on rights, burden, service and transition. [Status register](../DESIGN-STATUS.md) |
 
+Before extending a five-year programme, [vary age, employment and tax receipts together](../country/C13/28-twenty-years-on-the-river.md).
+Check whether an additional care shift is qualified, paid and available
+at the required hour. Compare the use of the same funds for access,
+discovery, shared knowledge or future obligations.
+
 The [full objective audit](../status/completion/01-objective-and-proof.md)
 lists the other evidence requirements.

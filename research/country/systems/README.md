@@ -11,7 +11,7 @@
 
 These maps carry the operating questions formerly gathered in the integrated
 entry. Each row links directly to the topic that owns its detailed choice.
-The [C01–C14 chapters](../README.md) remain canonical for topic detail;
+The [country chapters](../README.md) remain canonical for topic detail;
 the [integrated entry](../../COUNTRY-DESIGN.md) states the whole settlement,
 and [design status](../../DESIGN-STATUS.md) tracks conflicts and priorities.
 The [operating map](../INTEGRATION.md) follows authority, resources and

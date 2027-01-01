@@ -10,6 +10,7 @@ gives nobody control of the rest of a person's life.
 
 | What happens | Who acts | What still needs checking |
 |---|---|---|
+| [A country has fewer workers and more care to deliver](C13/28-twenty-years-on-the-river.md) | The Assembly compares a five-year river project with holding the money against pension and care gaps. The council chooses the route. | A reserved payment cannot fill a missing shift. Check actual hours and protect workers and relatives who decline. |
 | [A phone is stolen on rent day](C13/27-a-stolen-phone-and-rent-due.md) | The bank protects the account. The benefits officer checks what is spendable today. The clinic stops accepting changes through the canceled mandate. | The landlord receives rent once. The patient can still travel to the visit. A police report is optional for these remedies. |
 | [A payroll entry is matched to the wrong person](C04/06/07-public-record-correction-and-restored-rights.md) | The office that linked the records corrects the match. Each payer checks what is still due. | The namesake keeps their earnings. A [fresh test](C11/09/09-shared-dependencies-and-safe-changes.md) catches repeated errors before the tool returns. |
 | [Two towns refuse a care visit](C04/09/04-funding-portable-essential-support.md) | The national duty officer can book within an authorized schedule. Treasury pays the provider. | Both visits happen, the original award continues and the towns settle their shares. |

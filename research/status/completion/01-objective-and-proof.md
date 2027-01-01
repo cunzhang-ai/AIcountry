@@ -11,7 +11,7 @@ feasible alternative. Count unpaid help and burdens shifted elsewhere.
 |---|---|---|
 | Can people live better on their own terms? | Independent income, care, exit and enforceable rights. | Compare actual safety, autonomy, disposable resources and time by group, including those who lose. |
 | Can incumbents lose? | Opposition rights, independent elections and a forced sitting if the chair refuses. | Observe a contested replacement through control of records, payments and lawful command. |
-| Does the country cover essential functions? | Fourteen chapters and an initial map of 37 functions. | Follow neglected cases across offices to find a responsible authority, funding and delivered remedy. A count cannot establish completeness. |
+| Does the country cover essential functions? | Twenty chapters and an initial map of 37 functions. The six longer-term chapters share existing institutions. | Follow neglected cases across offices to find a responsible authority, funding and delivered remedy. A count cannot establish completeness. |
 | Can AI improve public work? | Timetable checking, construction document comparison and accessible drafting. | Verify extra errors found and fixed, missed cases, staff time and cost against ordinary checks. Test supplier failure. |
 | Can the central argument be challenged? | [Values, constraints and alternative designs](../../country/C01/01-design-premises.md). | Show where a simpler arrangement protects people equally or where the proposal creates new dependence. |
 | Can people and AI improve the project? | A shared [contribution route](../../../CONTRIBUTING.md). | A dissenting proposal can change a working choice with reasons and fresh review. Repeated outputs from one source add no independent support. |

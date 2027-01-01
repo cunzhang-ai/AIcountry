@@ -290,5 +290,112 @@ class EverydayDecisions(unittest.TestCase):
         self.assertGreater(late, deadline)
 
 
+class FutureChoices(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        path = RESEARCH / "settlement/first-country-resource-account/river_scenario.py"
+        cls.model = runpy.run_path(str(path))
+        cls.river = (COUNTRY / "C13/28-twenty-years-on-the-river.md").read_text()
+
+    def test_river_scenarios(self):
+        project = self.model["project"]
+        paths = [list(project(reform=False)), list(project()),
+                 list(project(collected=F(4, 5)))]
+        self.assertEqual([next((r.year for r in p if r.margin < 0), None)
+                          for p in paths], [14, None, 15])
+        for row in rows(self.river):
+            year, people, older, workers, *margins = [
+                F(x.replace(",", "").replace("−", "-")) for x in row]
+            point = paths[0][int(year)]
+            self.assertEqual([point.residents, point.older, point.workers],
+                             [people, older, workers])
+            self.assertEqual(margins, [p[int(year)].margin for p in paths])
+        self.assertEqual(list(project(collected=F(4, 5), rate=F(32, 100)))[-1].margin, 0)
+
+    def test_reserve_and_unfilled_shifts(self):
+        path = list(self.model["project"](collected=F(4, 5), care_team_limit=900))
+        first = self.model["first_gap"]
+        self.assertEqual([first(path, annual_project_cost=v) for v in (0, 3, 6)],
+                         [19, 18, 15])
+        old = list(self.model["project"](reform=False))
+        self.assertEqual([first(old, annual_project_cost=v) for v in (0, 3, 6)],
+                         [17, 16, 14])
+        with self.assertRaises(ValueError):
+            first(path, annual_project_cost=7)
+        self.assertEqual(sum(r.margin for r in path[15:18]), -F("10.41"))
+        self.assertEqual(path[20].earned_backing, 40)
+        self.assertEqual(path[20].extra_hours, 1_200_000)
+        self.assertEqual(path[20].hours_missing, 120_000)
+        self.assertEqual(path[20].obligations, 238)
+
+    def test_school_capacity(self):
+        case = (COUNTRY / "C15/02-paying-for-change-across-generations.md").read_text()
+        first, second = rows(case)
+        care, teaching, low, high = map(int, second[1:])
+        self.assertEqual((low, high), (care, care + teaching))
+        self.assertEqual(int(first[1]) + 6 + 24, high)
+        self.assertEqual(52 - 40, numbers(first[-1])[-1])
+        self.assertEqual(int(first[1]) + 25, 37)
+
+    def test_library_offer(self):
+        case = (COUNTRY / "C16/02-play-and-culture.md").read_text()
+        kits, workshops = rows(case)
+        equipment, setup, desk, supplies, repairs = numbers(kits[1])
+        self.assertEqual(4 * equipment + 2 * setup + 4 * desk + supplies + repairs,
+                         numbers(kits[2])[0])
+        artist, materials, support = numbers(workshops[1])
+        self.assertEqual(10 * artist + materials + support, numbers(workshops[2])[0])
+        start, finish, first, second, close = [
+            int(h) * 60 + int(m) for h, m in re.findall(r"(\d\d):(\d\d)", case)[:5]]
+        self.assertEqual(finish - max(start, first, second), 25)
+        self.assertEqual(close - 10 - max(first, second), 75)
+
+    def test_science_commitment(self):
+        case = (COUNTRY / "C17/02-replication-and-correction.md").read_text()
+        amounts = [list(map(int, row[1:])) for row in rows(case)]
+        for annual in amounts:
+            self.assertEqual(sum(annual[:-1]), annual[-1])
+        self.assertEqual([sum(col) for col in zip(*amounts[:-1], strict=True)], amounts[-1])
+        self.assertEqual(amounts[-1], [100] * 5 + [500])
+
+    def test_low_wage_choices(self):
+        case = (COUNTRY / "C18/02-a-budget-with-almost-no-wages.md").read_text()
+        table = [[F(v.strip("*")) for v in row[1:]] for row in rows(case)]
+        outcomes = list(zip(*table, strict=True))
+        self.assertEqual(len(outcomes), 4)
+        for i, col in enumerate(outcomes):
+            self.assertEqual(sum(col[:4]), col[4])
+            self.assertEqual(sum(col[5:11]), col[11])
+            self.assertEqual(col[11] - col[4] - col[12], col[13])
+            self.assertEqual(col[5], (10 + 2 * (i % 2)) * 4)
+            self.assertEqual(col[8] - col[3], F("7.8"))
+        self.assertEqual([col[10] for col in outcomes], [13, 5, 6, 0])
+        self.assertEqual(outcomes[-1][12], 2)
+        self.assertEqual(outcomes[-1][13] + outcomes[-1][3], F("0.2"))
+
+    def test_route_and_workshop(self):
+        case = (COUNTRY / "C19/01-an-hour-after-school.md").read_text()
+        for _, travel, play, first, later in rows(case):
+            self.assertEqual(numbers(travel)[0] + numbers(play)[0] + 8 + 4, 60)
+            self.assertLessEqual(int(first), 12)
+            self.assertLessEqual(int(later), 3)
+        case = (COUNTRY / "C19/02-the-village-and-its-hamlets.md").read_text()
+        for _, station, each, total in rows(case):
+            self.assertEqual(int(station) + 2 * 2 * int(each), int(total))
+
+    def test_shared_river(self):
+        case = (COUNTRY / "C20/02-one-river-three-countries.md").read_text()
+        costs = [list(map(int, row[1:])) for row in rows(case)]
+        self.assertEqual([sum(col) for col in zip(*costs[:-1], strict=True)], costs[-1])
+        self.assertEqual(costs[-1], [8, 4])
+        new, old, last = [int(h)*60 + int(m)
+                          for h, m in re.findall(r"(\d\d):(\d\d)", case)[:3]]
+        self.assertEqual([old - new, last - new], [40, 20])
+        prose = re.sub(r"\]\([^)]*\)", "]", case)
+        available, committed, protected = numbers(
+            prose.split("dry-season account shows")[1].split("Ten extra")[0])
+        self.assertEqual(available - committed - protected - 10, -5)
+
+
 if __name__ == "__main__":
     unittest.main()

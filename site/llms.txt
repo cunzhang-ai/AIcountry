@@ -19,6 +19,16 @@
 - [Frozen Edition 1](research/edition/README.md)
 - [Outstanding evidence](research/edition/NEXT-EDITION.md)
 
+## A generation of change
+
+- [C15 Population and generations](research/country/C15-population-and-generations.md)
+- [C16 Human development and everyday life](research/country/C16-human-development-and-everyday-life.md)
+- [C17 Science and discovery](research/country/C17-science-and-discovery.md)
+- [C18 Life beyond paid work](research/country/C18-life-beyond-paid-work.md)
+- [C19 Cities and settlements](research/country/C19-cities-and-settlements.md)
+- [C20 Global cooperation and shared resources](research/country/C20-global-cooperation-and-commons.md)
+- [Twenty years on the river](research/country/C13/28-twenty-years-on-the-river.md)
+
 ## Contribute
 
 - [Contribution guide](CONTRIBUTING.md)

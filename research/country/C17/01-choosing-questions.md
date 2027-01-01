@@ -1,0 +1,85 @@
+# Who gets to ask a question worth years of work?
+
+*Edition 2 proposal · [Science and discovery](../C17-science-and-discovery.md)*
+
+## Leave some of the questions open
+
+When the Assembly funds a national discovery programme, give **investigator
+choice and independent checks separate budgets** within it. Publish the
+amounts before applications open. Give each enough for at least one
+viable project and paid review. If both cannot be funded, return the
+choice to the Assembly. Under the first, people can propose basic
+research in any field covered by the programme without predicting a sale
+or promising to meet a government target. Under the second, a different team
+can challenge a result, including one the government has promoted. Protect
+both budgets from diversion to a favored project during selection. A change
+requires another public budget decision. Existing commitments stand.
+
+A minister could punish an unpopular finding by redefining the next
+call. Publish proposed exclusions alongside their effect on competing
+questions. Allow affected teams and opposition members to challenge
+retaliation before awards close. Protect lawful criticism while leaving
+elected bodies free to discontinue a field for stated public reasons.
+
+Keep targeted commissions available for specific needs. A town can buy
+a water survey without running a general science competition. Ordinary
+lawful inquiry with private, cooperative or personal resources needs no
+entry in either public programme. Protect [participants and their data](../C02/07/02-consent-sensitive-data-and-public-expression.md)
+regardless of sponsor. Permission to hear a community's account does
+not convey [permission to publish it](../C11/07/03-lawful-use-ai-and-collective-knowledge.md).
+
+## Let a small team compete
+
+An existing sector agency accepts a short account of the question,
+what could be learned, the hardest objection and the resources needed.
+Accept a demonstration or an assisted oral account. Return the agency's
+summary for correction before review. A work sample can establish skill.
+A university address, publication count or employer's endorsement carries
+no presumption of merit.
+
+Give a brief reason when declining an initial proposal. Before the
+last usable date for an award, an applicant can identify a specific
+overlooked test, false premise or exclusion, even if every reviewer
+agreed. Have a qualified reviewer outside the original decision and
+its sponsors check it in time to restore consideration. Where the
+same issue qualifies for the minority review below, hear it once.
+Preserve independent legal remedies.
+
+For proposals invited to full review, pay necessary access and preparation
+costs on published terms. A club can contract directly if it can meet
+the duties. Otherwise it can choose a qualified host to handle pay,
+insurance and records for a disclosed fee. The host cannot claim authorship
+or veto findings by virtue of handling money. Confirm a real observing
+slot or [paid alternative](../C05/07-production-learning-and-capacity.md)
+before awarding money. An unavailable instrument can defeat a project
+even if its scientific case is excellent.
+
+## Give a minority argument a second hearing
+
+Apply the [investment charter](../C05/09/03-public-investment-charter.md)
+to appointments, costs and conflicts. Reviewers first give separate
+reasons. If a qualified reviewer identifies an important question,
+a feasible way to learn and a specific reason the prevailing view may
+be wrong, a proposed rejection on scientific grounds gets one further
+assessment before the agency commits the contested money.
+
+The assignment office draws on a different qualified group outside the
+first reviewers' supervision and financial interests. It can pay an
+external specialist. Test shared assumptions and evidence, including
+reliance on one model or archive. In the club's case a competing bidder
+who controls access to the telescope must step aside. If independent
+review is unavailable, disclose the gap and leave the contested award
+unmade. Protect other awards and existing pay.
+
+The director explains the decision against the strongest competing use
+of the money and publishes safe reasons including dissent. Applicants
+can contest a conflict, exclusion or misrepresented proposal through
+[ordinary review](../C04/06-reachable-administration-and-finite-decisions.md)
+and seek [urgent relief](../C08/13/05-orders-execution-and-collective-claims.md)
+before the slot is lost. The further assessment carries no guarantee of an award.
+
+This extra hearing costs time and may favor applicants with allies.
+For the first round, price it against a single independent panel.
+Check who reached review, what objections changed a decision and which
+opportunities expired. Drop the extra stage if it routinely protects
+insiders or a simpler process gives equally independent consideration.

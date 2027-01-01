@@ -9,6 +9,11 @@ allowance. Remove the presumption that this architecture must eventually be
 replaced by full universal ordinary cash. A rights-preserving U+C2 package
 remains a substantive rival, open to future democratic selection.
 
+[Life beyond paid work](../C18-life-beyond-paid-work.md) identifies a specific reason
+to reconsider the ordinary payment if most residents persistently qualify
+for the full basket. It requires a separate funded decision and preserves
+the guarantee through any change. The worked example retains assessment.
+
 This revises design 88/131/135's preferred *destination*, not people's rights,
 the existing tax/benefit formula, pension qualifications or any actual law.
 Ordinary survival is not conditional on employment, job search, marriage,

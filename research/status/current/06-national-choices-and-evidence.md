@@ -18,7 +18,7 @@ constructed exercises distinct. No entry grants public authority.
 | Ordinary payment repair or bounded alternate | Same-cohort usable receipt, burden and remedy under the strongest actual ordinary channel and the proposed alternate | Select retained ordinary repair unless the alternate has a verified, affordable advantage without loss of protection. |
 | Later AI use | An independent observed improvement over competent staff and fixed checks, with continued ordinary capacity and paid exit | Keep the opening on ordinary funded operation. Any qualified new use has a separate decision. |
 
-## Evidence behind the fourteen chapters
+## Evidence behind the institutional design
 
 | Chapter and choice | Strongest evidence currently usable for this review | What could change the design |
 |---|---|---|
@@ -36,6 +36,21 @@ constructed exercises distinct. No entry grants public authority.
 | [C12 Collaboration](../../country/C12-future-collaboration.md) · Plural methods and revocable mandates | The [civic media test](../../settlement/civic-media-and-democratic-replacement/01-two-media-and-one-floor-decision.md) exercises alternate interpretations and independent receipt with constructed facts. | Participants can contest altered meaning, retain original receipt, and replace the mediator without losing a lawful opportunity. |
 | [C13 Lived experience](../../country/C13-lived-experience.md) · Actual joint receipt and usable refusal | The [joint access exercise](../../settlement/better-lives-and-country-choices/02-two-services-one-usable-route.md) distinguishes actual receipt from service counts. The administrative payment case supplies separate observed evidence. | Recipients and people outside intake report and independently verify combined service, net burden and restoration across ordinary and adverse calls. |
 | [C14 Establishment and revision](../../country/C14-establishment-and-improvement.md) · Rights, continuity supply and evidenced repairs | The [opening sequence](../../settlement/first-round-mandate/05-verify-the-first-mandate-as-one-country.md) is a constructed common test. The [adoption register](../../settlement/founding-and-first-mandate/01-adoption-register-and-first-mandate.md) identifies competent acts. | An authorized public, a signed same-date budget, accepting operators and independent protection qualify the exact next instrument. |
+
+## Six proposals about the future
+
+The following [joint exercise](../../country/C13/28-twenty-years-on-the-river.md) and the chapter
+examples are constructed. None supplies a new observed result or adds a
+priced duty to the original 37 functions.
+
+| Proposal | What to compare before acting |
+|---|---|
+| [C15 Population](../../country/C15-population-and-generations.md) | Actual enrolment ranges, time to reopen, reserved staff and the least costly reliable alternative. |
+| [C16 Everyday life](../../country/C16-human-development-and-everyday-life.md) | Usable overlapping hours, denied requests, staff time and voluntary accounts from people who do not attend. |
+| [C17 Science](../../country/C17-science-and-discovery.md) | Conflicts, questions excluded at intake, fresh observations and useful corrections versus the work displaced. |
+| [C18 Income](../../country/C18-life-beyond-paid-work.md) | Full ordinary eligibility including nonclaimants, assessment burdens, prices and cash after a sustained revenue loss. |
+| [C19 Settlements](../../country/C19-cities-and-settlements.md) | Round trips, winter access, loading, quiet hours and who loses space under each layout. |
+| [C20 Cooperation](../../country/C20-global-cooperation-and-commons.md) | What downstream residents receive, cost of a partner leaving and local uses forgone. |
 
 ## Choose the first empirical comparison
 

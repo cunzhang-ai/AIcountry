@@ -87,3 +87,5 @@ secure tenure an explicit continuation-price boundary. Initial genuine new
 rents stay agreed; signed index/limited exceptions and direct ordinary courts
 retain actual cost-rental/I03/supply/owner/entrant duties, not a housing guarantee
 fulfilled by a cap or a new market rent funded automatically by public support.
+
+Trace the [income choice](../C18-life-beyond-paid-work.md) through [time people control](../C16-human-development-and-everyday-life.md) and [places they can reach](../C19-cities-and-settlements.md).

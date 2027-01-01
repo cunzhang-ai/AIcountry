@@ -73,3 +73,7 @@ compulsory club or permission to use a public-space budget as free building repa
 [CPV01–CPV05](04/01-open-access-and-usable-succession.md) specifies the
 free ordinary floor, paid local sources, fair bookings and effective
 alternatives through closure and operator change.
+
+[Everyday life](../C16-human-development-and-everyday-life.md) follows a pair of friends through a library
+decision. Compare [city and village access](../C19-cities-and-settlements.md) before changing
+a route or selling a hall.

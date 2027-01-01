@@ -71,3 +71,5 @@ public-service supplier chains and competing household/export/investment work
 visible together. Neither a modeled import decrease nor industry surplus is
 owned public FX or an accepted qualified worker. Actual needs, domestic/unpaid
 work, BC external duties, due claims and paid OP/T succession remain.
+
+Test [shared international commitments](../C20-global-cooperation-and-commons.md) against [changing local needs](../C15-population-and-generations.md) over the same years.

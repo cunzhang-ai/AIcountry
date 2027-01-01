@@ -6,6 +6,21 @@ The proposal selects a parliamentary democracy, local self-government,
 individual freedom, reliable services and a mixed economy. The public
 would have to authorize each institution. Publication gives nobody power.
 
+## Six choices over a generation
+
+These proposals use existing institutions. They require their own
+legal authority and budgets. The [twenty-year comparison](country/C13/28-twenty-years-on-the-river.md)
+tests which offers can run together. Local example budgets are separate.
+
+| Choice | Working position | Reason to choose differently |
+|---|---|---|
+| [Population and generations](country/C15-population-and-generations.md) | Share the cost of keeping essential capacity available when replacement would come too late. Let people move freely within their rights. | Stop the extra allocation if an accessible successor can cover the same needs in time. |
+| [Everyday life](country/C16-human-development-and-everyday-life.md) | Protect overlapping free time and let people borrow materials for self-directed activity. | A later taught workshop can serve more beginners when instruction is the obstacle. |
+| [Science](country/C17-science-and-discovery.md) | Protect investigator choice and independent replication in national discovery budgets. Allow an outside check on a serious minority case. | The extra review can favor insiders or lose a season. Compare a single independent panel. |
+| [Income beyond paid work](country/C18-life-beyond-paid-work.md) | Keep individual guarantees today. Put a universal ordinary base to a vote if full eligibility becomes the lasting majority condition. Require funded transition, reliable recurring cover and an advantage over simpler assessment. | Better-off owners also receive cash. In the [twelve-adult example](country/C18/02-a-budget-with-almost-no-wages.md) keep assessment because two reserve units cannot cover a lasting gap. |
+| [Cities and villages](country/C19-cities-and-settlements.md) | Prefer a usable route and time at the destination. Move activities between villages where late transport fails. | Protect sleep, deliveries and staff time. A dependable return bus can make a common meeting place preferable. |
+| [Global cooperation](country/C20-global-cooperation-and-commons.md) | Share safe warnings openly, fund work in agreed stages and let affected people abroad challenge domestic decisions. | Reject a diversion that consumes protected water. A partner leaving can end the early warning even if domestic funding continues. |
+
 ## Decisions that matter in a dispute
 
 | Situation | Working choice | Strongest objection or reason to change |

@@ -2,6 +2,7 @@
 """Check the current research tree."""
 
 import json
+import posixpath
 from pathlib import Path
 import re
 from urllib.parse import unquote
@@ -49,6 +50,68 @@ def table_rows(path):
     ][1:]
 
 
+def local_links(body):
+    """Local Markdown destinations, relative to the page containing the links."""
+    links = set()
+    for target in LINK.findall(body):
+        raw = target.strip("<>").split("#", 1)[0].split("?", 1)[0]
+        if raw and not SCHEME.match(raw):
+            links.add(unquote(raw))
+    return links
+
+
+def check_chapters(failures):
+    # Compare two public maps with both sides of each chapter on disk.
+    maps = {}
+    for name in ("README.md", "AUTHORITY.md"):
+        path = CHAPTERS / name
+        if path.is_file():
+            maps[name] = {posixpath.normpath(link) for link in local_links(path.read_text())}
+        else:
+            failures.append(f"country: missing {name}")
+
+    entrances = {}
+    numbers = set()
+    for path in CHAPTERS.iterdir():
+        pattern = r"(C[0-9]+)" if path.is_dir() else r"(C[0-9]+)-.+\.md"
+        match = re.fullmatch(pattern, path.name)
+        if not match:
+            continue
+        code = match[1]
+        number = int(code[1:])
+        if not number or code != f"C{number:02d}":
+            failures.append(f"{path}: invalid chapter number")
+            continue
+        numbers.add(number)
+        if path.is_file():
+            entrances.setdefault(code, []).append(path)
+
+    if not numbers:
+        failures.append("country: no chapters found")
+    previous = 0
+    for number in sorted(numbers):
+        if number != previous + 1:
+            failures.append(f"country: missing C{previous + 1:02d} before C{number:02d}")
+        previous = number
+        prefix = f"C{number:02d}"
+        entries = entrances.get(prefix, [])
+        if len(entries) != 1:
+            failures.append(f"{prefix}: expected one chapter entrance, found {len(entries)}")
+            continue
+        entry = entries[0]
+        for name, links in maps.items():
+            if entry.name not in links:
+                failures.append(f"{entry.name}: missing from country/{name}")
+        linked = {posixpath.normpath(link) for link in local_links(entry.read_text())}
+        topics = list((CHAPTERS / prefix).glob("*.md"))
+        if not topics:
+            failures.append(f"{prefix}: expected at least one chapter topic")
+        for topic in topics:
+            if f"{prefix}/{topic.name}" not in linked:
+                failures.append(f"{entry}: topic absent from chapter map: {topic.name}")
+    return len(numbers)
+
+
 def main():
     failures = []
     check_commitments(failures)
@@ -57,21 +120,11 @@ def main():
         body = path.read_text()
         if len(body.splitlines()) > 150:
             failures.append(f"{path}: current file exceeds 150 lines")
-        for match in LINK.finditer(body):
-            raw = match.group(1).strip("<>").split("#", 1)[0].split("?", 1)[0]
-            if raw and not SCHEME.match(raw) and not (path.parent / unquote(raw)).exists():
-                failures.append(f"{path}: missing local link {raw}")
+        for target in sorted(local_links(body)):
+            if not (path.parent / target).exists():
+                failures.append(f"{path}: missing local link {target}")
 
-    for number in range(1, 15):
-        prefix = f"C{number:02d}"
-        entrances = list(CHAPTERS.glob(f"{prefix}-*.md"))
-        if len(entrances) != 1:
-            failures.append(f"{prefix}: expected one chapter entrance, found {len(entrances)}")
-            continue
-        entrance = entrances[0].read_text()
-        for topic in (CHAPTERS / prefix).glob("*.md"):
-            if f"{prefix}/{topic.name}" not in entrance:
-                failures.append(f"{entrances[0]}: topic absent from chapter map: {topic.name}")
+    chapter_count = check_chapters(failures)
 
     audit_files = sorted((ROOT / "coverage").glob("*.md"))
     if len(audit_files) != 4:
@@ -89,7 +142,7 @@ def main():
         for failure in failures:
             print(f"- {failure}")
         raise SystemExit(1)
-    print(f"Research organization OK: {len(files)} current files, 14 chapters, "
+    print(f"Research organization OK: {len(files)} current files, {chapter_count} chapters, "
           f"{len(findings)} single-owned audit findings, local links resolved.")
 
 

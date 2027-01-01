@@ -4,9 +4,11 @@ How would you design a country where people can leave a dangerous home, challeng
 
 AIcountry proposes a parliamentary democracy with enforceable rights, elected local councils, a mixed economy and public services people can rely on. AI helps people compare choices and helps public staff find mistakes. People retain political authority.
 
-**[Read the country design](https://cunzhang-ai.github.io/AIcountry/research/COUNTRY-DESIGN.html)** · [Fourteen chapters](research/country/README.md) · [First budget](research/OPERATING-BLUEPRINT.md) · [Choices and objections](research/DESIGN-STATUS.md)
+**[Read the country design](https://cunzhang-ai.github.io/AIcountry/research/COUNTRY-DESIGN.html)** · [Twenty chapters](research/country/README.md) · [First budget](research/OPERATING-BLUEPRINT.md) · [Choices and objections](research/DESIGN-STATUS.md)
 
 ## Try a decision
+
+[Twenty years on the river](research/country/C13/28-twenty-years-on-the-river.md) follows Mina from school to a future with fewer jobs. Should her town spend a surplus on an evening route, an independent research project and an international partnership, or keep it for future care?
 
 [A stolen phone and rent due today](research/country/C13/27-a-stolen-phone-and-rent-due.md) follows a tenant who needs money before the bank must restore it. Can the clinic give away an appointment when a message goes unanswered?
 

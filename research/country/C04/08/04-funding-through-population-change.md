@@ -22,6 +22,10 @@ change assessed capacity. Cash receipt and an assessed share remain
 different. This method creates no tax, automatic draw or authority to
 use a restricted balance.
 
+[Population and generations](../../C15-population-and-generations.md) specifies when preserving
+a spare room or reserving a team qualifies as a temporary common cost.
+The council retains its choice of method. Count the same staff once.
+
 **MF15 — Revise on a public cycle with a distinct early correction.**
 Use the annual budget cycle. In the reference procedure Treasury
 publishes comparable old and proposed schedules at least 60 calendar

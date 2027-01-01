@@ -1,4 +1,4 @@
-# Country design: chapter map
+# Country design by question
 
 Edition 2 · Working proposal
 
@@ -17,6 +17,21 @@ design gaps.
 | Work, resources and essential life | [C05 economy and work](C05-economy-and-work.md) · [C06 public finance](C06-public-finance.md) · [C07 social floor](C07-social-floor.md) · [C09 land, food, infrastructure and ecology](C09-land-and-ecology.md) |
 | Protection and external responsibilities | [C10 safety and international relations](C10-safety-and-international-relations.md) |
 | Knowledge, change and actual experience | [C11 knowledge, culture and AI](C11-knowledge-culture-and-ai.md) · [C12 future collaboration](C12-future-collaboration.md) · [C13 lived experience](C13-lived-experience.md) · [C14 establishment and improvement](C14-establishment-and-improvement.md) |
+
+## How might life change over a generation?
+
+| What would you like to decide? | Chapter | Try a case |
+|---|---|---|
+| Should a town with fewer children keep a classroom? | [C15 Population and generations](C15-population-and-generations.md) | [Two possible intakes](C15/02-paying-for-change-across-generations.md) |
+| What would make an evening your own? | [C16 Human development and everyday life](C16-human-development-and-everyday-life.md) | [Art supplies or a teacher](C16/02-play-and-culture.md) |
+| Can a club challenge an established researcher? | [C17 Science and discovery](C17-science-and-discovery.md) | [A faint star](C17/02-replication-and-correction.md) |
+| What if most people can live only with public support? | [C18 Life beyond paid work](C18-life-beyond-paid-work.md) | [A budget with almost no wages](C18/02-a-budget-with-almost-no-wages.md) |
+| Is there time to stay and play before the last bus? | [C19 Cities and settlements](C19-cities-and-settlements.md) | [The garden shortcut](C19/01-an-hour-after-school.md) |
+| Who gets a warning when one partner stops paying? | [C20 Global cooperation and shared resources](C20-global-cooperation-and-commons.md) | [One river through three countries](C20/02-one-river-three-countries.md) |
+
+[Twenty years on the river](C13/28-twenty-years-on-the-river.md) follows the same family and public budget across all six questions.
+
+## When several chapters apply
 
 Start with [a problem that crosses offices](INTEGRATION.md) or the [two-town budget](C13/26-two-towns-one-budget.md).
 For example, routine prevention belongs in

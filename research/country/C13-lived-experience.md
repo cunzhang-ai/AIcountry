@@ -31,6 +31,7 @@ numbers remain stable so readers and contributors can refer to them.
 
 ## Elections, money and changing governments
 
+- [28 · Twenty years on the river, with fewer workers and more care](C13/28-twenty-years-on-the-river.md)
 - [26 · Two towns, one budget and a hostile cabinet](C13/26-two-towns-one-budget.md)
 - [14 · An incumbent using the state campaign machine](C13/14-incumbent-campaign-capture.md)
 - [07 · Government formation and a budget impasse](C13/07-formation-and-budget-impasse.md)

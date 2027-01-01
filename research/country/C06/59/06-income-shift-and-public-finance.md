@@ -65,6 +65,10 @@ notice, dated sources, old tax and pension rights, qualified administration
 and lawful successors. Reopen on weaker collection, unexpected incidence,
 displaced essential work or a better durable package.
 
+[Compare two ways to pay residents](../../C18/02-a-budget-with-almost-no-wages.md)
+when wages nearly vanish. The [twenty-year case](../../C13/28-twenty-years-on-the-river.md)
+also changes care demand, staffing and receipts in the same years.
+
 The [matched revenue and benefit case](../../../settlement/income-shift-and-public-finance/01-wage-profit-and-budget-shift.md)
 tests the sources and remaining gap. Actual rates, tax incidence,
 appropriations and performance remain open.

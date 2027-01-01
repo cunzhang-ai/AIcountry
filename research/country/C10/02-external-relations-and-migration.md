@@ -146,3 +146,5 @@ from the public account.
 depend on the applicable law, treaties and actual capacity.
 [Trade finance](../C06/37/04-trade-prices-and-owned-sources.md) requires named
 inputs and usable foreign currency by the due date. Assumed exports cannot pay.
+
+[Working together across borders](../C20-global-cooperation-and-commons.md) sets out voluntary offers beyond existing duties.

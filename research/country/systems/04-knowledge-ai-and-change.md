@@ -28,3 +28,5 @@ is no public mandate, policy truth or legality certificate.
 separates free contained inquiry, limited compute notice and severe-risk external
 exposure decisions. Civilian technical judgment, direct courts and elected scope
 apply across public/private/community models; DP/sector/mandate duties continue.
+
+Compare [independent discovery](../C17-science-and-discovery.md) and international sharing with other uses of the same funds in [the river case](../C13/28-twenty-years-on-the-river.md).

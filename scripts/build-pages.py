@@ -18,7 +18,7 @@ HAN = re.compile(r"[\u3400-\u9fff\uf900-\ufaff\U00020000-\U000323af]")
 HOMEPAGE = [
     ("National settlement", "research/NATIONAL-SETTLEMENT.md", "The institutions the project chooses and why."),
     ("First government", "research/OPERATING-BLUEPRINT.md", "What gets funded first when two public duties compete for the same staff."),
-    ("Fourteen chapters", "research/country/README.md", "The detailed design, from rights and elections to finance, ecology, and AI."),
+    ("Chapter map", "research/country/README.md", "The detailed design, from rights and elections to finance, ecology, and AI."),
     ("The last bus home", "research/country/C13/24-the-last-bus.md", "A missed connection, a binding vote and one crew for two routes."),
     ("Choices and objections", "research/DESIGN-STATUS.md", "What could go wrong and which alternatives might work better."),
     ("Contribute", "CONTRIBUTING.md", "A short guide for people and AI tools."),
@@ -119,12 +119,18 @@ def home(pages):
         f'<a class="card" href="{quote(pages[path])}"><h2>{title}</h2><p>{description}</p></a>'
         for title, path, description in HOMEPAGE
     ]
-    chapters = []
-    for source in sorted(pages):
-        if re.fullmatch(r"research/country/C\d\d-[^/]+\.md", source):
+    chapters = {}
+    for source in pages:
+        match = re.fullmatch(r"research/country/C([0-9]{2,})-[^/]+\.md", source)
+        if match:
+            number = int(match[1])
+            if number in chapters:
+                raise ValueError(f"Duplicate entrance for C{number:02d}")
             title = title_for(source, (ROOT / source).read_text(encoding="utf-8"))
-            chapters.append(f'<li><a href="{quote(pages[source])}">{html.escape(title)}</a></li>')
-    assert len(chapters) == 14
+            chapters[number] = f'<li><a href="{quote(pages[source])}">{html.escape(title)}</a></li>'
+    if not chapters or sorted(chapters) != list(range(1, len(chapters) + 1)):
+        raise ValueError("Missing chapter entrance. Run scripts/check-research-structure.py")
+    chapter_list = "".join(chapters[number] for number in sorted(chapters))
     return f"""
 <section class="hero">
 <p class="edition">Edition 2 · Working proposal</p>
@@ -133,7 +139,7 @@ def home(pages):
 <a class="primary" href="research/COUNTRY-DESIGN.html">Read the country design</a>
 </section>
 <section class="cards" aria-label="Start reading">{''.join(cards)}</section>
-<section class="chapter-list"><h2>Explore the fourteen chapters</h2><ul>{''.join(chapters)}</ul></section>
+<section class="chapter-list"><h2>Explore the {len(chapters)} chapters</h2><ul>{chapter_list}</ul></section>
 """
 
 

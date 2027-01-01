@@ -64,7 +64,7 @@ shared area exists. An overloaded agenda alone does not enact a new tier,
 extend executive power or erase a pending claim.
 
 Separately, this **research project** maintains one current country design with
-stable C01–C14 identities. Explain material changes in the pull request. Contributions identify
+stable chapter and topic paths. Explain material changes in the pull request. Contributions identify
 the affected choice, reasons, conflicting commitments, resource effects and transition.
 Research supports a consequential choice; it must end in integration, a bounded
 open issue or reasoned no-change. Do not let a

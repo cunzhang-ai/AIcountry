@@ -2,7 +2,7 @@
 
 Start with the [national settlement](NATIONAL-SETTLEMENT.md) or the
 [integrated country design](COUNTRY-DESIGN.md). The
-[chapter map](country/README.md) leads to the fourteen canonical chapters.
+[chapter map](country/README.md) leads to the twenty canonical chapters.
 
 | Path | Contents |
 |---|---|

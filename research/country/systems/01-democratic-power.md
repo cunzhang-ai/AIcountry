@@ -75,3 +75,5 @@ between-election physical/future assembly, actual forums and usable expression
 with existing electoral opposition. Neither viewpoint hostility, absent notice,
 accounts/agent copies nor a police/court order creates guilt or a mandate.
 Bounded acts need actual law, paid independent receiving and specific remedies.
+
+Political standing and the freedom to move remain separate from [population goals](../C15-population-and-generations.md).

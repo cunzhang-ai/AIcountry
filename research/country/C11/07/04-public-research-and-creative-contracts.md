@@ -17,6 +17,10 @@ discoveries. A prize needs a pre-funded, fixed maximum and verified achievement;
 cannot finance entrants' initial risk or be paid from hypothetical future tax savings.
 Honest failure within authorized work is not fraud.
 
+For a national discovery programme, [protect independent questions
+and replication](../../C17-science-and-discovery.md) inside the voted commitment limit.
+Ordinary targeted purchases retain their own purpose.
+
 **KR14 — Separate purpose, award, verification and use.** The competent elected body
 sets the window; the existing sector agency publishes a call and receives proposals
 without mandatory AI ranking. Qualified substantive reviewers give attributable reasons,

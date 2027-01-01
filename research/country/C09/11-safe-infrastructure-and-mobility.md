@@ -145,3 +145,5 @@ receiving area. Preserve lawful essential journeys and verified mitigation.
 [SW01–SW06](11/01-shared-street-works-and-protected-access.md) assigns
 coordinated street works, paid accessible routes, independent checks
 and received reopening. Sector and emergency authority remain separate.
+
+[Cities and settlements](../C19-cities-and-settlements.md) compares a shortcut, a shared workshop and the last ride home.

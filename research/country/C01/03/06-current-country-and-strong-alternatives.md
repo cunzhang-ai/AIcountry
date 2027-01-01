@@ -11,7 +11,7 @@ self-government; ecological/external duties; and bounded, replaceable AI.
 SG prefers service-first continuing protection, not a staged promise of U.
 FP retires the old national financial-reference status, not a single due duty.
 AP makes ordinary receipt/decision/omission reachable without replacing special
-clocks. All fourteen chapters and all 37 original functions/later duties remain.
+clocks. Include all [current chapters](../../README.md), the 37 original functions and later duties.
 
 The hypothesis is practical independence: people can sustain ordinary life,
 leave private dependence, oppose rulers and obtain correction without one

@@ -20,7 +20,7 @@ hide a failed handoff.
 | Knowledge, AI and change | Evidence, cultural and digital power, evaluation and cyber continuity | [3 functions](coverage/04-knowledge-ai-and-change.md) |
 
 Each function has one finding in the linked file. The [integrated country
-design](COUNTRY-DESIGN.md) and [C01–C14 chapters](country/README.md) own the
+design](COUNTRY-DESIGN.md) and [country chapters](country/README.md) own the
 proposed institutions. The [support map](SUPPORT-MAP.md) connects them to
 the evidence and its limitations.
 
@@ -28,6 +28,14 @@ The [commitment inventory](settlement/commitments/README.md) connects all
 37 named functions and 61 selections to proposed owners, resources and
 remedy executors. It exposes unknown quantities and cost attribution;
 this denominator measures mapped research coverage, not feasibility.
+
+The 37 rows describe the initial scope. Six additional chapters ask
+how those same institutions can adapt to a different society. A classroom
+kept available belongs in local education costs. A paid research check
+belongs in the grant budget. A river agreement may use both science and
+external relations staff. [Test the combined commitments](country/C13/28-twenty-years-on-the-river.md)
+without counting a second team or awarding a second budget. The original
+bids do not price these proposals.
 
 The list is bounded. Context-specific air, sea, rail and specialized product
 law requires a real jurisdiction and valid authority. A complete clause
