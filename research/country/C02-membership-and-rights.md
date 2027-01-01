@@ -12,6 +12,8 @@ and the protection of earlier rights.
 else?** The [electoral service](C03/13/01-persons-homes-and-correction.md) must
 check all records affected by that fault while people can still vote or stand.
 People need no party sponsor and receive help through a private, staffed route.
+A campaign can [report a suspected error](C02/03-political-membership.md).
+It has no right to question anyone in line or stop a ballot.
 
 ## Contents
 

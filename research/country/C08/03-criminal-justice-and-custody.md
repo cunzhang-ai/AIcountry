@@ -31,7 +31,9 @@ no prison sentence. [No theft alone permits remand](12/03-investigation-and-libe
 If ownership is clear and both sides can check the evidence from the
 serial number, images and inspection, [return the drill](15/07-proceeds-records-and-limitation.md)
 and confirm receipt. If a disputed mark could clear the customer, obtain
-urgent court review of any need to retain the original.
+urgent court review of any need to retain the original. For a
+[recovered phone](15/07-proceeds-records-and-limitation.md), police
+must justify holding the handset and examining its contents separately.
 
 **Who decides what happens next?** The shopkeeper wants the loss covered
 and declines a meeting. The prosecutor must consider the disruption,

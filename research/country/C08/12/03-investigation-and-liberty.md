@@ -18,7 +18,9 @@ reports do not establish knowing fabrication or a reporter's offense.
 contrary evidence. Search of homes, devices, communications and similarly
 private records needs a particularized independent judicial warrant stating
 scope, purpose, objects, duration and lawful data use. No fishing warrant
-follows an alleged public-order offense or score. The only warrant exception
+follows an alleged public-order offense or score. Require specific facts
+linking the place or device to material evidence of a defined offense
+and reasons why less intrusive steps fall short. The only warrant exception
 here is an immediate life threat or imminent destruction of specified material
 evidence when obtaining the warrant is impracticable: record necessity,
 minimum scope and actual time, and obtain judicial review as soon as possible,
@@ -27,6 +29,30 @@ Retention, continuing surveillance and further access require their own prior
 lawful authority. Clinics and support providers do not become default criminal
 record suppliers. Official-abuse evidence uses the separate outside-command
 route; changing actor or vendor cannot create a power.
+
+**When police hold a device.** A location estimate alone cannot identify
+a person or justify entering a home. Holding a phone, even one handed
+over unlocked, gives no power to read it. Nobody can be forced under
+P07 to supply a password or unlock a device with their face or finger.
+Refusal alone establishes neither guilt nor obstruction. Reports,
+[return of property](../15/07-proceeds-records-and-limitation.md) and
+support must remain available without unlocking.
+
+Treat copying as a search. Identify the relevant files or events, time
+range and reason a narrower source would fail. A device warrant does
+not extend to a linked account by default. If investigators cannot
+isolate the material within lawful scope, stop and seek a specific
+judicial decision. Technical convenience cannot justify copying
+everything. The emergency exception above keeps its original limits.
+
+Record actual access, copies, recipients and expiry. Segregate privileged
+or unrelated material from investigators. Allow affected people to seek
+an immediate court order stopping use, securing defense evidence and
+verifying removal of unauthorized copies. Preserve only what has a
+separate lawful basis, including protected proof of abuse. Apply
+[notice and review](../../C02/07/07-public-power-and-the-protector.md),
+[retention limits](../../C02/07/03-access-correction-retention-and-objection.md)
+and [meaningful defense access](04-proof-trial-and-correction.md).
 
 **P08 — Counsel and questioning.** Explain grounds, silence, counsel and
 interpretation in usable form at actual first restraint and before questioning.
@@ -94,26 +120,26 @@ P limits remain; POW criminal remand uses the shortest applicable P aggregate,
 90 actual days and three calendar months. Each actual ground, original clock,
 credit and expiry needs independent proof; no military label resets the case.
 
-[IL01–IL16 assessment](../../C10/10-civilian-assessment-and-intelligence-limits.md) now distinguishes civilian warnings from this criminal process. No NAU task/PD25 notice order, foreign warning or ministerial emergency can invoke P07 without its actual source grounds/actor; a prospective legacy transfer does not manufacture an offense, warrant or new custody clock.
+[Civilian warnings](../../C10/10-civilian-assessment-and-intelligence-limits.md),
+foreign tips, delayed notice orders and emergency declarations cannot
+supply missing P07 grounds, a new offense or a fresh custody period.
+The [emergency limits](../../C10/01-public-safety-and-emergencies.md)
+of 14, 30 and 90 days leave constitutional rights and earlier hearing
+deadlines intact. A constitutional case, a new officer or a lost record
+cannot justify secret detention, arrest or continued custody.
 
-**Design144 declaration boundary.** [RX](../../C10/01-public-safety-and-emergencies.md)
-selects no domestic constitutional derogation. Its14/30/90 declared-authority
-limits are not P09 custody periods or hearing extensions. A general declaration,
-CJ case, new officer or missing source does not supply arrest grounds, timely
-remand, secret detention or continued custody by silence; actual earlier limits win.
+[Public health restraint](../../C10/11-ordinary-health-and-hazard-protection.md)
+has a separate 24-hour hearing and release rule. Suspected contagion
+cannot ground arrest. Health status and noncompliance create no new
+crime or punitive detention for contempt. An independent offense needs
+its own proof and defense. Neither route restarts a related restraint
+period or authorizes a bodily test or treatment.
 
-**Design147 health source.** HP's distinct ordinary civil health restraint has
-its own original24-hour hearing/release rule and proof; suspected contagion is
-not a published offense or P09 arrest predicate. No new HP status/noncompliance
-crime or punitive contempt detention. An actual independent crime still needs
-P/K grounds, evidence/defense and original clocks; neither label resets actual
-related restraint or supplies bodily test/treatment authority.
-
-[OJ49–OJ54](../25/11-report-to-investigation-and-review.md) carries P06
+[OJ49–OJ54](../25/11-report-to-investigation-and-review.md) carry P06
 through actual evidence deadlines, inaction and paid independent review.
 P07 warrants, defense rights and original liberty and limitation clocks
 keep their existing legal scope.
 
-[CA01–CA07](06-court-appearance-and-pretrial-liberty.md) requires actual
+[CA01–CA07](06-court-appearance-and-pretrial-liberty.md) require actual
 access and independent findings for an absence warrant. Actual arrest
 starts P09, and continued custody needs separate P10 grounds and clocks.

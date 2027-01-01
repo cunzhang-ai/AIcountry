@@ -32,7 +32,9 @@ need a raise if full-time and already exceed the floor if half-time. The old
 
 **TW07 — Separate wages from public benefits and expenses.** Pay through the
 worker's safe chosen route on the agreed regular cycle, at least monthly, with
-an understandable hours/rate/deduction statement. No recruitment debt, required
+an understandable hours/rate/deduction statement. Include [trial work](../12/01-status-and-agreement.md)
+even if there is no later job offer. Where the trial has no regular payday,
+apply the seven-day fallback in WL04. No recruitment debt, required
 equipment, ordinary business expense, employer housing, public income, tips or
 partner support discharges the cash minimum. Genuine worker-chosen extras and
 lawful deductions retain their separate contract, tax and civil treatment.

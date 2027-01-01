@@ -9,7 +9,7 @@ lawful receipts after reasonable management. Prove actual cost, existing cover,
 non-self-created cause, feasible safer/cheaper alternatives and affected tenant
 needs; a lost speculative return, chosen overpayment/refinancing, normal risk
 or overdue repair is not hardship by itself. Any cost-only allowance needs
-notice/response, exact receiver/source/dates and at most12months, outside the
+notice/response, exact receiver/source/dates and at most 12 months, outside the
 indexed base. No automatic renewal, duplicated recovery or permanent market
 reset. The separate allowance ends at genuine full vacancy/new RT02 letting;
 protected continuation/succession keeps only its actual remaining lawful term.
@@ -47,7 +47,8 @@ undisputed lawful rent; a court can order proper deposit/escrow/interim amounts
 and determine genuinely disputed differences with fair proof and earlier useful
 time. A claimant's mere assertion neither cancels due landlord receipts nor
 establishes arrears, fraud or possession. Only lawfully due proved differences
-can become arrears, with protected correction/payment plans under H14. No
+can become arrears, with [H14 correction and repayment plans](../12/03-cost-rent-and-finance.md).
+Trace any missing rent transfer before demanding a duplicate. No
 self-help lockout, utility cutoff, unlawful distraint or automated eviction.
 Ordinary false statements/crimes need all their own actual prior elements.
 

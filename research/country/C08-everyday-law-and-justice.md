@@ -9,6 +9,8 @@
   Police can interrupt immediate danger. Only a judge can bar someone from home.
 - **Something was stolen.** [Report the loss, get property back and claim repair costs](C08/03-criminal-justice-and-custody.md).
   You can decline a meeting with the accused. Recovery can begin before trial.
+- **The police have my phone.** [Request its return or dispute a claim](C08/15/07-proceeds-records-and-limitation.md)
+  in person. [You can refuse to unlock it](C08/12/03-investigation-and-liberty.md).
 - **I have been accused.** [Challenge an emergency restriction](C08/10-interpersonal-violence-protection-and-fair-process.md)
   immediately. Continued restrictions require a fair hearing and decision within 24 hours.
   [Criminal defense and release](C08/12/03-investigation-and-liberty.md) have separate grounds and deadlines.

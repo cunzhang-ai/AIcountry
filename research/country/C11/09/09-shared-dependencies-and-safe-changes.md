@@ -1,6 +1,6 @@
 # DP38–DP42. Keep public control through shared software and AI changes
 
-*Design276 · Proposed release and continued-service rules.*
+*Edition 2 proposal for [public digital operations](../09-public-digital-operation-and-continuity.md).*
 
 **DP38 — Identify the actual service version and who can change it.**
 For material reliance, record the application and effective
@@ -46,6 +46,15 @@ model update or technical rollback cannot decide their validity.
 A warning about shared risk grants no general cross-sector stop
 or access to individual records.
 
+A fresh calculation can reproduce a disproved inference from accurate
+records. Block the faulty use at the point where the link is made and
+where it could affect people. Include fresh matches, training labels
+derived from the error and manual copies. A new score derived from the
+same facts adds no evidence. The office that made the link leads the
+[correction](../../C04/06/07-public-record-correction-and-restored-rights.md).
+Other offices check their own uses. Send the minimum lawful warning
+about the defect without circulating a list of people under suspicion.
+
 **DP41 — Restore useful service and reconcile the work left behind.**
 Before reopening the affected scope, verify real recovery at the
 receiving office and compare the correct current and earlier legal
@@ -60,6 +69,16 @@ backlog and missed dates open. Use
 [LX](../12-public-rules-and-verifiable-implementation.md) for
 lawful reconsideration and distinct remedies.
 
+Before resuming a faulty matching process, test the repair in isolation
+from the original inputs onward. Include a fresh pair with the same risk and
+a case with independent grounds for a different result. Inspect the
+resulting queue, notices and payment instructions. Use fictional records
+where possible. A permanent exception for the first complainant leaves
+everyone else exposed. If the service cannot keep the faulty inference
+from changing treatment, keep that use off. Fund ordinary processing
+under [DP20](05-screening-queues-and-actual-decisions.md) and report
+unmet deadlines.
+
 **DP42 — Make the cost and power to switch visible to elected bodies.**
 Put change and recovery authority, approved exposure, paid fallback
 and measurable actual service on the same first-budget calendar.
@@ -71,6 +90,34 @@ The public duty owner authorizes release, the receiving office
 verifies delivery and independent review remains reachable. Reopen
 on repeated common failures, loss of meaningful inspection, slow
 security response or a simpler qualified ordinary service.
+
+## One phone number and two awards
+
+In this example, Lin gives up a mobile number. Months later Sam registers
+it for contact. Both entries were accurate for their dates. A matching
+tool treats the two people as one. A payments office wrongly drops
+Lin's Friday award of 80 units because Sam has received 80.
+
+Lin reports the missing payment at a [staffed counter](../../C04/06/05-safe-public-contact-and-notice.md).
+The officer preserves the claim date, verifies Lin independently and
+arranges safe contact without texting the old number or exposing Sam's
+file. A reviewer outside the matching process checks both original awards
+and the payer's settlement records. The payer delivers Lin's 80 through
+a verified route and checks receipt. Sam keeps 80. Record the late payment
+and keep any claim for the delay open. Give Lin reasons and a direct
+[challenge](05-screening-queues-and-actual-decisions.md).
+
+The office removes phone number matching from payment decisions and
+checks for [others dropped from the list](../12/04-proactive-redress-and-missing-cases.md).
+On the next test run, two residents who share a household phone
+must also keep separate awards. The total due for two awards of 80 is 160.
+
+**Change one fact.** The payer independently confirms Lin already received
+the same 80 for the same period and award through an alternate route.
+The balance due is zero. Correct the false link anyway. A second copy of
+Sam's receipt or a transfer still in transit would leave Lin's receipt
+unproved. Reconcile pending transfers before issuing a replacement and
+preserve any applicable urgent relief.
 
 [Observed shared update and authored deployment choice](../../../settlement/shared-ai-change/README.md)
 · [Decision and migration](https://github.com/cunzhang-ai/AIcountry/blob/edition-1/research/2026-11-shared-ai-dependencies-and-safe-changes/decision-record.md)

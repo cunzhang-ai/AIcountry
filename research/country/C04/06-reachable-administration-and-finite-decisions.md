@@ -90,5 +90,6 @@ referral and original AP deadlines and remedies preserved.
 preserves first receipt through interpreted or assisted expression,
 with a usable correction of materially defective notice.
 
-[RUC01–RUC08](06/07-public-record-correction-and-restored-rights.md) follows a wrong public fact across
-affected administrative decisions, keeping original dates and tracing actual remedies.
+[RUC01–RUC08](06/07-public-record-correction-and-restored-rights.md) assigns repair to
+the office that made a mistaken match even if the source record is correct.
+Follow affected decisions through to delivery while protecting both people.

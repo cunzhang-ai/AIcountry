@@ -1,102 +1,130 @@
-# C04. Correct the decisions that relied on a wrong public record
+# C04. Correct a wrong record or a match to the wrong person
 
-*Design402 · RUC01–RUC08 · Prospective ordinary administrative law.*
+*Edition 2 working proposal · RUC01–RUC08 · [Reachable administration](../06-reachable-administration-and-finite-decisions.md)*
 
-[PD10](../../C02/07/03-access-correction-retention-and-objection.md) requires
-source correction and downstream action. Give that duty a usable path from a
-wrong fact to every materially affected administrative decision, its executing
-party and any due remedy. The [EV19 acknowledgment and disposition clocks](../../C11/11/01-material-use-and-review.md)
-and earlier applicable duties continue. Each authority remains accountable
-for its own act.
+**“Those wages belong to someone else” is enough to start.** Tell a designated
+public counter what went wrong and arrange a safe way to hear back. You can
+choose [confidential pickup](05-safe-public-contact-and-notice.md) without a
+phone, account or fixed address. Staff give a usable reference, on paper
+if preferred, and help check the evidence. You need not identify the other
+person, obtain their papers or carry corrections between offices.
 
-**RUC01 — Keep a link only where the fact matters.** When an office obtains a
-fact from another body and materially relies on it for a covered decision or
-instruction, retain in the case the issuer, assertion and revision reference,
-lawful purpose, relevant fact period, date received and official responsible.
-The issuer keeps the minimum lawful means to reach each known material recipient.
-A recipient that lawfully forwards the assertion or a conclusion derived from it
-becomes responsible for its own downstream links. Preserve the relationship
-through calculations, extracts and decision handoffs. Use pairwise references
-and purpose-specific retention; a central resident profile or bulk collection
-is unnecessary. When a material use cannot be traced or reviewed, suspend that
-use for new adverse action and use authorized alternative evidence.
+## Where responsibility starts
 
-**RUC02 — Specify what changed and when it was true.** A competent source
-distinguishes a historical correction, a change effective from a stated time,
-an unresolved dispute, and a restriction or erasure with its own legal effect.
-Record separately the fact period, issue date and assertions superseded, with
-a protected reason and review route. A later-arriving message cannot restore a
-superseded assertion. Concurrent inconsistent notices go to human resolution.
-Use an authenticated, minimum-scope alert for each lawful recipient. Preserve
-usable paper or assisted channels and original dates. An alert can restrict
-reliance without revealing the corrected detail to someone who lacks authority
-to receive it.
+**RUC01 — Identify who made the match.** An office relying on another body's
+record must be able to explain why it applies to this person. Keep the issuer,
+assertion, revision, relevant period, date received, legal purpose, basis for
+the match and responsible officer in the case when material to a decision or
+instruction. Use limited references between the two offices. Each sender keeps
+the minimum lawful means to reach known material recipients, including those
+using calculations or extracts based on the record. Avoid a central profile.
+If a material use cannot be traced or reviewed, suspend it for new adverse
+action and seek authorized alternative evidence.
 
-**RUC03 — Protect the person while facts or receipt are uncertain.** At credible
-notice of a material error, the receiving officer checks the scope and stops
-unqualified adverse reliance before the next avoidable loss. Continue existing
-lawful benefits and unaffected duties. A genuine urgent exception requires
-independent evidence, existing statutory authority, reasons, time limits and
-expedited challenge. Do not infer a replacement fact, fresh entitlement or
-consent. Seek verification directly or use other lawful evidence. A confirmed
-urgent claim uses existing relief, including the applicable funded AP or sector
-route. Keep original filing, response and due dates. An outage or failed lookup
-does not shift the public burden onto the person.
+**RUC02 — Correct the mistake where it arose.** The office that made a false
+match owns that correction, including matches by a contractor. Confirmation
+that the original record is accurate leaves the match open to challenge.
+If offices disagree about where it happened, the deciding office must check
+the match itself and protect the person while tracing the error. It cannot
+require the issuer to change a true entry as a condition of relief.
 
-**RUC04 — Assign unresolved delivery to a named office.** The issuer tracks
-acknowledgment and routes an unanswered material alert to the recipient's
-designated continuity officer before the relevant harmful act or deadline.
-The receiving office searches live, executed and derivative uses of the
-affected assertion, including work held by contractors. Record confirmed
-dependence, independent grounds and unresolved links. A delivery confirmation
-proves delivery of the notice only. Where a lost or unauthorized link makes
-complete tracing impossible, narrow the exposed use, search lawful alternative
-records, give safe assisted challenge and record remaining exposure for
-independent review. Never disclose the fact through a blanket broadcast.
+Distinguish an error in the past from a later change, an unresolved dispute
+and a restriction or erasure. Record when the fact applied, when the correction
+was issued and which assertions it replaces, with protected reasons and a
+review route. An old message arriving late cannot revive a superseded entry.
+An officer resolves conflicting notices. Send each authorized recipient an
+authenticated warning limited to what they may use. Often “withdraw this
+match for April” suffices. Keep paper and assisted routes available.
 
-**RUC05 — Decide each legal effect and preserve direct challenge.** A named
-qualified officer reviews a materially affected open or completed administrative
-decision under the law and evidence for its original period. Record whether
-the correction changes the act or independent grounds sustain it. Give usable
-notice and fair reply where required. In covered prospective schemes, require
-an own-motion disposition of an adverse act materially affected by a confirmed
-historical error. Give the ordinary review period from usable notice of that
-new disposition for the corrected issue. Preserve earlier or broader routes
-under their own law. A source correction supplies no power to reopen a court
-judgment, rewrite third-party rights, impose retroactive liability or claw back
-a payment without independent lawful grounds and process.
+**RUC03 — Prevent the next avoidable loss.** On credible notice, the receiving
+officer checks the scope and stops unqualified adverse reliance in time.
+Continue existing lawful benefits and unaffected duties for each person.
+A genuine urgent exception requires independent evidence, statutory authority,
+reasons, time limits and expedited challenge. Seek direct verification or other
+lawful evidence. Infer no replacement fact, consent or fresh entitlement.
+Use the applicable funded urgent relief. Preserve original filing, response
+and due dates through any outage or failed lookup.
 
-**RUC06 — Execute the remedy and keep missed windows visible.** Trace changed
-instructions through the actual provider, registry or payer. Preserve separately
-the revised decision, restoration due, date and amount or service actually
-received. Avoid double payment or delivery of a single obligation and keep
-distinct duties separate. If restoration in time is no longer possible, the
-competent officer records the missed window and hands off any lawful substitute,
-backpay or compensation claim. Retain the original relief where still possible.
-A fixed record, notification or sent transfer cannot discharge an undelivered
-remedy. Keep that obligation and its owner open under [LX](../../C11/12/04-proactive-redress-and-missing-cases.md)
-or the applicable law.
+**RUC04 — Follow the warning.** The issuer of the affected assertion or match
+tracks acknowledgments. Reach the recipient's designated continuity officer
+before harm or a deadline if the usual route fails. The recipient checks open
+and completed cases, derived uses and contractors' instructions. Record actual
+dependence, independent grounds and unresolved uses. If a link is missing or
+unauthorized, restrict the exposed use, check lawful alternative records,
+offer safe assisted challenge and report remaining risk for independent review.
+A blanket broadcast would expose people to further harm and is prohibited.
 
-**RUC07 — Keep correction contestable and appropriately private.** People may
-submit contrary evidence or challenge suppression, misuse or omission at a
-reachable office without taking the message to each agency. The data supervisor
-can examine lawful use and trace failures. A competent administrative reviewer
-or court controls the merits and enforceable remedy within its jurisdiction.
-Allow protected review of originals and lawful audit without republishing the
-wrong record. Apply PD retention, erasure and legal holds to case links, copies
-and backups. Test restored systems for stale adverse instructions before use.
-AI may identify possible links and omissions. A model inference or match
-cannot establish a disputed fact, bind a review or certify delivery.
+## What must happen after the warning
 
-**RUC08 — Fund and test the whole duty before commencing a class.** Elected
-lawmakers specify covered transfers, scope, authorities, effective dates and
-appropriations. Assign paid correction, receiving, review and execution owners,
-including successors through vendor exit or local reorganization. Test delayed
-or conflicting notices, stale backups, privacy exposure, offline receipt,
-concurrent staff demand and actual remedy deadlines. Compare with direct
-verification and simpler evidence reuse. Hold a new use if its material errors
-cannot be reversed in practice. Keep existing protective duties, receipts,
-accrued claims and independent remedies under their governing law.
+**RUC05 — Decide each legal effect.** A named qualified officer reviews each
+materially affected administrative decision under the law and evidence for
+its original period. For a confirmed historical error, the office must revisit
+an affected adverse decision on its own initiative in covered schemes. Explain
+any independent grounds that still support it. Give each affected person
+separate safe notice and fair reply where required. The ordinary review period
+for the corrected issue runs from usable notice of the new decision. Preserve
+earlier and broader routes. Reopening a judgment, changing third-party rights,
+imposing retroactive liability or recovering payments requires separate lawful
+grounds and process. Apply the [civil registrar's safeguards](../../C08/29/02-death-and-correction.md)
+to any disputed merger of civil identities.
 
-[Two-office worked case](../../../settlement/public-record-correction-and-restored-rights/01-one-fact-two-public-decisions.md)
-· [Decision and migration](https://github.com/cunzhang-ai/AIcountry/blob/edition-1/research/2026-11-public-record-correction-and-restored-rights/decision-record.md)
+**RUC06 — Check actual restoration.** Follow the changed instruction to the
+provider, registry or payer. Record the revised decision, what is due, when
+and how much the person received and what remains missing. Avoid paying the
+same obligation twice. Keep distinct duties separate. If a deadline has
+passed, record the loss and pursue any lawful substitute, backpay or
+compensation while preserving original relief where possible. Keep a named
+owner for [outstanding relief](../../C11/12/04-proactive-redress-and-missing-cases.md)
+even after the office has corrected its records or sent a transfer.
+
+**RUC07 — Allow direct challenge.** The [first office](01-receipt-proof-and-public-responsibility.md)
+protects the date and follows the case until accepted. Take contrary evidence
+and complaints of suppression, misuse or omission. Verify identity before
+disclosing protected details. Protect each person's file while allowing
+lawful disclosure, independent audit and a fair defense through redaction or
+protected inspection of originals. The data supervisor examines information
+use and tracing failures. A competent reviewer or [ordinary court](02-finite-decisions-and-reviewable-omission.md)
+can address the decision and remedy within its powers, including urgent relief.
+Keep [data access, correction and retention duties](../../C02/07/03-access-correction-retention-and-objection.md)
+for links, copies and backups, including erasure and legal holds. The
+[evidence review deadlines](../../C11/11/01-material-use-and-review.md) and
+earlier applicable deadlines continue. AI can flag a link. It cannot settle a
+dispute, bind a reviewer or certify delivery.
+
+**RUC08 — Fund the duty before expanding record use.** Lawmakers specify
+covered transfers, powers, dates and appropriations. Pay for receiving,
+correction, review and execution, including after a vendor or office changes.
+Test delayed and conflicting notices, privacy, offline access, concurrent
+staff demand, [stale matches after restart](../../C11/09/09-shared-dependencies-and-safe-changes.md)
+and delivery deadlines. Compare the cost and error risk with asking for a
+single limited proof directly. Withhold a new use if its material errors
+cannot be reversed in practice. Existing duties, original receipts, accrued
+claims and independent remedies continue under their governing law.
+
+## Two people with the same name
+
+Assume a monthly basket and total recognized need of 100 units, no other
+resources and a mistaken match to 80 units of net earnings. Under the
+[proposed income formula](../../C05/06/02-resources-and-benefit-formula.md)
+the office deducted half of the earnings above 20. Jo received 70.
+
+1. Jo reports the shortfall at a counter and chooses to return for a private
+   reply. If food will run out tonight, the benefits officer must decide
+   [hardship protection](../../C06/19/02-income-and-provisional-protection.md)
+   before that happens. Waiting for the payroll inquiry would be too late.
+2. The payroll office confirms the wage entry. The benefits officer checks
+   the underlying references and finds that a namesake earned the money.
+   The officer withdraws the link, leaves the other worker's earnings intact
+   and warns only offices authorized to act on the affected match.
+3. Assume Jo's own verified earnings were zero and no advance was paid.
+   The corrected award is 100. The payer verifies Jo in person and confirms
+   the unpaid balance. A [staffed cash point](../12/04-independent-payment-and-receipt.md)
+   delivers 30. A repeat notice releases nothing further. Any loss caused by
+   the delay remains separately reviewable.
+
+**Change one fact.** Independent evidence shows Jo also earned and could use
+80 that month. The false link still has to go. With fair review, Jo's own
+wages support the original 70. There is no balance to release.
+
+[Another case involving two public decisions](../../../settlement/public-record-correction-and-restored-rights/01-one-fact-two-public-decisions.md)
+· [Original decision and transition](https://github.com/cunzhang-ai/AIcountry/blob/edition-1/research/2026-11-public-record-correction-and-restored-rights/decision-record.md)

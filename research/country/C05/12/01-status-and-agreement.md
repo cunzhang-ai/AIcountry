@@ -1,65 +1,130 @@
-# WL01–WL05: actual work creates rights, not a convenient label
+# Who counts as a worker?
 
-*Part of [C05/12](../12-work-contracts-and-collective-power.md); design 117 candidate.*
+*Edition 2 working proposal · WL01–WL05 · [Work contracts](../12-work-contracts-and-collective-power.md)*
 
-**WL01 — Protected scope.** Cover natural persons doing paid personal work in
-an employment or substantively dependent relationship, including public, domestic,
-agency, temporary, migrant and platform work. Fundamental equality, safety and
-civil protections also apply within their actual scope to independent enterprise;
-not every customer contract creates employee leave/pay. Care, ordinary income,
-residence and franchise are not conditional on paid work. Child-work restrictions,
-clinical consent, constitutional office mandates and actual foreign-law limits
-remain separate. No new general compulsory labor or immigration enforcement power.
-Unfamiliar future work/personhood claims remain visible for interpretation, not
-silently erased; replicated agents do not multiply a natural person's time or vote.
+**WL01 — Protected scope.** Cover people who perform work personally
+as employees or dependent workers, including public, domestic, agency,
+temporary, migrant and platform workers. Pay can be due even when an
+employer calls a shift unpaid. [Genuine volunteers](02-working-life-and-change.md)
+can stop freely. Independent businesses retain civil, equality and
+safety protections without making every customer an employer.
 
-**WL02 — Facts and a rebuttable presumption.** Once a claimant shows paid
-personal work for another undertaking and plausible direction/control, integration
-or economic dependence, presume protected employment unless the respondent proves
-actual independent enterprise on the balance of evidence. Examine real choice
-of work/price, organization, delegation, equipment/risk, continuity, integration,
-market access and freedom to serve others together. One client, flexible hours,
-a registered business or use of an agent alone decides nothing. An actual trade
-with its own independent business can rebut; a nominal substitution clause,
-platform account or consent form cannot waive the floor. Courts decide disputed
-status with original evidence, reply and assisted access, not an AI score.
+Care, ordinary income, residence and voting remain independent of employment.
+Keep protections for children, clinical consent, constitutional offices
+and limits on authority abroad. These rules grant no power to compel work
+or police immigration. Keep unfamiliar claims about work or personhood
+open for interpretation. Copies of an agent multiply nobody's hours or votes.
 
-**WL03 — Several parties need attributable duties.** Identify actual employer,
-labor-hire agency, host, payroll custodian and work director separately. A host
-undertaking that actually directs supplied labor is jointly responsible with
-the labor supplier for its due wages/time and site safety within actual control;
-worker receipt is reconciled once. Ordinary purchasing of a genuinely independent
-service does not make every customer a wage guarantor. Parent/group responsibility
-requires proved actual control, undertaking, evasion or other law, not a logo.
-A shell transfer cannot restart service or erase a real debt. AS person-directed
-service does not alone make a recipient an employer; its specific election,
-public duty and backing rules prevail. Source-law agency/contract liability and
-B10 duties remain even when employment status is contested.
+**WL02 — Who must show what?** The claimant shows personal work for
+another undertaking, which can include a trial under WL04, and a
+credible sign of direction, integration into its operations or economic
+dependence. A promise of wages, payment or a payroll entry is unnecessary.
+Then presume employment unless the respondent shows on the balance of
+probabilities that the person was running an independent business.
 
-**WL04 — Agreement with usable evidence.** Give accessible durable essential
-terms before work where feasible and no later than seven calendar days after
-start: parties, work/place, regular/payable hours, pay and deductions, leave,
-variation/termination, relevant collective terms and direct remedies. Provide
-translation/understanding support; oral or future-media agreements can prove work.
-Missing paper or a worker's copy does not defeat performed work or due wages.
-Recruitment/required trial work is paid where productive work/control is real;
-no fictitious volunteer label. Delegation needs actual scope and revocation;
-logging in, a generated reply or a helper's signature is not general assent.
+Consider who set the price, chose tasks, tools and methods, and bore
+the risk. Check continuity and real freedom to delegate and serve others.
+One client, flexible hours or a business registration alone decides
+nothing. A nominal right of substitution or a platform waiver cannot
+remove protection. Courts hear both sides with assistance and original
+evidence. An AI score cannot settle status.
 
-**WL05 — Stable default, bounded trials and finite purpose.** Employment is
-indefinite unless an actual objective finite task, absence replacement, training
-or season justifies a disclosed term. Normal same-function fixed-term service
-converts to indefinite at24 cumulative months or on the third renewal, whichever
-occurs first. A genuinely specified finite project, actual named absence or
-bounded training program can justify a longer term only on proved facts and
-an initially disclosed finite end; recurring ordinary demand, annual grant
-uncertainty or changing accounts is insufficient. No exception avoids fair reason,
-notice, accrued rights or challenge at termination. Artificial gaps within30 days
-and actual continuity through a controlled labor supplier count as service;
-longer sham breaks can also be proved. Necessary business closure remains possible.
+**WL03 — Who owes the wages?** Identify who hired, supplied, directed
+and paid the worker. A host directing agency work and the labor supplier
+are jointly responsible for wages and hours, and for site safety within
+their control. A worker can claim the full amount from either and collect
+it once. A customer buying an independent service takes on no general
+wage guarantee. Liability elsewhere in a group requires proof of control,
+an undertaking, evasion or another legal basis. A shell transfer cannot
+restart service or erase a debt.
 
-Probation is at most three calendar months for the actual role, with paid work,
-support/feedback and no reset by a new label or owner. Valid-reason, equality,
-union, wage and fair-hearing protection applies from entry, not only after a
-qualification period. A genuine new role can have a supported assessment without
-restarting the person's accrued service or stripping existing protection.
+Directing [personal assistance](../../C07/18-person-directed-assistance.md)
+alone does not make the recipient an employer. Keep its specific choice,
+public duty and backing rules. Agency, contract and B10 liability can
+apply even while employment status is in dispute.
+
+**WL04 — Terms people can keep.** Explain material terms before agreement.
+Give each worker a durable, accessible copy before work where feasible
+and within seven calendar days of starting. Include the parties, job,
+place, regular and payable hours, rate, payday, deductions, leave, changes,
+termination, collective terms and direct remedies. Provide translation
+and help as needed. A missing copy cannot cancel wages.
+Oral instructions or a shared demonstration can prove work. An agent
+can agree only within a revocable mandate. Logging in proves no agreement.
+
+## When does an interview become paid work?
+
+A conversation, an existing portfolio or a brief, proportionate simulation
+used only to assess skill can be unpaid. A bakery can ask an applicant to
+decorate a practice cake. Allow reasonable accommodation. Extra time an
+applicant needs for access does not turn the exercise into a shift.
+
+**Pay from the first required task for the business.** Covering a post,
+filling orders, doing required job training or being held ready for customers
+counts even if no customer comes or the candidate is sent home. A compulsory
+extended work session also counts if the employer discards the output.
+Consider repeated tests together. If a business uses a requested sample
+in its operations later, pay for making it. [Rights to reuse creative work](../../C11/07/01-authors-works-and-scope.md)
+still require their own basis.
+
+Count [preparation, waiting and handover](../10/01-hours-rest-and-disconnection.md)
+for that work. Apply the agreed lawful rate and all higher protections.
+If the parties set no valid rate, use ordinary entry pay for comparable duties
+at the workplace or, failing that, the local sector, subject to the
+applicable wage floor. Where the comparison is disputed, pay at least the
+undisputed amount including the floor for admitted hours. A court can
+determine reasonable pay from comparable work if local evidence fails.
+
+Use the next normal payday for that job. If there is none, pay within
+seven calendar days of the work. For a genuine simulation first put to
+business use later, that use starts the pay clock. A planned business
+use counts from the start of work. Keep earlier deadlines and the
+[monthly pay limit](../10/02-minimum-pay-and-bargaining.md).
+Use ordinary payroll and a pay statement. No trial permit is required.
+
+### How much does the bakery owe?
+
+Assume a 10-minute practice exercise ends. The baker then directs 10
+minutes of setup and 50 minutes filling orders. At an assumed ordinary
+entry rate of 18 currency units (CU) an hour, with no premium, gross
+wages are 18 CU.
+If the baker concedes only the 50 minutes, pay 15 CU on time. An
+applicant can take the missing 3 CU directly to [court or a work office](06-enforcement-and-wage-protection.md).
+A coworker can confirm the setup. The baker can answer and the judge can
+[seek relevant records](../../C08/13/04-access-evidence-and-public-decisions.md).
+If the judge finds the setup proved, collect the balance from the bakery
+and correct the [earnings record](../../C07/04/07-earnings-records-and-portable-correction.md).
+An order alone leaves the money outstanding.
+
+If the practice cake also goes on sale, all 70 minutes count and
+gross wages rise to 21 CU. If the applicant simply leaves after decorating
+a practice cake that stays out of production, wages are zero. These figures
+cover wages alone. Determine employment duration under WL05 and preserve
+[notice and dismissal rights](03-termination-and-redundancy.md) separately.
+Calling routine staffing a series of auditions supplies no finite purpose.
+
+Paying for every demonstration would simplify disputes but could close
+off a way for newcomers without credentials to show skill. Revisit the
+boundary if employers rotate unpaid candidates through ordinary work or
+qualified newcomers lose access. Compare actual pay and hiring in both groups.
+
+## How long does employment last?
+
+**WL05 — Employment normally continues.** Use a fixed term only for
+a real finite task, absence cover, training or seasonal work. Disclose
+the endpoint. Convert to indefinite employment at 24 cumulative months
+or the third renewal, whichever comes first. A specific project, named
+absence or bounded training program can justify a longer term only with
+proof and an end disclosed from the start. Annual grant uncertainty and
+recurring demand are insufficient. Fair reasons, notice, accrued rights
+and review apply even when the term ends.
+
+Count artificial gaps within 30 days and continuing work through a
+controlled supplier as service. Workers may show that a longer break
+was artificial too. A business can still close for genuine reasons.
+
+Probation lasts at most three calendar months in the role, with pay,
+support and feedback. A new name or owner cannot restart it. A genuinely
+new role can justify a fresh assessment while preserving accrued service.
+Equality, union rights, wages and the right to a reason and a fair
+hearing before dismissal apply from entry.

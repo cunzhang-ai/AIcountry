@@ -36,8 +36,10 @@ recipient and due date through a safe route. Keep direct assisted
 and independent review for missed cases as well as wrong awards.
 Use AP, PD, EV and the programme's substantive remedies. Correct
 a bad source with the original custodian and trace the material
-uses that need correction. Do not make the claimant carry a
-public record correction between offices. If a verified due
+uses that need correction. If a true record was [matched to the wrong
+person](../06/07-public-record-correction-and-restored-rights.md),
+the office that made the match must repair it. The claimant need
+not carry a correction between offices. If a verified due
 payment is blocked or misdirected, the payer and case owner
 preserve the original entitlement, use any lawful interim route
 and arrange safe restoration by the earlier useful time. Backpay

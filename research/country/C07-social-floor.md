@@ -25,6 +25,7 @@ People can seek help together or separately.
 ## Health and safety
 
 - [Health services and patient control](C07/05-health-service-and-patient-control.md)
+- [Keeping a clinic appointment after losing a phone](C07/05/08-waits-referrals-and-treatment-receipt.md)
 - [Population health and prevention](C07/08-population-health-and-prevention.md)
 - [Reproductive health and early life](C07/09-reproductive-health-and-early-life.md)
 - [Serious illness and end-of-life care](C07/10-serious-illness-and-end-of-life-care.md)

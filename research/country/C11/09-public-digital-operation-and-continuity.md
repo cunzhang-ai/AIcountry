@@ -2,12 +2,12 @@
 
 *DP01–DP103 · [C11 knowledge/AI](../C11-knowledge-culture-and-ai.md) · Proposed research law.*
 
-Retain useful plural task-mandated AI and sector authority. **Concretize the
-existing C04 shared digital-support function and C10 technical coordinator,
-with actual responsible appointments, admission/reliance, stop/restore duties
-and independent receiving.** Neither a new AI sovereign nor a national command
-platform is selected. A working application is useful only if its human/legal/
-physical service and challenge can continue through relevant failures.
+The office responsible for a service must be able to continue it without
+the software it uses. A shared support team can warn other offices about a
+fault. Each office decides how to protect people under its own authority.
+A person can report a missed payment without knowing which tool failed.
+[One phone number and two awards](09/09-shared-dependencies-and-safe-changes.md)
+shows why correcting just one record can leave the next person exposed.
 
 | Canonical part | Positive choice |
 |---|---|
@@ -32,56 +32,25 @@ physical service and challenge can continue through relevant failures.
 | [DP95–DP99. Shared advice and policy feedback](09/20-shared-advice-and-policy-feedback.md) | Test reinforcing decisions, independent observations, joint remedies and lawful sector authority |
 | [DP100–DP103. Standing independent public capacity](09/21-standing-independent-public-capacity.md) | Duty-owner ordinary operation and recurring budgets, separate court and election execution, and a test beyond finite cover |
 
-No national master credential, mandatory AI account/model, universal life log,
-central truth service, automatic new tax/benefit rule, cross-sector kill switch
-or novel cyber punishment. Support sharing never transfers an institution's
-case, publication, budget or court power. The selected arrangements can still
-fail through cost, common physical dependence, captured protectors or absent
-independent workers. Diversity is relevant only to the actual failure/control.
+## Where the powers stop
 
-[The finite country review](../../settlement/country-review-150/README.md) locates
-this positive gap within14 chapters and12 whole-goal requirements. It retains
-adequate current choices rather than declaring every topic missing. The largest
-remaining feasibility gap is the current whole-country source/capacity account,
-not another automatic digital subquestion. Actual country/source/adoption,
-qualified independence, useful service gains and better lives remain unverified.
+No one needs a national login, a particular AI model or a lifelong activity
+record. The support team has no master key, power to suspend unrelated
+services or authority to decide a claim. A software update creates no tax,
+benefit rule or criminal penalty. Courts, election officers and
+other public bodies keep their own powers through a [change of government](../C03/19-lawful-handover-and-actual-control.md).
+[Defense staff](../C10/12/03-voluntary-service-rights-and-handover.md)
+retain their chains of command. [General AI safety](10-general-ai-capability-and-public-control.md)
+has a separate remit. Each office must justify [how it uses information](09/16-public-scoring-and-purpose-limits.md)
+even when the information is true.
 
-[WF's conditional frontier](../C06/58-country-source-and-capacity-frontier.md)
-now follows through that research priority. It treats net task gains as unproved,
-retains actual paid review/fallback/peak costs and selects no DP-funded saving.
-The next source comparison qualifies income/tax/retirement and service increments.
+## What counts as a working alternative
 
-[DF civilian succession](../C10/12/03-voluntary-service-rights-and-handover.md)
-retains actual sector command/record/pay/credential duties without a national
-master key or vendor/Chief election veto. Bounded technical support and actual
-lawful accepted receivers remain; an AI order/copy supplies no military mandate.
-
-[GA upstream safety](10-general-ai-capability-and-public-control.md) is a distinct
-proposed civilian technical-safety remit. The DP Director gains no private-AI
-licensing, GA decision or universal shutdown power. Public model controllers
-meet the same GA floor; sector restoration and existing due claims remain.
-
-[HT practical handover](../C03/19-lawful-handover-and-actual-control.md)
-separates expired access, newly issued scoped authority, tested recovery
-and actual service. The DP support role receives no master credential
-or authority to recognize a government.
-
-[Design220](../../settlement/public-ai-exit/README.md) tests exit without supplier
-cooperation. A lawful independent service core preserves first receipt, payment
-and human review even when the optional supplier can no longer operate.
-
-[LX public rules](12-public-rules-and-verifiable-implementation.md)
-adds independently derived legal tests, the case trace and affected-case
-correction. A safe exit path still needs the correct law and proof.
-
-[CRD scoped credentials](13-scoped-credentials-and-public-access.md)
-specifies shared-issuer suspension and original proof under continued
-sector authority. Keep DP reporting, restoration and service duties.
-
-[HC05–HC10](05/01-ai-and-succession-of-public-competence.md) conditions
-material workforce or learning-capacity reductions on a usable
-successor path. Use DP for the task-specific gain and ordinary reliance
-decision, and carry paid mentor and review capacity into its actual cost.
-
-[ASI01–ASI08](09/16-public-scoring-and-purpose-limits.md) applies purpose limits to
-cross-office labels and checks separate lawful evidence and simultaneous relief.
+Test [supplier exit](../../settlement/public-ai-exit/README.md) while people
+are filing claims and receiving money. Give staff [a way to check proof](13-scoped-credentials-and-public-access.md)
+and [apply the right rule](12-public-rules-and-verifiable-implementation.md)
+without the failed supplier. Two contractors who both need the same
+unavailable worker leave a service uncovered. Pay for [training and cover](05/01-ai-and-succession-of-public-competence.md)
+before cutting staff. The [country review](../../settlement/country-review-150/README.md)
+and [resource comparison](../C06/58-country-source-and-capacity-frontier.md)
+establish no savings that can pay for these duties.

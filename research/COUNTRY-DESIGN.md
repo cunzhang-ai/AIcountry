@@ -14,7 +14,8 @@ next contest possible. [First principles](country/C01/01-design-premises.md)
 When rights are secure, give extra weight to a [first independent option](country/C01/02-social-commitments.md).
 A meeting room can mean a shorter walk for one group and the first chance
 to meet without a sponsor listening for another. Elected bodies must explain
-the tradeoff. People can contest the facts.
+the tradeoff. If neighbors object to a political meeting, the court can
+[address a proven disturbance](country/C01/01-design-premises.md) while protecting the right to meet.
 
 ## Who governs
 
@@ -23,10 +24,11 @@ list and may favor a candidate on it. Independents can stand alone. Seats
 follow the proportional [Sainte-Laguë rule](country/C03/13/02-national-vote-entry-and-count.md)
 without a percentage threshold. National voting starts at 18 for citizens,
 including those abroad, and for noncitizens after one continuous year of
-habitual residence. A previously qualified resident can regain the vote
-on genuine return. Local elections require six cumulative months of
+habitual residence. A previously qualified resident can regain the vote on genuine return. Local elections require six cumulative months of
 residence in the country and a genuine local home. Someone without a fixed
-address can prove the connection. [Membership and standing](country/C02-membership-and-rights.md)
+address can prove the connection. [Mass objections](country/C02/03-political-membership.md)
+cannot force every voter into a separate appeal. Each list can [observe the count](country/C03/13/05-receipt-count-and-vacancies.md)
+and challenge discrepancies against independent originals.
 
 **The Assembly chooses the prime minister.** A majority of all seats can
 elect a government, replace it or dismiss it. If no majority forms in 21
@@ -59,13 +61,16 @@ The council still decides whether to offer that choice.
 
 ## What people can count on
 
+[Noor loses a phone on rent day](country/C13/27-a-stolen-phone-and-rent-due.md).
+The bank must restore a credibly disputed unauthorized debit provisionally by the end of the next working day unless there is specific evidence of claimant fraud. The benefits officer must act earlier if food or shelter is at risk. A missed reminder alone cannot cancel an accepted clinic visit.
+
 | In ordinary life | When something goes wrong |
 |---|---|
 | **Home and income.** Keep control of personal money. Income support considers what the individual can actually use. A partner's control of a bank account matters. | Ask for confidential payment, housing and legal help without a partner's permission. [Independent resources](country/C05/06-income-floor-and-safe-resources.md) |
 | **Health and care.** A public clinical service provides a dependable network alongside qualified alternatives. Patients control consent. Local authorities arrange home support. | An office must justify renewed proof. A routine review cannot interrupt ongoing help. If two towns refuse a visit after a move, a [national duty officer](country/C04/09/04-funding-portable-essential-support.md) can book it directly under a funded law. [A missed meal](country/C07/01-effective-access.md) |
 | **Learning and culture.** Every child has a public school place and a voice. Protect criticism of the state and room for different ways to teach, create and associate. | Challenge exclusion, demand an accessible place or show equivalent learning outside school. Keep libraries and public knowledge reachable. [Education](country/C07/06-education-and-learning-power.md) |
-| **Work and retirement.** Choose work, organize, bargain and refuse unsafe hours. Basic old-age support sits alongside pooled earnings insurance and credits for care. | Enforce wages, challenge retaliation and correct missing contributions even after an employer fails. [Work](country/C05-economy-and-work.md) · [Pensions](country/C07/04-retirement-security.md) |
-| **Privacy and public help.** Use an office, an advocate or a tool of your choosing. Nobody has to keep a national profile to get a hearing. | The first authorized office keeps the filing date and follows the transfer. Ask for independent review of delay. [Administration](country/C04-public-administration.md) |
+| **Work and retirement.** Choose work, organize, bargain and refuse unsafe hours. Basic old-age support sits alongside pooled earnings insurance and credits for care. | Claim pay for a [productive trial shift](country/C05/12/01-status-and-agreement.md) even without a payslip. Challenge retaliation and correct missing contributions after employer failure. [Work](country/C05-economy-and-work.md) · [Pensions](country/C07/04-retirement-security.md) |
+| **Privacy and public help.** Use an office, an advocate or a tool of your choosing. Nobody has to keep a national profile to get a hearing. | The first authorized office keeps the filing date and follows the transfer. The office that [matched the wrong records](country/C04/06/07-public-record-correction-and-restored-rights.md) must fix the link. Ask for independent review of delay. [Administration](country/C04-public-administration.md) |
 
 ## Law, safety and the power to compel
 
@@ -83,11 +88,12 @@ discrimination and compensation. A remedy remains open until someone
 executes it. For [ordinary theft](country/C08/03-criminal-justice-and-custody.md),
 return the goods promptly when safe, preserve the defense and offer a
 civil claim. No prison for ordinary theft or remand for theft alone.
+[Returning a phone](country/C08/15/07-proceeds-records-and-limitation.md) gives no permission to search it.
 [Everyday justice](country/C08-everyday-law-and-justice.md)
 
 Civilian leaders direct defense. The Assembly must approve sustained
 campaigns and material treaty commitments. Lawful rescue continues during
-political disputes. Refuse to [block lawful civilian supplies](country/C10/02-external-relations-and-migration.md)
+political disputes. Rescue crews [reach people who cannot call](country/C10/13/02-accessible-dispatch-and-ordinary-readiness.md). Refuse to [block lawful civilian supplies](country/C10/02-external-relations-and-migration.md)
 to a neighbor as the price of our own access. Officials closing several routes to a protest must
 bring the combined effect before a court while arranging safe access.
 [Public safety and external duties](country/C10-safety-and-international-relations.md)
@@ -122,18 +128,14 @@ infrastructure. [Restore essential access](country/C09/11-safe-infrastructure-an
 
 ## How people change it
 
-Two towns can let [AI assistants exchange offers](country/C12/01-plural-communication-and-mediation.md)
-to find a schedule neither could deliver alone. Staff check actual access
-and local authorities decide whether to adopt the plan.
-A group can demonstrate a problem in a shared simulation, keep different
-interpretations and change its mediator. Representation needs a mandate.
-A thousand copies of an agent still have no vote. Public staff can reuse
-approved clerical tools within scope. When a tool starts deciding whose
-case gets heard, the office must stop that use and restore access.
-[Public AI](country/C11/02-public-ai-capability.md) · [Shared choices](country/C12/01-plural-communication-and-mediation.md)
+Two towns can let [AI assistants exchange offers](country/C12/01-plural-communication-and-mediation.md) to find a timetable neither could deliver alone.
+Staff check actual access. Local authorities decide. For [housing repairs](country/C13/25-repairing-occupied-homes.md),
+residents can demonstrate why a plan leaves no safe way home and change the mediator.
+Representation needs a [revocable mandate](country/C12/02-agent-mandates-and-public-acts.md). Copies confer no votes.
 
-For [housing repairs](country/C13/25-repairing-occupied-homes.md), residents can
-correct a plan that passes automated checks but leaves no safe way home.
+[Public staff](country/C11/02-public-ai-capability.md) may reuse approved clerical tools within scope.
+Stop a tool that decides who gets heard. Correct affected decisions and [test for repeat mistakes](country/C11/09/09-shared-dependencies-and-safe-changes.md).
+A [successor office](country/C14/02/04-award-transfer-and-linked-rights.md) must also check outstanding notices before sending them.
 
 National electors can place [proposals](country/C03/16-public-national-initiatives.md)
 before the Assembly. Once signature collection opens, the sponsor cannot

@@ -23,15 +23,55 @@ affected holders and defense a meaningful chance to inspect and object.
 Use a reliable record where it permits a fair challenge. A charge or
 pending trial supplies no independent reason to keep the original.
 
-For disputed possession, a need for physical testing or delay, give
-reasons and immediate access to the [ordinary court](../13/05-orders-execution-and-collective-claims.md).
-The custodian must justify any continuing hold under existing lawful
-authority and show why a copy or supervised inspection would fail. Set
-an expiry and review before loss of essential use. Protect third parties
-under [property law](../26-property-transfers-and-secured-credit.md).
+**Who must go to court?** If possession is disputed, someone objects
+to continued retention or delay threatens essential use, the public
+custodian must immediately seek directions from the [ordinary court](../13/05-orders-execution-and-collective-claims.md).
+For any delay, including physical testing, explain the reasons, record
+the deadline for essential use and give affected people immediate court
+access [in person or through a representative](../13/04-access-evidence-and-public-decisions.md).
+The duty judge considers urgent relief before that loss and within
+24 hours of the request at the latest. The custodian must show lawful
+grounds and why a narrower record or supervised inspection would fail.
+
+Filing alone never extends a hold. Return an item offered for inspection
+to the person who brought it once permission ends unless separate lawful
+authority applies. A judge ordering temporary
+custody must specify the recipient, expiry and review before essential
+use is lost. [Property law](../26/01-rights-transfer-and-shared-property.md)
+protects third parties.
 No forced seizure, final title decision by police or new forfeiture power
 follows. Correct a wrongful release or retention and verify restoration
 and [compensation for proven loss](../13/03-wrongs-and-accountable-defendants.md).
+
+**A missing phone before a shift**
+
+Suppose Jo reports a theft at noon. A location estimate points to a
+building with six flats. Record its time and uncertainty. There are
+no grounds to search the flats. Arrange contact with Jo at the desk.
+A finder hands in a phone from a nearby bus stop. An external serial
+number matches Jo's purchase record and a distinctive repair matches
+a dated workshop slip. There is no competing claim or need to keep the
+original. Record condition and handover before Jo's shift at four.
+[No search of messages](../12/03-investigation-and-liberty.md) or
+proof of theft is needed. A different serial number would require
+checking the mismatch before release.
+
+**Suppose a buyer brings it in instead.** They say they bought the
+phone from Jo and offer it for inspection only. Jo disputes the sale.
+The custodian seeks immediate directions and cannot keep the phone
+after permission ends without lawful authority. Suppose the court hears
+both sides and independent records establish an agreed sale and delivery
+by Jo. Restore the buyer's possession despite Jo's older receipt.
+Correct any stolen-item alert and confirm that recipients acted.
+A mistaken report alone proves no fabrication. A sale by a stranger
+without title or authority would give the buyer a claim against the
+seller without displacing Jo's ownership.
+
+These are illustrations. A fast return can lose evidence. Test whether
+funded duty courts and defense advisers can handle simultaneous disputes
+before work is lost. Compare missed shifts, wrongful handovers and lost
+defense evidence with review only when a claimant asks. A missed deadline
+must remain visible even if the handset comes back later.
 
 **Q11 — Records and usable reintegration.** On acquittal, noncharge or
 termination without conviction, cease routine adverse disclosure and correct

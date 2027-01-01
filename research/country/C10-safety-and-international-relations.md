@@ -9,6 +9,11 @@ no one power to compel treatment, disperse dissent or use lethal force.
 Each intervention needs its own legal grounds. Help continues after the
 exceptional command ends.
 
+**Who checks on people who cannot call?** When a warning may miss an
+exposed area, the [local shift officer](C10/13/02-accessible-dispatch-and-ordinary-readiness.md#when-nobody-can-call)
+sends help while there is still time to leave. An unanswered door alone
+gives no right to enter. See [how a second crew changes a pickup](C10/13/07-accessible-evacuation-and-protected-transport.md#the-last-safe-pickup).
+
 A government can silence a meeting by closing one route after another.
 [Repeated closures](C10/01/02-declaration-expiry-and-ordinary-law.md#when-closures-block-public-dissent)
 now put the burden on officials to bring the combined loss before a judge
@@ -25,33 +30,30 @@ shows what that choice costs and who bears the risk if talks fail.
 
 ## Contents
 
-1. [Ordinary public safety, disaster response and emergency limits](C10/01-public-safety-and-emergencies.md): RX01–RX26 covers rights, expiry, ordinary services, independent review and delivery of remedies.
-2. [Diplomacy, treaties, trade, migration and external responsibility](C10/02-external-relations-and-migration.md).
-3. [Defense, intelligence and war authorization](C10/03-defense-intelligence-and-war.md).
-4. [Cyber incidents and recovery](C10/04-cyber-incident-and-recovery.md).
-5. [Customs and border clearance](C10/05-customs-and-border-clearance.md).
+### Keeping people safe at home
 
-6. [Legal cooperation and protected transfer](C10/06-legal-cooperation-and-protected-transfer.md), with justice/diplomatic receiving, independent courts, rights and actual source/partner limits.
+- [Civil rescue](C10/13-civil-rescue-and-incident-command.md) covers accessible dispatch, command, shared crews and transport.
+- [Ordinary health and hazard protection](C10/11-ordinary-health-and-hazard-protection.md) sets limits on entry, evacuation and force.
+- [Emergencies](C10/01-public-safety-and-emergencies.md) explains what expires and how people challenge harmful decisions.
+- [Cyber incidents](C10/04-cyber-incident-and-recovery.md) covers responsibility for restoring services.
 
-7. [Atrocity prevention and control of our own force](C10/07-atrocity-prevention-and-legal-control.md), with actual command records, independent source custody, child receiving, human target decisions and no hidden detention authority.
+### Crossing borders
 
-8. [Conflict custody and civilian control](C10/08-conflict-custody-and-civilian-control.md), with independent liberty review, external source custody, paid capacity and succession without renewed war powers.
+- [External relations and migration](C10/02-external-relations-and-migration.md)
+- [Membership, admission and reception](C10/09-membership-admission-and-reception.md)
+- [Consular service and safe return](C10/16-consular-service-and-safe-return.md)
+- [Customs and border clearance](C10/05-customs-and-border-clearance.md)
+- [Responsibility for purchases abroad](C10/14-cross-border-buying-and-responsibility.md)
+- [Legal cooperation and protected transfer](C10/06-legal-cooperation-and-protected-transfer.md)
+- [Democratic approval of treaties](C10/15-democratic-treaty-commitments.md)
 
-9. [Membership, admission and reception](C10/09-membership-admission-and-reception.md), connecting MB entitlements, actual entry/receiving, portable status and bounded removal.
+### Controlling state power
 
-10. [Civilian assessment and intelligence limits](C10/10-civilian-assessment-and-intelligence-limits.md): IA/IL/IE positive warning/data/source, protected careers/committee/courts and an explicit prospective exit from standalone noncriminal covert powers.
-
-11. [Ordinary health and hazard protection](C10/11-ordinary-health-and-hazard-protection.md): HP01–HP24 targeted source/court/liberty, voluntary bodily procedures, specific place/general-rule/force boundaries, actual paid support and transition.
-
-12. [Civilian defense and service](C10/12-civilian-defense-and-service.md): DF01–DF20 actual public employer/Chief, civilian appointment and source, no military commercial estate/command criminal forum, finite voluntary duties/exit and paid lawful succession; no new force/war power.
-
-13. [Civil rescue and incident command](C10/13-civil-rescue-and-incident-command.md): RC01–RC33 local public rescue, accessible dispatch, bounded command, paid shared reserves, protected donor service and safe receiving.
-
-14. [Commercial buying and responsibility across borders](C10/14-cross-border-buying-and-responsibility.md): BC01–BC20 own-conduct prevention/causal repair, reasonable linked-risk response, safe direct claims, express existing-officer civil functions and responsible exit; no blanket chain guarantee/import ban/new crime.
-
-15. [Democratic treaty commitments](C10/15-democratic-treaty-commitments.md): TR01–TR12 exact elected approval, controlled provisional use and amendment, lawful external notice and funded continuity.
-
-16. [Consular service and safe return](C10/16-consular-service-and-safe-return.md): CSL01–CSL04 accessible assistance, ordinary and urgent documents, host-country limits and funded return.
+- [Defense, intelligence and war authorization](C10/03-defense-intelligence-and-war.md)
+- [Civilian defense and voluntary service](C10/12-civilian-defense-and-service.md)
+- [Intelligence gathering, warning and oversight](C10/10-civilian-assessment-and-intelligence-limits.md)
+- [Preventing atrocities and controlling our own forces](C10/07-atrocity-prevention-and-legal-control.md)
+- [Custody during conflict](C10/08-conflict-custody-and-civilian-control.md)
 
 These topic files form one canonical C10 chapter. The
 [integrated design](../COUNTRY-DESIGN.md) and [status register](../DESIGN-STATUS.md)

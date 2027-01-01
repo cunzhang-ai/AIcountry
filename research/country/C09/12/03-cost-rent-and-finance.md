@@ -1,6 +1,6 @@
 # H11–H15: cost rent, individual affordability and actual payment
 
-*Part of [C09/12](../12-secure-housing-and-repair.md); design91 proposed package.*
+*Part of [C09/12](../12-secure-housing-and-repair.md) · Proposed housing law*
 
 **H11 — Show the whole price.** Each cost-rental cohort has audited acquisition
 and title, development, management, maintenance, utilities, tax, vacancy/loss,
@@ -32,28 +32,49 @@ distinct. An audited cost rent may still be unaffordable. Explicit assistance
 or capital subsidy, with a real source, bridges that difference; an assumed
 rent discount does not. A rise in income may change lawful personal assistance,
 not terminate the secure lease or force private money pooling. For H cost rental, rent review is
-at most annual with90 days' notice, the audited calculation and independent
+at most annual with 90 days' notice, the audited calculation and independent
 challenge before an unlawful increase is enforced. No automatic market reset.
 If lawful costs rise beyond affordable receipts, the elected owner must choose
 funded subsidy, finance/operating revision or a lawful supported transition;
 an executive cannot silently cut repair, seize deposits or reset old rights.
 
-**H14 — Correct arrears before possession.** Reconcile actual bills, credited
-receipts/deposits, defects, lawful abatements, assistance due and each person's
-usable resources. Offer a workable repayment plan after protected needs and
-correct delayed public payments; inability is not fraud or a criminal offense.
-Advances to a lawful landlord count as the same housing receipt for the
-specified bill, with a separate public recovery claim. Expected recovery is no
-cash source. Court-ordered escrow/setoff uses actual matched amounts and records;
-do not pay the landlord twice or impute a disputed transfer as tenant income.
+**H14 — Correct arrears before possession.** In any covered tenancy,
+check the rent actually due, receipts, deposits, defects, abatements,
+assistance and each person's usable resources. A [public programme's
+binding share](../18/05-rental-entry-and-lawful-income.md) stays its
+debt if it pays late. Offer a feasible repayment plan after protected
+needs. Inability to pay is no crime and proves no fraud. Never count
+a disputed transfer as available income.
 
-A court can ultimately order possession for unresolved arrears after these
-steps and funded receiving/support efforts, subject to proportionality and
-appeal. Neither a tenant nor a private owner must become the state's indefinite
-unpaid shelter source. During an actual funding/stock failure, use bounded
-judicial interim protection and the prior elected scarcity route, name both
-the person's unmet housing claim and the owner's uncompensated loss, and retain
-debt/remedy claims. Missing capacity does not fabricate payment or possession.
+**If a rent transfer goes missing**, each side can ask its provider to
+trace the amount, date, intended recipient and status, including in
+person or by assisted contact. Share only the facts needed to match
+the bill. Neither side owes the other a full account statement. Apply
+[M06 payment deadlines and correction](../../C06/24/03-client-property-and-payments.md).
+A credible report warrants checking. A pending instruction alone proves
+neither receipt nor default.
+
+Where a provider accepted a properly funded instruction to the right
+recipient in time for promised delivery by the due date, exclude delay
+attributable to the provider from late charges and grounds for possession.
+Keep the principal open until legally discharged. Pay any other
+undisputed amount on time. Once failure is confirmed, arrange prompt
+payment by a usable route or assess the remaining shortfall. A fresh
+provisional credit alone cannot show the original instruction has stopped.
+[Follow a missing payment](../25/05-household-arrears-and-essential-continuity.md).
+
+Either party can go directly to court for evidence, interim relief,
+escrow or a decision on the amount due, including when the provider
+misses its deadline. Match any escrow or setoff to the verified bill. No automatic stay follows a report. Credit a paid
+advance to the landlord once against the same bill and separate the
+public recovery claim. Expected recovery cannot finance the advance.
+
+After these steps and funded efforts to secure suitable housing, a court
+may order possession for unresolved arrears, subject to proportionality
+and appeal. Where funds or homes run short, use bounded judicial relief
+and the existing elected process for shortages. Record the resident's
+unmet housing claim and the owner's uncompensated loss. Preserve both
+parties' remedies. Neither must finance public shelter indefinitely.
 
 **H15 — Landlord failure does not erase a home or a creditor.** New public
 funding/security contracts preserve the H06 rental-use obligation, lawful

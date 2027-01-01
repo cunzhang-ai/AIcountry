@@ -1,93 +1,90 @@
-# EL09–EL12: an actual local electorate, council and replaceable executive
+# EL09–EL12. How a council takes office and leaves it
 
-*Part of [C03/13](../13-equal-franchise-and-usable-elections.md); design111 candidate.*
+*Edition 2 working proposal · [Equal franchise](../13-equal-franchise-and-usable-elections.md)*
 
-**EL09 — Ordinary local reference.** Select one municipality-wide proportional
-council ballot under EL06–08, with n in place of N and its actual local electorate.
-Party/civic/one-person lists have identical entry/consent/support/count and paid
-PC minimum rights. No mayoral personal-seat exception or mandatory ward track.
-Existing protected autonomy/minority arrangements need their own affected-public/
-constitutional source; this default cannot abolish them by a map update.
+**EL09 — One council for the whole municipality.** Apply the [same list
+ballot, entry and count](02-national-vote-entry-and-count.md) to the local
+electorate. Party, civic and one-person lists share entry rights and minimum
+campaign support. The council chooses its chair. No mayor gets an extra
+seat. Protect existing autonomy and minority arrangements under the
+applicable constitutional rules.
 
-The candidate initial charter's size schedule is9 seats for E_ref≤10,000,15 for
-10,000<E_ref≤100,000,25 above100,000; if positive E_ref is smaller, n=E_ref.
-E_ref is the verified positive local reference electorate fixed in the founding/
-lawful charter process before call, with source, public representation/workload/
-cost reasons and court correction. This normative schedule does not prove adequate
-oversight in a large city or legitimate staffing in a tiny place. Once called,
-no roll correction/turnout changes n or the current majority/quorum. Missing
-source or too few willing nominees is nonreadiness, not permission to fabricate
-members or disfranchise residents. Later size revisions need prospective law,
-public reasons/rights review and RR protected succession, not an office's convenience.
+The proposed initial charter sets the following sizes.
 
-**EL10 — Boundaries are authority, not a database operation.** Ordinary local
-boundaries/competence follow C04's affected proposal/evidence/negotiation and
-Assembly statutory decision with local participation, shared tax/service/land/
-rights/creditor incidence and direct ordinary/CJ review in their actual scope.
-Protected status/sovereignty follows C14 and distinct rights-holder assent, not
-an ordinary national majority or this election chapter. Publish a proposed
-ordinary map at least12months before the first affected call; new arrangements
-cannot serve incumbent self-dealing under RR. Continue existing lawful areas
-when a proposal is unadopted. No ministry, EA officer, vendor or AI can redraw a
-municipality to change likely votes or move people to establish a majority.
+| Verified local electorate before the call | Council seats |
+|---|---:|
+| 1 to 8 | One per elector |
+| 9 to 10,000 | 9 |
+| 10,001 to 100,000 | 15 |
+| Over 100,000 | 25 |
 
-Before call, every genuine domestic home has one actual applicable council
-assignment or a disclosed lawful joint/self-government arrangement with its
-representation/source rights. A gap has direct remedy; it is not consent to no
-local vote. New housing, shelter and displacement cannot be left off a database
-map. One municipal vote is not a claim to a national territorial seat. Loss of
-ward guarantees under this reference is a real representation tradeoff, not
-proof that national PR or an efficient service geography protects local identity.
+The charter process fixes the positive reference electorate and full
+seat count `n` before the call. Publish the evidence, cost, workload and
+representation analysis for public and judicial challenge. Corrections to
+the roll and turnout cannot change the size mid-contest. Preserve voting
+rights if the source is missing or too few people stand. Report vacancies
+and any failure to form a council. A small place may have no viable quorum
+and a large city may need more members. Changes require prospective law,
+public reasons and protection against incumbent manipulation.
 
-**EL11 — Four-year local mandates and a lawful chair.** Prior law fixes local
-ordinary P at four-year intervals and V=P−14, with PC10's call/entry/support
-calendar. Joint election dates may save proved cost but cannot be changed after
-call or chosen by an incumbent for advantage. New council first sitting is P+14;
-without proven lawful mandates no provisional total creates members. Actual
-EA unresolved-result/ordinary-court duties continue, not a timer-elected council.
-The law preassigns a qualified career clerk to convene and record; the clerk
-cannot legislate, choose a chair or lower full n/quorum.
+**EL10 — Who can change the boundaries?** Use [territorial decision
+rules](../../C04/02-territorial-self-government.md) for evidence, participation by
+affected communities, negotiation, review and a statutory decision by the
+Assembly. Account for taxes, debt, public land, services, creditors and
+rights. Protected status and sovereignty require separate consent under
+the constitutional process.
 
-Council elects its chair/executive lead by more than half full n within21days
-from first sitting/vacancy. Then use C03/06's bounded minority-toleration method:
-open member nominations, named candidate ballot, highest support at least ceil(n/4),
-then separate rejection test; more than half full n rejects. Public runoff for
-a support tie, no chair's casting vote or repeated rejected nominee. Four lawful
-rejections or no lawful candidate by day30 automatically triggers a whole-council
-repeat closing within90days under EL20. Same qualified prior-law deputy/clerk
-conducts a withheld required vote, with direct useful-time court/execution.
-An actual recorded investiture confers office without a minister's appointment.
+Publish any proposed ordinary map at least 12 months before the first
+affected call. Until adoption the existing lawful map stands. No ministry,
+election official or software provider can alter it to favor a party.
+Before the call assign every actual home, including new housing, to one
+council or a lawful shared arrangement with defined representation.
+Give direct relief for omissions and protect [displaced residents](07-voting-through-displacement.md).
+A single municipal constituency can leave neighborhoods without their own
+member. Compare ward representation if some places repeatedly lack a voice.
 
-Council may replace the chair at once by electing another with more than half
-full n, or dismiss by that majority and reopen formation. Ordinary legislative
-quorum is more than half full n; ordinary decisions need more than half those
-present, no casting vote, and tax/appropriation/material new commitments require
-more than half full n and their existing substantive law. Absence/abstention
-is not assent. Chair cannot dissolve the council at will or create local tax/
-coercion powers. Its accountable career administration implements actual law.
+**EL11 — Four years and a replaceable chair.** Prior law fixes the close
+of ordinary polls every four years. Voting starts 14 days before close.
+Use the campaign calendar for that date. Joint elections may save costs.
+Incumbents cannot change dates for advantage or after the call. The first
+sitting falls 14 days after close. Only proven mandates count. The
+preassigned career clerk convenes and records the sitting. If a vote is
+blocked, the designated deputy or clerk convenes it under prior law.
+Direct court review and enforcement remain available.
 
-**EL12 — Expiry/annulment does not revive an old legislature.** Outgoing/local
-invalidated chair is a limited caretaker for due law, judgments, existing essential
-contracts and narrowly prior-authorized safety duties only, with no legislative
-vote from a vacated mandate, new policy, senior patronage or new emergency power.
-If no lawful chair/deputy exists, career officers perform their own continuing
-acts, not an invented political investiture. Full annulment vacates affected
-new mandates prospectively; no predecessor council returns. An actual partial
-annulment preserves only lawfully severable members under fixed n and courts.
+- Within 21 days of the first sitting or a vacancy, elect the chair by
+  more than half of all seats. The recorded vote confers office directly.
+- If that fails, use the [minority procedure](../06-government-formation-and-caretaker.md).
+  Members nominate openly. The leading named candidate needs at least a
+  quarter of all seats, rounded up. Resolve a tie by public runoff. Hold
+  a separate rejection vote. The candidate takes office unless more than
+  half of all seats vote against. On rejection, test the next eligible
+  candidate in order. No casting vote or repeated rejected nominee.
+- Four lawful rejections or failure to find a lawful chair by day 30
+  triggers the [automatic repeat poll](05-receipt-count-and-vacancies.md).
+  The chair cannot dissolve the council. A majority of all seats may
+  replace the chair at once or dismiss the chair and reopen formation.
 
-Repeat/early/supplemental local members serve only the original remaining term;
-no failure restarts four years or extends a caretaker's substantive powers.
-If fixed term expires before a new lawful result, expose absence of democratic
-legislative authority; source law's bounded essential-career duties continue.
-Courts can enforce exact source/record/payment/handovers, not become the council
-or invent cash/force. Existing local obligations and individual claims survive.
+More than half of all seats must be present for a quorum. Internal
+decisions take more than half of those present. Taxes, appropriations,
+material commitments and [externally binding general rules](../14-local-law-and-public-control.md)
+require more than half of all seats and the applicable substantive
+authority. Abstentions give no support. No chair can break a tie,
+create tax or coercive powers or displace the career service's legal duties.
 
+**EL12 — After expiry or annulment.** An outgoing chair or one whose
+mandate is annulled has only caretaker powers for existing law, judgments,
+essential contracts and narrowly authorized safety duties. No vote on a
+vacated mandate, new policy, senior patronage or new emergency power.
+Without a lawful chair or deputy, career staff carry out their own duties.
 
-[LR09](../14-local-law-and-public-control.md) expressly adds full statutory-n
-approval for every externally binding local general rule, including ordinance
-and delegated criterion, with its own input/making/commencement. EL11’s ordinary
-internal procedure remains otherwise. This is a special prospective source-law
-choice, not a changed count, actual rule or vote supplied by the clerk.
+Annulment ends the affected mandates prospectively. Only legally separable
+valid mandates survive. No previous council returns. Repeat, early and
+supplementary winners serve the remaining term. If the term expires
+without a lawful result, disclose the gap in elected authority. Courts
+can enforce existing duties, access to records, payments and handover.
+They cannot vote for the council or create missing funds. Individual
+claims survive.
 
 [LRC01–LRC05](08-local-council-recall.md) gives the local electorate
 a bounded route separate from EL11 council confidence. A successful

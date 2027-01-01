@@ -2,18 +2,49 @@
 
 *Part of [civil rescue](../13-civil-rescue-and-incident-command.md).*
 
-**RC06 — Public continuous emergency intake.** The local Civil Rescue Service
-arranges free, continuously staffed emergency intake/dispatch, with an actual
-responsible shift officer, reachable alternative during outage and qualified
-sector receiving. Shared dispatch with other localities/sectors is possible;
-no compulsory new call-center corporation or invented universal telephone number.
-Provide usable voice/text, supported sign/interpretation, accessible in-person/
-relay and future compatible methods; speech, literacy, a device, account, digital
-ID or ability to describe a technical incident is no precondition. An emergency
-report needs enough to seek safety, not a complete AP dossier or payment check.
-Give a usable acknowledgement, safety advice within competence and actual handover;
-a forwarded ticket is not a reached responder. Do not promise an unsupported
-universal arrival minute or conceal a missed useful-time duty behind averages.
+**RC06 — Keep emergency help reachable.** The local Civil Rescue Service
+provides free, staffed dispatch at all hours. Councils can share it.
+Keep a working alternative during outages. The shift officer takes
+voice, text, sign, interpreted, in-person and relayed reports and can
+accept other usable forms. Anyone can report danger without a device,
+account, identification, payment or technical description. Confirm
+receipt accessibly. Offer advice within competence and stay responsible
+until a capable responder accepts the case. Record late and missed help.
+
+## When nobody can call
+
+Where a credible hazard threatens a place and the usual warning or
+reply channel may fail, the shift officer starts outreach under
+[the communications fallback rule](../../C09/22/03-independent-fallback-and-control.md).
+Act on local evidence even before the carrier reports a fault.
+Work back from the last safe arrival to allow time for travel, boarding,
+accessible contact and a reply. Do not wait for a complaint or a list
+of subscribers.
+
+Use the least intrusive route that reaches people in time. A working
+local broadcast and staffed nearby help point may suffice. Where they
+leave a gap, assign paid teams to make safe direct contact. Include
+temporary homes, camps and people outside buildings. Offer a discreet
+way to request transport without a landlord or family intermediary.
+
+The shift officer keeps track of uncovered places and requested help
+through handover. Keep trying safe alternatives while danger persists.
+Silence leaves contact unknown. A warning sent proves neither receipt
+nor refusal. A refusal of a ride alone gives no power to compel.
+[Entry and mandatory evacuation](../11/03-places-rules-entry-and-force.md)
+each require their own grounds.
+
+Keep only the operational details needed for rescue and protected review.
+Never turn a route sheet into a permanent register of occupants.
+Pass missed areas to the Director for correction and report gaps safely
+to the council. Residents can seek urgent independent review under
+[RC15](03-scene-authority-communication-and-review.md) without going
+through the team whose conduct they challenge. At the next budget
+review, compare paid outreach with accessible local warning and reply
+systems. Test each with the usual network switched off and check who
+still could not summon help. Include [time to reach the van](07-accessible-evacuation-and-protected-transport.md#the-last-safe-pickup).
+
+## Assigning the work
 
 **RC07 — Dispatch by actual need and lawful competence.** Qualified triage links
 fire/physical rescue to rescue teams, clinical urgency to an accepted HG/NCS

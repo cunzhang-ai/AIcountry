@@ -1,7 +1,6 @@
 # LRT01–LRT05. Transfer benefits without breaking linked rights
 
-*Part of [transition and service commencement](../02-transition-and-commencement.md).
-Design246 research selection.*
+*Edition 2 working proposal · [Transition and service commencement](../02-transition-and-commencement.md)*
 
 **LRT01 — Transfer the operative award and pending work separately.** For
 each material statutory transfer, publish the cohort, governing law and
@@ -84,6 +83,46 @@ through changes of agency, vendor or government. Keep explicit owners
 and lawful routes for open cases after administrative close. AI may
 trace dependencies, flag conflicting statuses or translate. It cannot
 make an award, authorize data sharing, certify receipt or decide recovery.
+
+## The notice waiting to go out
+
+**Apply LRT03 at dispatch as well as at transfer.** Check pending notices
+and automatic retries against changes received since the records were
+copied. A credible warning stops use of an unsafe route immediately.
+Keep the minimum protected evidence needed to prevent a cancelled
+delivery from returning when staff restore an older system.
+
+Suppose a benefits office queues a hearing notice on Friday. After the
+copy is made, Jo reports a stolen phone at a staffed counter and, after
+verification, chooses private collection there. The new office takes
+over on Monday. Its main file shows the change. The delivery contractor
+still has Friday's list and plans to send a link to the phone at 08:00.
+
+- **Before dispatch**, the assigned operator blocks that send and its
+  retries under [existing authority](../../C11/09/03-incident-authority-and-restoration.md).
+  If staff cannot identify which entries missed changes, they hold
+  the exposed batch and check original receipts for everyone in it.
+  Unaffected batches and independently verified payments continue.
+  If the link already went out, disable it where possible, investigate
+  any exposure and use the required safe breach and remedy routes.
+- **Before the hearing**, the successor uses its funded counter staff
+  to deliver the packet privately and verify usable receipt. Jo keeps
+  the filing date and the full reply period. If time runs short, the
+  office seeks a new hearing time from the competent reviewer and
+  preserves urgent relief. Jo can [challenge a missed notice](../../C04/06/05-safe-public-contact-and-notice.md)
+  directly. If the counter cannot cover the batch, report the shortfall
+  and seek paid relief immediately. A missed deadline remains a failure.
+- **Before restarting**, the service owner verifies the contractor has
+  stopped old retries and tests a restored copy with a late cancellation
+  and a still-valid delivery in isolation. Check both results at the
+  receiving end under [the restoration rules](../../C11/09/09-shared-dependencies-and-safe-changes.md).
+  Keep assisted delivery available. A repeat failure reopens the choice
+  of operator.
+
+Change one fact. If Jo had already received the complete accessible
+notice before the theft, the original reply period stands. Losing the
+phone still stops future sends. Offer a safe replacement copy and
+ordinary review if Jo can no longer prepare an answer.
 
 [Transfer and succession](../../C04/11/02-accept-live-duties-and-remedies.md)
 · [Protected stages](../06-staged-capacity-and-protection.md)

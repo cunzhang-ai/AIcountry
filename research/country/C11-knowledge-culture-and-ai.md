@@ -8,6 +8,11 @@ Drivers and riders test the suggestion, including the journeys it could
 break. Public staff can repeat approved clerical work without signing off
 each draft. Designing a service needs its own authority and review.
 
+If a payment vanishes after two people use the same phone number,
+the office must [stop the false match from recurring](C11/09/09-shared-dependencies-and-safe-changes.md).
+The person can ask at a counter. A lost phone cannot become the only
+way to prove who they are or get the money they are owed.
+
 ## Contents
 
 1. [Public knowledge, records and culture](C11/01-public-knowledge-and-culture.md).

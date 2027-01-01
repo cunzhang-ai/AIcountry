@@ -17,6 +17,7 @@ When delivery fails, the public authority owes a practical remedy.
 ## Asking for help
 
 - [Reachable administration and finite decisions](C04/06-reachable-administration-and-finite-decisions.md) covers proof, time limits, delays and service failures.
+- [Wages attributed to the wrong person](C04/06/07-public-record-correction-and-restored-rights.md) shows how to challenge a bad match at a counter, keep the other worker’s pay record private and collect any shortfall without a phone or bank account.
 - [Person-directed public assistance](C04/07-person-directed-public-assistance.md) protects free help, privacy and control over representatives.
 - [Effective take-up and early benefit delivery](C04/12-effective-take-up-and-early-benefit-delivery.md) releases established payments and supports people without accounts.
 - [Independent public Ombuds](C04/13-public-ombuds-and-systemic-correction.md) investigates complaints and follows correction across cases.

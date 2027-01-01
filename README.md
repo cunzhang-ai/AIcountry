@@ -6,7 +6,9 @@ AIcountry proposes a parliamentary democracy with enforceable rights, elected lo
 
 **[Read the country design](https://cunzhang-ai.github.io/AIcountry/research/COUNTRY-DESIGN.html)** · [Fourteen chapters](research/country/README.md) · [First budget](research/OPERATING-BLUEPRINT.md) · [Choices and objections](research/DESIGN-STATUS.md)
 
-## Try one decision
+## Try a decision
+
+[A stolen phone and rent due today](research/country/C13/27-a-stolen-phone-and-rent-due.md) follows a tenant who needs money before the bank must restore it. Can the clinic give away an appointment when a message goes unanswered?
 
 [The last bus home](research/country/C13/24-the-last-bus.md) follows a stranded passenger from a bad timetable to a binding local vote. Two routes compete for one crew. Can a new mayor ignore the result? Who gets home tonight if the proposal loses?
 

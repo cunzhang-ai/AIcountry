@@ -1,62 +1,85 @@
-# EL05–EL08: one national choice and an exact proportional mandate
+# EL05–EL08. How a vote becomes a seat
 
-*Part of [C03/13](../13-equal-franchise-and-usable-elections.md); design111 candidate.*
+*Edition 2 working proposal · [Equal franchise](../13-equal-franchise-and-usable-elections.md)*
 
-**EL05 — One national constituency, no personal-seat carve-out.** Every national
-elector has the same nationwide list ballot, including lawful citizens abroad.
-There is no first territorial plurality vote, separate overseas seat quota, N−I
-list reduction or list-backed/independent classification changing the count.
-An independent may nominate alone as a civic list; one person/one list and actual
-personal consent remain. No list receives an external seat through an affiliated
-nominee. No legal vote-percentage threshold; finite N and candidate capacity
-still create an effective threshold and rounded outcomes, not perfect proportionality.
-Local and protected territorial self-government are not national legislative seats.
+**EL05 — One national constituency.** A voter chooses one list and may
+favor one candidate on it. A single independent can stand as a list of
+one. A citizen voting abroad has the same ballot. All Assembly seats
+follow the same count. There are no extra territorial seats, overseas
+quota or minimum percentage of votes. A small list can still miss out
+because seats are indivisible. Local councils and protected territorial
+self-government have their own mandates.
 
-**EL06 — Entry follows a prospective seat-related gate.** At call, fix positive
-E_call (known-P electorate ascertainable at call) and N; require s=min(ceil(E_call/100),ceil(E_call/(4N))) active endorsements
-for each list at V−40. Each eligible person may authorize/revoke at most two
-active list endorsements until that cutoff. Candidate pool1…2N, one-list/person,
-actual consents, disclosed nomination/fallback and neutral preliminary directory
-remain EN02/04; no seats, deposits, party incorporation or ideological test.
-Use P-known eligible endorsers under EL01, with original evidence/cure to V−30.
-At actual cutoff R, at most floor(2R/s) lists can meet this gate. This is not a
-universal200; no source officer may cap qualified rivals at a convenient number.
-The formula never raises the old national1% threshold, but former territorial
-independents may face a larger national organizing burden. One-person and party
-lists meet the same rule. Quarter-Hare/1% bounds are hypotheses, not optimality.
+## Who can enter?
 
-Keep EN/ER ordinary V−90/early V−60 call, V−40 freeze, V−35 decision, guide48h
-normally V−33, actual7-minute presentation/Q&A by V−21 and useful-time remedy.
-No new postcutoff signatures or nominees masquerade as correction. N/list count,
-actual distinct candidate supply and lawful growth must price the full field.
-A growing roll changes exposure/rights, not an incumbent's hidden threshold.
+**EL06 — Equal entry.** Fix the number of seats `N` and the verified
+electorate `E_call` at the call. Count those known then to qualify at
+the close of voting under [EL01](01-persons-homes-and-correction.md).
+Each list needs the smaller of these numbers of endorsements, rounding
+each up to the next whole person where necessary.
 
-**EL07 — Count all positive valid list votes by capped Sainte-Laguë.** Let v_i
-be each qualified list's valid primary votes, k_i initially0 and c_i its frozen
-eligible pool capacity at the actual count scope. Repeatedly award the next of N
-seats to the eligible positive-vote list with highest v_i/(2k_i+1), then increase
-k_i by1. Skip k_i=c_i; zero-vote lists receive no mandate. Compare quotients as
-exact fractions; a tie uses greater total v_i, then the prepublished neutral
-public-draw list order fixed before V. Publish the full quotient/seat trace and
-candidate capacity, blank/invalid/conditional counts and corrections.
+- One percent of the electorate.
+- One quarter of the electorate divided by the number of seats.
 
-If positive-vote capacity runs out, leave the actual shortfall unfilled and use
-EL19's supplementary route; no zero-vote appointee, seat multiplication or change
-of full N. This identical rule also counts whole-municipality lists with n seats.
-A recount uses preserved ballots/rules, not a new tie draw or inferred vote.
+For example, with 9,000 electors and nine council seats the numbers
+are 90 and 250. The list needs 90. An elector may support up to two
+lists at once and may withdraw either endorsement before the cutoff.
+An endorsement enables a candidacy. It leaves the ballot entirely free.
 
-**EL08 — The optional person preference does not buy another vote.** Within
-each successful list, rank eligible nominees by actual recorded preference totals,
-then its prepublished frozen order for ties/zero preferences; select its k_i.
-No party can reorder names after V−40, insert a loyalist after polling or vacate
-a member solely by expulsion. A person occupies one seat in this body; actual affiliations/
-controllers remain disclosed under PC for finance, not an independent-seat reward.
-EL14 preserves a clear list vote despite an invalid/absent personal preference.
-EL19 freezes the unused preference/fallback succession and handles later refusal,
-death, genuine ineligibility, exhausted capacity and vacancies. Candidate/executive
-conflict law remains; a party or office does not adjudicate an opponent's truth.
+The exact requirement is `s = min(ceil(E_call / 100), ceil(E_call / (4N)))`.
+With `R` actual eligible endorsers at cutoff, at most `floor(2R / s)`
+lists can qualify. Fund the full field. Officials cannot set a lower cap
+for convenience or increase the threshold as the roll grows. An independent
+with mainly local support may find national entry especially difficult.
+Compare [other electoral systems](06-rivals-migration-and-reopening.md)
+if that barrier proves decisive.
 
-[NM contestable nominations](../23-contestable-list-nominations.md)
-sets the pre-freeze procedure by which collective lists establish
-their consenting pool and fallback. The existing entry gate, cap,
-public choice and allocation keep their own terms.
+Each list names between one and twice the number of seats in consenting
+candidates. Each person may appear on only one list. Disclose nomination,
+order and succession rules. Give every list access to a neutral preliminary
+directory. Require no existing seat, deposit, party registration or
+ideological test. Apply [open nominations](../23-contestable-list-nominations.md)
+to collective lists.
+
+Count back from the first voting day `V`. Allow at least 90 days after an ordinary
+call and at least 60 after a lawful early or repeat call. Freeze endorsements, names and fallback
+order 40 days before voting. Decide by 35 days before voting. Make the
+guide available and assign a provider within 48 hours of qualification. Allow correction
+from original evidence until 30 days before voting without adding new
+signatures or nominees. Protect timely review and an actual seven-minute
+presentation and questions by 21 days before voting. Apply the
+[campaign resource rules](../10-democratic-entry-and-campaign-resources.md)
+on shared control and paid access.
+
+## How to check the result
+
+**EL07 — Capped Sainte-Laguë.** Start each list at zero seats. For every
+seat still to fill, divide each eligible list's valid votes by one plus
+twice the seats it has already won. Award that seat to the highest
+quotient and repeat. The divisors are 1, 3, 5, 7, 9 and so on.
+
+1. Exclude lists with zero votes or no remaining eligible nominees.
+   A one-person list can win at most one seat.
+2. Compare exact fractions. A tie goes to the list with more total votes.
+   If still tied, use the neutral public draw order published before voting.
+   A recount uses the same draw.
+3. Publish each step, candidate capacity, corrections and the numbers
+   of blank, invalid and conditional ballots. If no list can take a seat,
+   leave it vacant for the [supplementary poll](05-receipt-count-and-vacancies.md).
+   The size of the Assembly stays fixed.
+
+Use the same procedure across one whole municipality with its [council
+size](03-local-councils-and-continuity.md). See [how two votes change a
+majority](05-receipt-count-and-vacancies.md#two-votes-can-change-the-council).
+
+**EL08 — Which people take the seats?** Rank each winning list's eligible
+candidates by personal preferences. Break ties, including zero preferences,
+using the frozen order. Take that list's seats from the top of the ranking.
+A [clear list vote](04-ballot-meaning-and-access.md) survives a missing
+or invalid preference. No candidate can occupy two seats in the same body.
+Disclose affiliations for finance scrutiny. Conflicts of office and disputes
+remain subject to independent review.
+
+Parties cannot reorder the list after the freeze, add names later or
+force a member out by expulsion. Preserve the unused ranking for
+[withdrawal, death, refusal or later vacancies](05-receipt-count-and-vacancies.md).

@@ -1,6 +1,6 @@
 # Keep a safe home and essential supply through a household cash shock
 
-*Design330 · HL18–HL22 · Proposed housing, income and utility continuity rules.*
+*HL18–HL22 · Proposed housing, income and utility continuity rules.*
 
 **HL18 — Start with the first threatened loss and a shared calendar.** The
 local housing steward receives a credible report under HL01 and arranges
@@ -68,6 +68,35 @@ issue the pause, assess culpability or certify safe occupation. Adopt
 prospectively with paid staff, lawful custody, independent review and
 the funded next period. Reopen on repeated pauses, unaffordable
 settlement, coercive control or an equally protective simpler path.
+
+## Did the rent arrive?
+
+Assume a renter has 150 units available for the week. The bank accepts
+100 for timely payment of rent, debits the account and loses confirmation.
+The owner expects to use 40 for urgent heating repairs. Apply [H14](../12/03-cost-rent-and-finance.md).
+Protect the remaining 50 for essentials. Trace the 100 before asking the
+renter to send it again.
+
+- **The bank confirms receipt.** Correct the rent record. If the bank
+  instead confirms failure and returns the 100, use an agreed alternative
+  and verify receipt. In either case the owner receives 100 once.
+- **Repairs cannot wait for the trace.** Suppose the housing steward has
+  40 of [authorized prevention cash](03-capacity-and-recurring-source.md)
+  and confirms this will preserve safe occupation. The owner accepts 40
+  against rent and pays the repairer. Check that heat returns. Assume
+  both sides voluntarily agree to lawful repayment from restored funds.
+  If the bank confirms failure and returns 100 to the renter, the renter
+  pays the owner 60 and the steward 40, leaving 50 for essentials.
+  If the original 100 reaches the owner, the owner returns 40 to the
+  steward. No second 40 falls on the renter. Preserve [civil restitution
+  defenses](../../C08/13/02-performance-property-and-restitution.md)
+  if disputed. Until repayment the public budget lacks 40.
+  Without an advance the owner retains the repair duty and rent claim.
+  The steward must arrange safe alternatives if the home becomes unsafe.
+- **The renter scheduled a transfer but never funded it.** No bank delay
+  excuses the missed payment. Check ability to pay, support and a plan.
+  Repeat unfunded instructions cannot restart HL20 for the same episode.
+  Only a court can order possession for proven unresolved arrears.
 
 The [matched household case](../../../settlement/household-arrears-and-essential-continuity/01-current-bills-and-old-arrears.md)
 compares arrears, supply and the next bill cycle. Actual legal authority,

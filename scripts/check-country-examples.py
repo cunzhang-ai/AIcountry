@@ -92,7 +92,6 @@ class CountryExamples(unittest.TestCase):
         self.assertEqual(extra, each * 2)
 
 
-
 class IntegratedBudget(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -210,6 +209,85 @@ class IntegratedBudget(unittest.TestCase):
             self.assertEqual(120 * setups + 30 * 3, int(total))
             self.assertEqual(3 * int(share), int(total))
         self.assertLess(80 * 3, 90 + 210)
+
+
+class EverydayDecisions(unittest.TestCase):
+    def test_usable_money_before_rent(self):
+        case = (COUNTRY / "C13/27-a-stolen-phone-and-rent-due.md").read_text()
+        loss, opening, food, _, _, rent, _, _ = numbers(case.split("The thief uses it to send")[1].split("A specialist visit")[0])
+        situations = rows(case)
+        self.assertEqual(len(situations), 4)
+        for row, early_access in zip(situations, [True, False, False, False], strict=True):
+            bank, due, paid, bought, received, short = map(int, row[1:])
+            self.assertEqual(bank, opening if early_access else opening - loss)
+            self.assertEqual(due, max(0, food + rent - bank))
+            self.assertLessEqual(paid, due)
+            self.assertEqual(bought, food)
+            self.assertEqual(received, min(rent, bank + paid - bought))
+            self.assertEqual(short, rent - received)
+        self.assertEqual([int(row[-1]) for row in situations], [0, 0, 0, 20])
+
+    def test_provider_loss(self):
+        case = (COUNTRY / "C06/24/03-client-property-and-payments.md").read_text()
+        loss, credit, recovery, net, retained = numbers(
+            case.split("Suppose a thief sends")[1].split("The scam ceiling")[0])
+        self.assertEqual(loss, credit)
+        self.assertEqual(credit, retained)
+        self.assertEqual(credit - recovery, net)
+        joined = (COUNTRY / "C13/27-a-stolen-phone-and-rent-due.md").read_text()
+        text = joined.split("On Tuesday in the second row")[1].split("It cannot assume")[0]
+        self.assertEqual(numbers(text), [credit, recovery, net, int(rows(joined)[1][3])])
+
+    def test_council_recount(self):
+        case = (COUNTRY / "C03/13/05-receipt-count-and-vacancies.md").read_text()
+        tally = case.split("provisional total shows")[1].split("If the originals conflict")[0]
+        a, b, q1, d1, q2, d2, first, second, corrected, alternative = numbers(
+            re.sub(r'\]\([^)]*\)', ']', tally))
+        self.assertEqual((q1, d1, q2, d2), (a, 9, b, 9))
+        self.assertEqual(first + second, corrected)
+        self.assertEqual(first + alternative, b)
+        # No tie draw is needed. A list cannot win more seats than it can fill.
+        for votes, limits, expected in [
+            ([a, b], [5, 5], [5, 4]),
+            ([a, corrected], [5, 5], [4, 5]),
+            ([a, corrected], [5, 4], [5, 4]),
+        ]:
+            won = [0, 0]
+            for seat in range(9):
+                if seat == 8:
+                    self.assertEqual(won, [4, 4])
+                quotients = [F(v, 2 * n + 1) if n < cap else 0
+                             for v, n, cap in zip(votes, won, limits, strict=True)]
+                self.assertNotEqual(*quotients)
+                won[quotients.index(max(quotients))] += 1
+            self.assertEqual(won, expected)
+
+    def test_trial_shift(self):
+        text = (COUNTRY / "C05/12/01-status-and-agreement.md").read_text()
+        case = text.split("### How much does the bakery owe?")[1].split("These figures")[0]
+        practice, setup, orders, rate, full, admitted, paid, missing, total, sold = numbers(
+            re.sub(r'\]\([^)]*\)', ']', case))
+        per_minute = F(rate, 60)
+        self.assertEqual(admitted, orders)
+        self.assertEqual(full, (setup + orders) * per_minute)
+        self.assertEqual(paid, admitted * per_minute)
+        self.assertEqual(missing, full - paid)
+        self.assertEqual(total, practice + setup + orders)
+        self.assertEqual(sold, total * per_minute)
+
+    def test_warning_and_transport(self):
+        text = (COUNTRY / "C10/13/07-accessible-evacuation-and-protected-transport.md").read_text()
+        case = text.split("In this fictional exercise")[1].split("**Change one fact.**")[0]
+        times = [60 * int(h) + int(m) for h, m in re.findall(r"(\d\d):(\d\d)", case)]
+        start, deadline, last, late, second, reached, early = times
+        ride, boarding, available, outreach = numbers(
+            case.split("Allow ")[1].split("including travel")[0])
+        self.assertEqual(deadline - start - boarding - ride, available)
+        self.assertEqual(last, start + 2 * outreach)
+        self.assertEqual(reached, max(start, second) + outreach)
+        self.assertEqual([late, early], [t + boarding + ride for t in (last, reached)])
+        self.assertLess(early, deadline)
+        self.assertGreater(late, deadline)
 
 
 if __name__ == "__main__":

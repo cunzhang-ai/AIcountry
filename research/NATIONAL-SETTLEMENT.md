@@ -49,6 +49,12 @@ paying for independent relief means postponing extra library hours.
 In [two towns sharing a bus](country/C11/02-public-ai-capability.md),
 people and AI can sometimes find a better use of what is already there.
 
+A [stolen phone](country/C13/27-a-stolen-phone-and-rent-due.md) tests this
+idea on an ordinary Monday. A bank, clinic and benefits office may all
+offer help while requiring the same device. Each must have a way to act
+without it. A resident can stop an assistant from changing a booking
+and keep the appointment.
+
 ## What starts first
 
 Use the lawful process of the community considering the design. Secure

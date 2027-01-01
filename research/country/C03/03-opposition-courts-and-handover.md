@@ -50,7 +50,8 @@ judicial self-appropriation or a second copy of the existing SF standby.
 The reference democracy also needs a preauthorized, distributed route from
 electoral evidence to an executable remedy. Local election offices retain
 authenticated original poll evidence and a lawful reconciliation route; candidates,
-voters, observers and courts receive timely, rights-protecting access. Ordinary
+voters, [observers chosen by each list](13/05-receipt-count-and-vacancies.md)
+and courts receive timely access that protects ballot secrecy. Ordinary
 courts have specified urgent individual-rights competence if a specialist bench
 is vacant, with appeal and conflict rules set before the dispute. Core election,
 court, legal-aid and audit operations have bounded standing funding and record

@@ -35,6 +35,20 @@ would have to authorize each institution. Publication gives nobody power.
 | [Keep essential civilian trade open](country/C10/02-external-relations-and-migration.md) | Downstream residents avoid becoming a bargaining tool. | Domestic users may face shortages even after paying for another supplier. |
 | [Let assistants negotiate proposals](country/C12/01-plural-communication-and-mediation.md) | Towns can find options without merging passenger files. | The proposal may omit previous riders. Keep staff checks, a route for objections and the original service until lawful change. |
 
+## When facts change the answer
+
+| Dispute | Proposed boundary | What could go wrong |
+|---|---|---|
+| Neighbors want to stop a political meeting. | Remedy the [proven source of serious disturbance](country/C01/01-design-premises.md). Require the building to fix a shared pump if that is the source. | Selective enforcement can chill dissent. Check both sleep and continued freedom to meet. |
+| A party contests a shelter's entire vote. | [Hear reports away from the queue](country/C03/13/01-persons-homes-and-correction.md). Protect an individual disputed ballot under seal. Let each list [observe the count](country/C03/13/05-receipt-count-and-vacancies.md). | Observers could identify voters in small batches. Keep identity separate and test exclusion of opposition witnesses. |
+| Correct records are linked to the wrong person. | The [matching office](country/C04/06/07-public-record-correction-and-restored-rights.md) fixes the link. Check for [the same error on fresh cases](country/C11/09/09-shared-dependencies-and-safe-changes.md). | Automatic repayment can duplicate a transfer. Independently verify who received the money. |
+| A bakery tries out a job applicant. | A brief simulation can be unpaid. [Work for the business](country/C05/12/01-status-and-agreement.md) earns pay, including a sample later used for sales. | An employer could rotate unpaid applicants. A rule covering every demonstration could also close entry to newcomers. |
+| A thief uses a phone to move money. | [Restore unauthorized debits](country/C06/24/03-client-property-and-payments.md) and fund [urgent gaps](country/C13/27-a-stolen-phone-and-rent-due.md). Police need separate authority to [search the phone](country/C08/12/03-investigation-and-liberty.md). | False claims and lost evidence cost money. Check independent proof, urgent review and who bears each loss. |
+| Rent was sent but the owner has no money. | [Trace the transfer](country/C09/12/03-cost-rent-and-finance.md). A provider's delay after timely, funded acceptance cannot justify a late fee or possession. | A small owner may lack cash for repairs. Price any advance and count the rent once. |
+| A patient loses contact. | Keep [accepted appointments and travel](country/C07/05/08-waits-referrals-and-treatment-receipt.md). A [verified stop](country/C12/02-agent-mandates-and-public-acts.md) binds the named scheduling service immediately. A new offer can expire. | Another patient may be waiting. Test the cost of holds and actual relief when the same place was promised twice. |
+| A flood cuts phone service. | [Civil Rescue](country/C10/13/07-accessible-evacuation-and-protected-transport.md) must reach exposed people who cannot call. Silence alone gives no permission to enter. | A second team can leave its own area uncovered. Check donor coverage and actual shelter arrival. |
+| A hearing notice is waiting when offices change. | [Stop unsafe dispatches and retries](country/C14/02/04-award-transfer-and-linked-rights.md). Keep deadlines based on already usable delivery. | Holding every notice can cost someone a hearing. Test both canceled and valid messages before restarting. |
+
 ## What carries weight
 
 1. The [charter and statutory division](country/C14/01/01-lawful-founding-and-rank.md)

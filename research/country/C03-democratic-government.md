@@ -9,6 +9,8 @@ cannot veto its replacement.
 
 - **Before polling**, [electoral officers](C03/13/01-persons-homes-and-correction.md)
   must follow a shared registration error beyond the first complaint.
+- **At the polls**, challengers can [watch the count and check the totals](C03/13/05-receipt-count-and-vacancies.md).
+  They cannot decide which voters must prove their eligibility again.
 - **Between elections**, [one in a thousand national electors](C03/16-public-national-initiatives.md)
   can require a hearing and recorded Assembly decision. A sponsor cannot
   withdraw the question once collection opens.

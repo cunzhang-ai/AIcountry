@@ -1,35 +1,42 @@
 # EL17–EL20: a received vote, a known count and a lawful successor
 
-*Part of [C03/13](../13-equal-franchise-and-usable-elections.md); design111 candidate.*
+*Edition 2 working proposal · [Equal franchise](../13-equal-franchise-and-usable-elections.md)*
 
-**EL17 — One lawful vote, no disappearance at a counter.** Cast/return by actual
-P under prior fixed hours/zone law, at funded accessible receivers. Late delivery
-caused by source failure is harm with direct remedy, not a clerk's invented
-extra polling day or presumed valid vote. Identity/eligibility/home disputes at
-first timely receipt get a sealed conditional ballot with protected outer proof,
-private inner choice, exact reasons/help and urgent independent source review.
-Never publicly display the disputed person's marked vote to decide eligibility.
+**EL17 — One lawful vote.** Cast or return the ballot by the fixed close
+(P) under the published hours and time zone. Fund accessible receiving
+sites. A failure causing late delivery gives a direct claim for harm.
+It cannot extend voting or turn a late return into a timely one.
 
-Keep absent inner ballots sealed/pending until P. A verified later personal
-secret in-person/mobile cast may replace the same person's pending absent return:
-mark the outer source/cancel status, never inspect its choice; reject duplicate
-later absent envelopes. Two personal casts are not allowed. Unlink eligibility
-and choice before opening/mixing the eligible inner ballots, with observers and
-independent originals. If an earlier impersonation caused a false voted flag,
-protect the true person's conditional timely return and investigate original
-facts; no automatic rejection or guessing/removal of an anonymous first choice.
-An unidentifiable fraudulent vote and its possible result effect remain visible
-for ER16/EL20, not cured by an identity ledger declaring perfection.
+For a [dispute at the polls](01-persons-homes-and-correction.md), accept
+a timely conditional ballot for the contested election. Seal the choice
+inside a separate envelope. Keep identity, eligibility and home evidence
+on the protected outer record. Give private proof of receipt, reasons,
+help and urgent independent review. Keep the voter informed of acceptance
+or rejection and the route to challenge it before mixing. No one deciding
+eligibility may see the marked choice.
 
-Source checks ordinarily finish P+7days and proved certification by P+10, with
-E13/B17 earlier consideration and timely pending claims preserved. A source/court
-finding of actual initial entitlement can validate a timely sealed vote; no new
-post-P preference. Missing material proof does not auto-validate or erase a person.
-If unresolved ballots could change seats, disclose incomplete proof and use EA12/
-ordinary courts rather than certify a guessed final mandate. A missed clock does
-not elect a member or restore a caretaker's ordinary legislative power.
+Keep absent ballots sealed until close. A verified later secret vote
+in person or by mobile team can replace a pending absent return. Mark
+the outer record as canceled without inspecting the choice. Reject
+duplicate later absent envelopes. No one may vote twice in person.
+If an impersonator may have voted, accept the genuine voter's timely
+conditional ballot and investigate. Never guess which anonymous ballot
+to remove. Include any unresolved effect in the result review under EL20.
 
-**EL18 — Evidence and counting survive the sole vendor.** Paid career teams
+Resolve eligibility using the outer records. With observers present,
+separate all identifying material and mix accepted sealed inner envelopes
+within the same electorate before opening. Include enough ordinary votes
+in the same unpublished count to protect a lone conditional voter where
+possible. Preserve independent original evidence of the process.
+
+Ordinarily complete checks within seven days of close and certify a
+proven result within ten. Keep earlier urgent review and pending claims.
+A later finding may establish initial entitlement. No one can add a
+preference after close. If unresolved votes could change who takes a
+seat, disclose the gap and use EA12 and the ordinary courts. Missing a
+deadline cannot elect a member or expand a caretaker's powers.
+
+**EL18 — An independently verifiable count.** Paid career teams
 reconcile issued, spoiled, canceled/replaced, returned, conditional, blank,
 invalid and valid ballots against exact source/custody totals, with qualified
 independent observers and distinct original copies. Publish aggregate tally,
@@ -46,7 +53,58 @@ usable if a vendor, EA leader or cloud refuses. Exact equality of a model ledger
 is not actual custody, free choice or evidence of no intimidation. Court powers
 and EA certification/votes remain their defined source, not an extra result by AI.
 
-**EL19 — Frozen succession, not post-poll party appointment.** Determine the
+### Who can check the count?
+
+In ordinary national and council elections, let each qualified list,
+including an independent, name an observer and alternate at each count. Admit
+independent civic observers under published neutral conditions. The local
+career officer must provide a real view of seals, reconciliation, disputed
+marks after mixing and the transfer of totals. Protect voters and their
+records. Observers may neither copy marked papers nor identify voters.
+With limited space use a public rotation and independently staffed viewing
+rooms with a secure live view and no retained recording. An incumbent
+cannot pick the only witnesses. If a feed fails, rotate direct access
+and preserve contested evidence for witnessed rechecking before certification.
+
+Give each observer the signed totals safe to release, a way to attach a
+specific objection to the record and a receipt before the records move.
+Keep an independent copy outside the reporting office. The officer
+preserves disputed material and compares originals before certification.
+A refusal goes directly to the [ordinary court](../09/04-funding-finance-and-review.md).
+If staff remove a disruptive observer, record the conduct and reasons,
+seat the alternate promptly and allow immediate review. Criticism alone
+is protected. A mere objection or absence creates no automatic stay.
+
+### Two votes can change the council
+
+Suppose two lists each have at least five eligible candidates for a
+[nine-seat council](03-local-councils-and-continuity.md). The published
+provisional total shows A with 450 and B with 449. Each takes four
+of the first eight seats. For the [ninth seat](02-national-vote-entry-and-count.md),
+compare 450/9 with 449/9. A would have a majority.
+
+B's observer produces signed returns from both sites showing 231 and 220
+votes for B. The career team checks custody and the independent originals.
+If both figures stand, reconcile the ballot totals, correct the sum to 451, publish the correction
+and recompute the whole allocation. B now wins five seats. If the second
+original instead shows 218 and the verified tally confirms it, A keeps
+five. If the originals conflict and a recount cannot settle the seat,
+[leave the result unresolved](../09/03-founding-voting-and-failure.md)
+and seek judicial relief. No observer's copy decides the election.
+
+Suppose instead that B wins 451 votes but has only four candidates.
+After its fourth seat B drops out of the count. A wins the ninth seat
+if it has a fifth candidate. A vote total cannot create a willing member.
+
+Apply these duties only under the [prospective election law](06-rivals-migration-and-reopening.md).
+Budget for space, accessible viewing, independent custody and review.
+Test the example with the main feed down and the opposition witness
+excluded. Reconsider the arrangements if the discrepancy cannot be
+challenged in time or if observation exposes anyone's vote.
+
+## Vacancies and repeat polls
+
+**EL19 — Frozen succession.** Determine the
 initial count's capacity/person order from the frozen actual nominees. A lawful
 pre-V withdrawal removes that name and its capacity; its preference cannot erase
 another valid list vote. Voluntary refusal/death after first voting does not

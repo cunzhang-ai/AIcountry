@@ -5,7 +5,7 @@
 **EL01 — Specify the date without narrowing the person.** Preserve C02/MB:
 citizens including citizens abroad, and noncitizens with one continuous habitual
 year or previously qualified actual return under [RFV](../../C02/03/01-resident-franchise-and-secure-status.md),
-have the national vote and equal candidacy from18.
+have the national vote and equal candidacy from age 18.
 Local political eligibility needs six cumulative national habitual months and
 one actual local electoral home; a municipal move does not restart that period.
 Refugee/disputed-status/childhood/custody time follows MB's actual residence proof,
@@ -44,7 +44,7 @@ permanent new-home choice ends the former connection for that contest. A citizen
 permanently abroad with no retained actual domestic home keeps the full national
 ballot, but gets no fictitious local vote/annual local credit. Someone never
 resident domestically needs no ancestor's address or artificial national territory.
-An actually locally eligible nonnational resident keeps the local ballot alone.
+A resident who qualifies only locally keeps the local ballot.
 
 Keep home updates possible until voting; ordinary pre-registration does not lock
 one into a home. Fix the local connection on the first lawfully accepted ballot;
@@ -63,18 +63,34 @@ A claimant/observer/court gets necessary protected answerable evidence, not a
 universal voter graph. Source errors do not silently erase a lawful national or
 local track or force disclosure to a hostile landlord or state.
 
-**EL04 — Correction has a deadline, not a veto.** Acknowledge the first credible
-request, provide one exact necessary defect/help notice within24elapsed hours
-and a reasoned ordinary decision within five calendar days/earlier useful time.
-No serial completeness reset or repeated demand for state-held proof. Direct
-EA16/E13/B17 ordinary courts, assisted counsel/translation,24h urgent consideration
-and actual independent source correction/execution remain available. A finance
-allegation, missing commission quorum or contested provider cannot hold a due
-registration/verified payment. Silence is not eligibility or a vote.
-A timely eligibility dispute may use EL17's sealed conditional ballot; missing
-proof stays unresolved, not an AI guess or blanket rejection of other lawful votes.
-If remedy fails, expose the actual lost opportunity, source/capacity and claim;
-no term extension, constitutional shortcut or declaration of equality by deadline.
+**EL04 — Correct an error while the person can still vote.** Acknowledge
+the first credible request. Give one precise notice of missing evidence
+and offer help within 24 elapsed hours. Give reasons for the decision within five calendar
+days. Act sooner whenever an opportunity would be lost. Never restart
+the clock or ask again for proof the state holds. Provide counsel,
+translation and direct ordinary court access with urgent consideration
+within 24 hours or sooner if needed. A campaign finance allegation, missing
+commission quorum or contested provider cannot block due registration
+or verified payment. Silence establishes neither eligibility nor a vote.
+
+### Challenges at the polling place
+
+The local electoral officer takes reports separately from the voting line.
+Give the reporter a receipt. Keep the evidence for review. Campaigners and
+observers cannot interrogate voters, demand documents or direct staff.
+Group repeated claims about the same fact for checking. Keep distinct
+evidence and individual answers. Fund separate staff for this work during
+peak voting hours. A backlog gives nobody a veto.
+
+After ordinary checks, only a specific, credible and unresolved conflict
+material to that person's entitlement can turn an otherwise regular vote
+into a conditional one. Record the officer's reasons. Give the voter a
+private explanation and safe means to answer. Accept the [sealed ballot](05-receipt-count-and-vacancies.md)
+by close without waiting for the answer. Keep undisputed contests separate.
+Where the roll is missing or the person's own claim is unresolved, offer
+the same timely conditional route. Preserve access to urgent independent
+review and record any actual loss of opportunity. No officer can extend
+the poll. See [the shelter example](../../C02/03-political-membership.md).
 
 ### A shared error on the roll
 

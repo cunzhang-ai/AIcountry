@@ -1,6 +1,6 @@
 # C06. Fast scam recovery with protected funds and independent review
 
-*Part of [public finance](../C06-public-finance.md). Design251 research selection.*
+*Edition 2 proposal · [Public finance](../C06-public-finance.md)*
 
 **PFR01 — Protect the first report and distinguish the claims.** Provide
 an always reachable route at the sending provider for a payment induced
@@ -18,6 +18,14 @@ providers offer accessible recipient checks where lawful, voluntary
 transfer limits and a safe call-back route for unexpected requests.
 A failed name match or warning prompts clarification without
 establishing fraud or barring an otherwise lawful payment by itself.
+
+**When the account holder denies giving the instruction**, preserve
+[the M06 correction deadline](24/03-client-property-and-payments.md)
+on credible notice. Assess any evidence of deception in parallel.
+Changing the case label never restarts a deadline. PFR04 covers the
+loss from an instruction the customer approved under deception.
+Its ceiling cannot reduce an M06 correction. Apply a credit already
+received to the same loss once, even if the legal basis changes.
 
 **PFR02 — Preserve a specific sum for a short useful time.** The adopting
 Act would permit a qualified provider officer to pause execution of

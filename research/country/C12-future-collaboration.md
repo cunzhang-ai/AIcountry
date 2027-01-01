@@ -9,6 +9,11 @@ across both timetables. Officials must make each qualified option easy to
 find before recommending one. A group endorsement leaves members free to
 disagree.
 
+If a phone is stolen, a person can stop a scheduling assistant at a
+[staffed counter](C12/02-agent-mandates-and-public-acts.md). The service
+must honor that instruction across disconnected branches. Earlier valid
+bookings survive. A scheduling dispute cannot erase the underlying claim.
+
 ## Contents
 
 1. [Who controls the first view of a public choice?](C12/01-plural-communication-and-mediation.md).

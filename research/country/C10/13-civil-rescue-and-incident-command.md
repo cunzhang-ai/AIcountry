@@ -1,37 +1,33 @@
 # Civil rescue, accessible dispatch and bounded incident command
 
-Design218 core and Design290 protected transport · RC01–RC33 · [C10 safety](../C10-safety-and-international-relations.md)
+*Edition 2 proposal · RC01–RC33 · [C10 safety](../C10-safety-and-international-relations.md)*
 
-**Select a local public professional fire/rescue backbone, supported by paid
-mutual aid and national civilian coordination.** Existing HP/CP powers named
-local incident leads and a Cabinet coordinator without specifying their full
-employer/appointment/replacement chain. This supplies those actors and ordinary
-rescue delivery; it does not select a general safety commander above other law.
-Community knowledge, voluntary help and compatible joint-service arrangements
-remain valuable. An extra ministry, rescue board or compulsory citizen service
-is not selected. The national C04 essential-guarantee duty remains.
+**The local council pays for a professional fire and rescue service.**
+Its duty officer answers calls and [acts when nobody can call](13/02-accessible-dispatch-and-ordinary-readiness.md#when-nobody-can-call).
+Councils can share crews and request paid mutual aid. The national
+coordinator helps arrange it. Volunteers can help without taking on
+a compulsory shift. Each service keeps its own legal limits, including
+the national duty to protect essential services when local provision fails.
 
-| Canonical part | Working choice |
+| Rescue duty | Who decides and what can be challenged |
 |---|---|
-| [RC01–RC05: employer, leaders and replacement](13/01-public-employer-and-bounded-leadership.md) | Local authority/public rescue Director, qualified field leads and state career coordinator; council/Assembly source control, no single cross-sector sovereign |
-| [RC06–RC10: dispatch, readiness and mutual aid](13/02-accessible-dispatch-and-ordinary-readiness.md) | Continuous accessible intake, actual sector receiving, paid competent teams/voluntary cooperation and accepted cross-border help |
-| [RC11–RC15: scene powers, communication and review](13/03-scene-authority-communication-and-review.md) | Existing HP/CP/LF scope and clocks, actual authority handover, useful plural communication, outside PO/OJ/TS review |
-| [RC16–RC20: source, failure and transition](13/04-paid-source-succession-and-rivals.md) | One paid public/physical/worker account, failed receiving exposed, exact OP/T successors and genuine alternative institutions |
-| [RC21–RC24: shared reserve and actual release](13/05-shared-reserve-and-conditional-release.md) | Funded readiness against concurrent risks, donor protection, accepted dispatch and workable offline authority |
-| [RC25–RC28: actual receipt and restoration](13/06-shared-reserve-accountability-and-recovery.md) | Actual receiving, safe reuse, protected powers and elected correction |
-| [RC29–RC33: accessible evacuation and protected transport](13/07-accessible-evacuation-and-protected-transport.md) | Accepted trip and onward receiving, distinct civic route, narrow dispatch priority and timely remedy |
+| [Leadership and replacement](13/01-public-employer-and-bounded-leadership.md) | The council's executive appoints a qualified director. A field lead can act when the director cannot respond in time. |
+| [Dispatch and readiness](13/02-accessible-dispatch-and-ordinary-readiness.md) | The shift officer gets each request to a qualified team and follows up on gaps in warning coverage. |
+| [Authority at the scene](13/03-scene-authority-communication-and-review.md) | The lead assigns rescue work. Courts and investigators outside the chain of command can review abuse. |
+| [Costs and responsibility](13/04-paid-source-succession-and-rivals.md) | The local authority must account for wages, equipment, gaps and old claims when it changes providers. |
+| [Sharing a reserve](13/05-shared-reserve-and-conditional-release.md) | The sending officer checks safety at home. The receiving officer confirms that staff can take over. |
+| [Returning to service](13/06-shared-reserve-accountability-and-recovery.md) | Operators check rest, cleaning, fuel and return travel before making a crew available again. |
+| [Accessible evacuation](13/07-accessible-evacuation-and-protected-transport.md) | The dispatcher assigns the free reserve. Protected bookings for voters and other passengers still stand. |
 
-[Control, adverse paths and alternatives](../../settlement/civil-rescue/README.md)
-and the [dated decision](https://github.com/cunzhang-ai/AIcountry/blob/edition-1/research/2026-11-civil-rescue-and-incident-command/decision-record.md)
-retain local inequality, centralized response, monopoly, volunteer and command-
-ambiguity objections. Public ownership and qualified titles prove no readiness
-or independence. Actual rescue capacity, affected judgment, source and improved
-safety remain unknown; this English working design enacts no power or procedure.
+## Test the promise
 
-[Design218](../../settlement/shared-reserve/README.md) tests overlapping demand,
-failed communication and loss of a downstream receiver across existing duties.
-The RC01–RC20 selection and its earlier evidence retain their own scope.
+[Follow a pickup during a network outage](13/07-accessible-evacuation-and-protected-transport.md#the-last-safe-pickup).
+Even a ready van can miss the journey if nobody reaches the passenger.
+[Compare transport budgets](../../settlement/accessible-evacuation/README.md)
+when evacuation and a civic trip compete for the same driver.
 
-[RX17–RX21](01/05-expiry-and-paid-handoff.md) preserves independently
-lawful rescue and requires a paid accepted takeover or lawful safe
-stop when an exceptional source ends.
+The [case for local responsibility](../../settlement/civil-rescue/README.md)
+depends on paid coverage across unequal communities. Check
+[overlapping demands](../../settlement/shared-reserve/README.md)
+and [what happens when exceptional powers expire](01/05-expiry-and-paid-handoff.md).
+A public title alone proves neither readiness nor independence.

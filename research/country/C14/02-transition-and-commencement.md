@@ -1,6 +1,12 @@
 # C14. Transition and service commencement
 
-*Part of [C14 establishment](../C14-establishment-and-improvement.md); integrated design 55 research, not enacted law.*
+*Edition 2 working proposal · [C14 establishment](../C14-establishment-and-improvement.md)*
+
+**The law sets the transfer date. The new office answers for service from
+that date even if its equipment fails.** Staff may need to switch back to
+a staffed counter. They cannot reinstate an expired office or undo a
+decision made since the switch. See [a notice queued before a phone was
+stolen](02/04-award-transfer-and-linked-rights.md#the-notice-waiting-to-go-out).
 
 ## Contents
 
@@ -13,12 +19,8 @@
 7. [Adoption and first mandate](02/07-founding-and-first-mandate.md).
 8. [Predecessor constitutional sequence](02/08-reference-constitutional-sequence.md).
 
-These parts retain one chapter topic and the integrated design remains in
-[COUNTRY-DESIGN.md](../../COUNTRY-DESIGN.md).
-
-[HT practical handover](../C03/19-lawful-handover-and-actual-control.md)
-applies the OP/T record, access, role and payment duties during an actual
-change of office. Actual legal effect, accepted operational receipt and
-unmet claims remain distinct.
-
-[FT01–FT08](../C04/11-public-service-transfer-and-continuity.md) specifies transfer of a function between established public bodies. Keep OP/T, lawful dates, already owed duties and independently usable successors.
+When [elected officials change](../C03/19-lawful-handover-and-actual-control.md),
+verify actual control of records, payment and command. When
+[a function moves between public bodies](../C04/11-public-service-transfer-and-continuity.md),
+check who accepted each task and who can deliver a remedy. A change
+of legal owner can leave either job unfinished.

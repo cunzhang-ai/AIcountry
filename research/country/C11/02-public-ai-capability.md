@@ -65,6 +65,11 @@ See [repairing occupied homes](../C13/25-repairing-occupied-homes.md)
 for a public construction task where correcting one record can remove
 the need for repeated AI checks.
 
+A different risk arises when two correct records yield a false conclusion.
+See [one phone number and two awards](09/09-shared-dependencies-and-safe-changes.md)
+for how to repair a missed payment and prevent the next run from repeating
+the error.
+
 ## Find a service that neither town can offer alone
 
 Allow a planning assistant to **propose new arrangements** across services.

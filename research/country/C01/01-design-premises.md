@@ -25,21 +25,52 @@ more attractive where services are readily available and assessment itself
 keeps people dependent. It fails someone whose only accessible route has
 closed unless there is also a way to restore supply.
 
-## Which decision belongs where
+## Who may intervene and who pays?
 
-Begin with the person. A collective decision needs a reason to bind others.
-Use general law against coercion and imposed harm. Use elected local government
-for shared places and services. Assign national responsibility for equal
-rights, common resources, redistribution across places and problems narrower
-bodies cannot resolve. Keep the international obligations the country has
-undertaken. A higher authority pays for the duties it assigns.
+People can act together without proving that their choices benefit everyone.
+An authority seeking to [compel a choice](03/07-compulsory-burdens-and-country-disposition.md) must identify its legal power,
+the right, duty or shared problem at stake and why a narrower response
+would fail. A majority's disapproval supplies none of these. People who
+bear the consequences can challenge the facts even if they have no vote.
 
-When a protected right conflicts with a popular preference, enforce the right.
-When lawful rights collide, give the competent court the evidence and power
-to protect each as far as possible. When equally valid claims exceed physical
-capacity, apply the applicable [scarcity rule](../C06/05-cross-system-scarcity.md),
-record the harm and repair it. When several lawful improvements fit separately
-but cannot coexist, the relevant public gets a political choice.
+Use ordinary law for coercion or harm imposed on others. Let elected
+councils govern shared places and services. Cooperate across boundaries
+when possible. National law protects equal standing, funds a common
+minimum across rich and poor areas, protects shared resources and handles
+problems that narrower bodies cannot resolve in time. Keep commitments to
+people abroad. A higher authority pays for the duties it assigns. [Limits on a new power](../C14/06/32-limited-government-and-first-supply.md)
 
-See [the limits on compulsory power](03/07-compulsory-burdens-and-country-disposition.md)
-and [one decision residents can make](../C14/03/03-local-project-ballot.md).
+A protected right takes priority over a popular preference. When rights
+collide, a competent court can protect each as far as possible. When
+valid claims exceed physical capacity, apply the relevant
+[scarcity rule](../C06/05-cross-system-scarcity.md) and record and repair
+the harm. When lawful improvements compete for the remaining budget,
+the choice belongs to the [public and its representatives](../C14/03/03-local-project-ballot.md).
+
+## Can the building vote to stop a meeting?
+
+Imagine a tenant hosting a lawful opposition group at home. Most
+residents sign a petition to stop it. They can set fair rules for a
+shared room. They have [no power to choose a neighbor's guests](../C09/14/01-shared-dependence-and-reserved-rights.md).
+If the only complaint is the group's politics, the meeting continues.
+
+Now a downstairs tenant reports a repeated late-night vibration that
+prevents sleep on meeting nights. That account is enough to start a
+[civil claim](../C09/14/04-neighbor-use-remedies-and-transition.md).
+The tenant needs neither a landlord's permission nor a recording of
+private conversations. Hear both sides and check what causes the harm.
+
+- **The host controls the source.** Suppose the court finds substantial,
+  unjustified interference from the host's amplifier. If switching it off
+  at night solves the problem, order that limited change. The host bears
+  the cost of any quieter equipment they choose. The meetings continue.
+- **Only the source changes.** A test with the amplifier off traces the
+  same disturbance to a defective shared water pump. The building
+  association owes the necessary repair even if the owners vote against it.
+  For an illustrative bill of 600 and three [registered cost shares](../C09/14/03-costs-money-and-safe-access.md)
+  of 40%, 35% and 25%, the owners owe 240, 210 and 150. Neither tenant
+  gets the bill for reporting the fault or hosting the meeting.
+
+Check whether people can sleep again and whether the group can still meet.
+If the source remains uncertain, keep any urgent protection available
+under its own law. Coincidence alone cannot justify a ban or a repair bill.

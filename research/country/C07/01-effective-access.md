@@ -68,6 +68,10 @@ accepted. People retain direct access to each authority and reviewer.
 Pay [established benefits](../C04/12-effective-take-up-and-early-benefit-delivery.md)
 when due. Outreach alone confers no award or earlier filing date.
 
+If a phone goes missing, an [accepted clinic visit and ride](05/08-waits-referrals-and-treatment-receipt.md)
+survive a missed reminder. An unanswered offer of an earlier opening can
+expire. In either case the referral and original dates stay in place.
+
 When valid offers clash, the offices must address the
 [conflict in timing](../C04/06/08-compatible-public-service-windows.md).
 People can choose a joint plan with named duties, interim help and

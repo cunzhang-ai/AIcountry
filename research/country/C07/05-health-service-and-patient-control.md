@@ -1,20 +1,21 @@
 # C07. Health service, clinical judgment and patient control
 
-*Part of [C07 social floor](../C07-social-floor.md); design164 HG01–HG26 research candidate, not enacted law.*
+*Edition 2 working proposal · [Social floor](../C07-social-floor.md)*
 
-**Select an integrated National Clinical Service (NCS) public employer/backbone,
-internal purchasing/access and outside clinical-rights review, retaining qualified
-plural additional routes.** No routine internal purchaser/provider market,
-compulsory new board or patient consent by management follows.
+**The National Clinical Service (NCS) employs the public care teams and
+arranges additional care with qualified providers.** Patients can
+challenge a denial directly with an independent clinical reviewer.
+Patients keep control of consent. A missed reminder alone cannot
+cancel a booked visit.
 
-| Canonical part | Country choice |
+| Public duty | Who acts |
 |---|---|
-| [HG01–HG05: actual employer/heads](05/01-public-service-employer-and-command.md) | State/NCS Chief, network/clinical heads and purchasing/access function |
-| [HG06–HG10: coverage/clinical/budget](05/02-coverage-clinical-choice-and-budget.md) | Elected general boundary, individual care/choice, reasoned access and real needs budgets |
-| [HG11–HG15: outside review/source](05/03-outside-review-safety-and-private-records.md) | State Chief Reviewer outside NCS, bounded orders/own-case courts, distinct licensing and protected records |
-| [HG16–HG20: delivery/paid transition](05/04-failure-source-and-democratic-transition.md) | Actual accepted receiving, full qualified time/source, democratic voice, prospective method and real rivals |
-| [HG21–HG26: health access bottlenecks](05/07-health-access-bottlenecks-and-first-budget.md) | Measure attempted access and fund the verified barrier through actual treatment. |
-| [HG27–HG30: clinical clocks and actual receipt](05/08-waits-referrals-and-treatment-receipt.md) | Check legal compliance, realistic transfer and actual start separately. |
+| [HG01–HG05. Organize care](05/01-public-service-employer-and-command.md) | The state employs staff. The NCS Chief oversees clinical networks and purchasing. |
+| [HG06–HG10. Define coverage](05/02-coverage-clinical-choice-and-budget.md) | The Assembly sets the package and budget. Clinicians and patients decide individual care. |
+| [HG11–HG15. Correct a decision](05/03-outside-review-safety-and-private-records.md) | Reviewers outside NCS can order access to covered care. Courts can enforce the order. |
+| [HG16–HG20. Maintain care](05/04-failure-source-and-democratic-transition.md) | Network heads arrange funded alternatives and preserve existing claims through changes. |
+| [HG21–HG26. Reduce delays](05/07-health-access-bottlenecks-and-first-budget.md) | Networks trace attempts to reach care and identify which part needs funding. |
+| [HG27–HG30. Protect appointments](05/08-waits-referrals-and-treatment-receipt.md) | The team keeps accepted bookings through lost contact and checks whether treatment took place. |
 
 The national Assembly enacts an essential health entitlement and its revision
 procedure. It identifies prevention, primary and urgent care, acute and

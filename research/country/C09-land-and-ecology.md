@@ -28,6 +28,14 @@ or builder can [challenge the decision in court](C09/17/04-remedies-source-and-s
 Councils retain control over wider development within the common protections
 for people, land and water.
 
+## The bank debited the rent. Why does the owner still see a debt?
+
+[Trace the payment](C09/12/03-cost-rent-and-finance.md). A bank delay
+after timely acceptance cannot cost the renter their home. The owner
+can still seek the unpaid amount. If [the heating breaks while the
+money is missing](C09/25/05-household-arrears-and-essential-continuity.md),
+a funded advance can pay for repairs and count toward rent once.
+
 ## Contents
 
 1. [Land, water and shared planning](C09/01-land-water-and-shared-planning.md).
@@ -55,7 +63,7 @@ for people, land and water.
 
 17. [Development permission and serviced land](C09/17-development-permission-and-serviced-land.md): LU01–LU20 cover internal conversions, elected plans, enforceable decisions, parking, infrastructure costs and existing rights.
 
-18. [Private rents, practical tenure and housing entry](C09/18-private-rents-tenure-and-housing-entry.md): RT01–RT20 genuine initial rent, continuing signed CPI ceiling, limited court exceptions, newcomer/supply tradeoffs and paid prospective migration; separate from H cost rental.
+18. [Private rents, practical tenure and housing entry](C09/18-private-rents-tenure-and-housing-entry.md): RT01–RT31 cover starting prices, continuing rent limits, entry with public support and housing tied to a job.
 
 19. [Electricity service and grid access](C09/19-electricity-service-and-grid-access.md): EG01–EG12 independent dispatch, fair firm and flexible connections, essential service, paid default supply and outage remedies.
 
@@ -69,7 +77,7 @@ for people, land and water.
 
 24. [Clean air and cumulative exposure](C09/24-clean-air-and-cumulative-exposure.md) specifies AQ01–AQ10 for the ambient floor, cumulative permitting, regional correction and acute protection.
 
-25. [Housing loss and secure receiving](C09/25-housing-loss-and-secure-receiving.md) specifies HL01–HL17 for prevention, actual emergency accommodation, funded ordinary tenure and affordability at funding changes.
+25. [Housing loss and secure receiving](C09/25-housing-loss-and-secure-receiving.md) covers HL01–HL27 on prevention, emergency accommodation, secure homes, arrears and affordable temporary stays.
 
 26. [Product repair and material responsibility](C09/26-product-repair-and-material-responsibility.md) specifies LCY01–LCY12 for safe repair, collectible assurance, funded take-back and actual material receiving.
 

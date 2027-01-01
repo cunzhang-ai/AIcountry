@@ -2,41 +2,44 @@
 
 Edition 2 working proposal · WL01–WL60
 
-**Select enforceable work relations based on actual dependence and control,
-valid-reason dismissal from entry, independent collective organization and
-bounded public wage protection.** Business adjustment remains possible with
-actual reasons, fair procedure, accrued claims and safe service continuity.
-Neither a private contract, public employer nor AI may erase the common floor.
+**What people do and who directs them determine their rights.**
+A short practice test can be unpaid. Filling orders for a bakery earns
+wages [even without a payroll entry](12/01-status-and-agreement.md).
+Workers can organize independently and challenge a dismissal from the
+first day. An employer can reorganize or close with a genuine reason,
+fair process, payment of accrued claims and protection for essential services.
 
-| Canonical part | Candidate choices |
+| Question | Working choice |
 |---|---|
-| [Status and agreement](12/01-status-and-agreement.md) | WL01–WL05: actual worker/employer, multiple parties, accessible terms, probation and finite work |
-| [Working life and change](12/02-working-life-and-change.md) | WL06–WL12: stable hours, real variations, equality/safety, AI/privacy and exit from dependence |
-| [Termination and redundancy](12/03-termination-and-redundancy.md) | WL13–WL20: valid reason, fair hearing, notice/severance, collective changes, worker exit and remedy |
-| [Independent collective power](12/04-independent-collective-power.md) | WL21–WL25: plural unions, recognition, genuine bargaining, elected councils and sector agreements |
-| [Action and essential continuity](12/05-action-and-essential-continuity.md) | WL26–WL30: strikes, narrow safety response, lockouts/replacement, liability and disputes |
-| [Enforcement and wage protection](12/06-enforcement-and-wage-protection.md) | WL31–WL35: actual career appointers/case powers, VD03 bounds, direct courts and new public advances |
-| [Transition and future choices](12/07-transition-and-future-choices.md) | WL36–WL40: paid lawful migration, structural rivals, new media, limits and next national gap |
-| [Sector pay and care continuity](12/08-sector-floors-and-paid-continuity.md) | WL41–WL46: sector proposal, elected statutory floor, first payroll and qualified care backup |
-| [Worker control of consequential automation](12/09-workplace-ai-and-effective-worker-control.md) | WL47–WL53: prior decision, private life, timely remedy and shared gains |
-| [Paid safety leave](12/10-paid-safety-leave-and-confidential-receipt.md) | WL54–WL60: protected time, confidential pay and independent correction |
+| [Who is a worker?](12/01-status-and-agreement.md) | WL01–WL05 cover trial shifts, responsibility for pay, probation and fixed terms. |
+| [Can the boss change my hours?](12/02-working-life-and-change.md) | WL06–WL12 protect agreed terms, equality, safety, privacy and the right to leave. |
+| [What if my job ends?](12/03-termination-and-redundancy.md) | WL13–WL20 require a reason, a hearing and any notice or severance due. |
+| [Who speaks for us?](12/04-independent-collective-power.md) | WL21–WL25 let workers choose unions and councils and bargain together. |
+| [What can continue during a strike?](12/05-action-and-essential-continuity.md) | WL26–WL30 protect collective action with narrow safety duties. |
+| [How do I collect unpaid wages?](12/06-enforcement-and-wage-protection.md) | WL31–WL35 provide direct access to court and limited public advances. |
+| [When do new rights start?](12/07-transition-and-future-choices.md) | WL36–WL40 preserve claims through legal and technical change. |
+| [Who sets a sector minimum?](12/08-sector-floors-and-paid-continuity.md) | WL41–WL46 require a legislative vote and funding for continued care. |
+| [Can software assign my shifts?](12/09-workplace-ai-and-effective-worker-control.md) | WL47–WL53 require scrutiny before use and timely correction. |
+| [Can I take time off to escape violence?](12/10-paid-safety-leave-and-confidential-receipt.md) | WL54–WL60 protect time and confidential pay. |
 
-Keep the [work and rest floor](10-work-rest-and-paid-capability.md) and existing dates. AS's higher
-28-day assistance notice floor, full defined dues backing, consent and public
-receiving survive; WL's general advance is neither a cap on them nor general
-insurance of all wages, severance or business losses. Constitutional office
-appointment/removal, police/defense command and current software remain distinct.
+Keep existing dates, [pay and rest protections](10-work-rest-and-paid-capability.md)
+and the stronger [personal assistance rules](../C07/18-person-directed-assistance.md).
+Those include at least 28 days of notice, backing for specified dues,
+consent and a public duty to arrange service. The general wage advance
+leaves these protections intact and covers only specified unpaid claims.
+Constitutional offices, police and defense command keep their own rules.
 
-Numbers are contestable authored choices: three-month probation; 24-month/two-
-renewal ordinary fixed-term boundary with narrowly proved exceptions; ordinary
-employer notice14/28/56/84 days by service; redundancy two weeks per service year,
-up to26; majority recognition without turnout veto; worker-chosen councils at any size;
-and a limited general-revenue wage advance. No primary source establishes them
-as optimal or this package as superior.
+The proposed limits include three months for probation and conversion
+to indefinite employment at 24 cumulative months or the third renewal,
+whichever comes first, subject to narrow exceptions. Ordinary employer
+notice rises with service from 14 to 28, 56 and 84 days. After one year,
+redundancy pay accrues at two weeks per year up to 26 weeks. Workers
+can elect a council at any size. Union recognition uses a majority vote
+without a turnout veto.
 
-The [current comparison](../../settlement/work-law/README.md) and
-[decision](https://github.com/cunzhang-ai/AIcountry/blob/edition-1/research/2026-11-work-contracts-and-collective-power/decision-record.md)
-expose employer cost/closure, collective capture, restriction/legacy, source and
-execution risks. New public wage advances, inspection/ballots/courts, paid
-representation and old/new service overlap need fresh source/workload estimates.
-A right, calculation or file check is no accepted job, delivered remedy or good life.
+The [comparison](../../settlement/work-law/README.md) and
+[original decision](https://github.com/cunzhang-ai/AIcountry/blob/edition-1/research/2026-11-work-contracts-and-collective-power/decision-record.md)
+identify costs, closure risks and possible capture of worker representation.
+The figures are hypotheses. Test hiring, actual receipt of pay and access
+to representation. Public advances, inspection, elections, courts and
+staffing during transition still need funding and workload estimates.

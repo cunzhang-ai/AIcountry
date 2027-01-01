@@ -29,6 +29,15 @@ income statute; an officer cannot invent its value or narrow that scope.
 Offer cash or a genuinely usable safe alternative chosen with the person;
 in-kind provision shall not disguise unpaid entitlement or compel custody.
 
+**A disputed debit.** If [a provider restores money](../24/03-client-property-and-payments.md)
+before the hardship decision, count only what the person can safely use
+in time for the covered needs. If restoration comes later, keep the
+original facts and dates. A provider owes its full correction even when
+public assistance arrived first. The benefits authority applies E08 to
+any reassessment. Neither payer can automatically seize the other's
+payment or charge the person twice. Keep the public outlay in the
+budget until a lawful recovery actually arrives.
+
 **E07 — Initial decision and continuing protection.** The benefits authority
 shall give an initial reasoned ordinary decision within 14 calendar days
 from E02 receipt. A request for further evidence shall not restart that

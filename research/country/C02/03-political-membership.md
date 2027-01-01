@@ -2,34 +2,33 @@
 
 *Edition 2 working proposal · [Membership and rights](../C02-membership-and-rights.md)*
 
-The reference ordinary national franchise gives one vote and eligibility to stand
-to adult citizens from 18 and to adult noncitizens from 18 after [one continuous
-year of actual habitual residence](03/01-resident-franchise-and-secure-status.md).
-This residence period is a provisional democratic choice, not a proven optimum. Local voting and candidacy begin after
-six cumulative months of national habitual residence and current actual municipal residence;
-a later genuine municipal move does not restart that six-month waiting period. Time as a refugee, asylum seeker or
-under disputed administrative status counts when habitual residence can be shown;
-eligibility is not controlled by an employer, landlord or AI account. [MB01–MB20](06-citizenship-and-secure-belonging.md) now specifies territorial
-birth, overseas descent, free voluntary naturalization and stable home after
-four continuous habitual years, with temporary/coerced absence safeguards and
-no involuntary citizenship deprivation. Citizenship is not the only route to
-national political standing; previously vested residence need not requalify after return. Citizens abroad retain a usable ballot under adopted
-registration and duplicate-vote controls. All eligibility and exclusion decisions
-need timely independent remedies and safe alternatives to a single document or
-biometric system. No one can lose a vote through arbitrary denaturalization or
-politically motivated removal. The [membership comparison](https://github.com/cunzhang-ai/AIcountry/blob/edition-1/research/2026-10-membership-review/analysis.md)
-records the rival citizenship-only model and the unresolved value tradeoffs.
-Core franchise and candidacy rights belong in the protected constitutional settlement;
-registration law may administer them but cannot narrow the electorate for the
-incumbent's benefit. Changes to electoral eligibility cannot govern the current
-officeholders' next contest, apart from the closed prior-law [RR restoration rule](../C14/08-democratic-repair-without-self-authorization.md).
-The proposed expanded electorate cannot approve itself; existing lawful rights
-remedies and the full amendment route remain distinct.
+## Who can vote and stand?
 
-This ordinary electorate does not decide its own founding authority. A legitimate
-founding population and ratification process must be established beforehand with
-the affected people; this project's author cannot choose it. Actual residence,
-citizenship and diaspora rules would need lawful adoption in a real jurisdiction.
+Both rights begin at 18 in ordinary elections. The residence test depends on the office.
+
+| Election | Who qualifies |
+|---|---|
+| National Assembly | Citizens, including those abroad. Noncitizens with [one continuous year of habitual residence](03/01-resident-franchise-and-secure-status.md) also qualify. Once qualified, a resident who permanently leaves regains standing on genuine habitual return without waiting another year. |
+| Local council | Six cumulative months of habitual residence in the country and a genuine home in the municipality. Moving between towns keeps the months already earned. |
+
+Count actual residence during asylum proceedings, refugee status and
+disputes over documents. Accept safe alternative proof. No landlord,
+employer or identity service can veto a claim. Give citizens abroad a usable
+ballot with controls against duplicate voting. The one-year period expresses
+a judgment about belonging. The [citizenship-only alternative](https://github.com/cunzhang-ai/AIcountry/blob/edition-1/research/2026-10-membership-review/analysis.md)
+would leave some long-term residents subject to laws they cannot vote to change.
+
+The separate [citizenship rules](06-citizenship-and-secure-belonging.md)
+cover birth, descent, four years of continuous habitual residence for
+stable status and voluntary naturalization, protected absences and the ban
+on involuntary deprivation. No one may expel someone to take away their vote.
+
+Protect the franchise and candidacy in the constitution. Registration law
+cannot narrow either. The existing lawful electorate decides an amendment.
+Changes cannot govern the incumbents' next contest except under the narrow
+[prior-law restoration rule](../C14/08-democratic-repair-without-self-authorization.md).
+Founding requires a legitimate prior agreement with affected people on who
+can ratify the settlement. The proposed electorate cannot authorize itself.
 
 ## When one error affects many people
 
@@ -53,24 +52,39 @@ faulty decision while other updates continue. Test whether residents can
 still nominate, register or cast a timely ballot in the example above. A
 later apology cannot restore a missed opportunity.
 
+## Can a campaign challenge me at the polls?
+
+Suppose a campaign sends a separate allegation for every shelter resident
+ten minutes before close. Each cites the same change of address. A resident
+who passes the ordinary checks votes normally. Submitting the allegation
+under many names gives it no extra weight. Staff [handle reports away
+from the queue](../C03/13/01-persons-homes-and-correction.md).
+
+Change one fact. Two authenticated records now conflict over one resident's
+eligibility in this town. If the conflict remains unresolved, that
+person casts a [sealed conditional local ballot](../C03/13/05-receipt-count-and-vacancies.md)
+before close and can answer privately. Their undisputed national vote
+proceeds normally. A later ruling can establish whether the sealed vote counts.
+It cannot supply a choice the voter had no opportunity to make.
+
 ## Which eligibility date applies?
 
-[EL01–EL04](../C03/13-equal-franchise-and-usable-elections.md) now selects an
-explicit prospective P-date age/vesting test for called votes/candidacy/entry/
-public credits, not civil majority or annual/private PC receipt eligibility.
-It protects one real local electoral-home choice, including forced displacement,
-and a full national ballot without an artificial overseas territory. Local-only
-residents and permanently abroad citizens have different actual local connections;
-no identity account supplies them. Exact prior law/MB rights and RR protected
-succession persist until coordinated adoption. Supported expression is not a
-capacity test or a caregiver/AI proxy vote; source/custody and real relief remain.
+For an ordinary election, apply age and residence duration at the final
+close of voting. A person turning 18 by then can cast an early ballot.
+The [same date](../C03/13/01-persons-homes-and-correction.md) governs
+candidacy, entry endorsements and public credits for that contest. It
+does not accelerate civil majority, annual credits or private donations.
+Each person chooses one genuine local home, with protection during forced
+displacement. An assistant may convey a choice but cannot make it.
 
-**Design143 territorial join.** [TS](../C04/02-territorial-self-government.md)
-uses existing local standing/genuine home for its distinct area public, including
-forced-displacement protections, while citizens abroad without an area home keep
-national standing. Final constitutional/status eligibility is actual ballot-day,
-not ordinary EL future-P anticipation. TS's D-date area petition denominator does
-not change RR06's national initiative-opening denominator or confer identity/title.
+For [territorial decisions](../C04/02-territorial-self-government.md),
+use the actual local connection for the affected area. A citizen abroad
+without that connection retains national standing. Final constitutional
+and territorial status votes use actual voting-day eligibility. Keep the
+territorial petition denominator at first presentation distinct from the
+national constitutional initiative denominator at opening. Neither confers
+title or decides identity. Existing rights and pending contests retain
+their lawful rules until valid change.
 
 For [ordinary national initiatives](../C03/16/02-support-verification-and-privacy.md),
 the electorate at opening sets the threshold. A person who gains national

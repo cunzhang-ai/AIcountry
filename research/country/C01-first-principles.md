@@ -2,9 +2,12 @@
 
 *Edition 2 working proposal · [Country design](../COUNTRY-DESIGN.md)*
 
-Start with [what a government is for](C01/01-design-premises.md).
-The state can protect people against dependence and become a source of it.
-Test a rule by asking who can refuse, who pays and who can get it changed.
+**Can neighbors vote to stop a political meeting in someone's home?**
+[Follow a complaint about lost sleep](C01/01-design-premises.md).
+The same disturbance can justify a limit on an amplifier or a repair
+paid for by building owners. The group's politics settle neither question.
+
+Test a public rule by asking who can refuse, who pays and who can get it changed.
 An agency must [justify the combined burden](C01/03/07-compulsory-burdens-and-country-disposition.md)
 even when each of several steps looks optional on its own.
 

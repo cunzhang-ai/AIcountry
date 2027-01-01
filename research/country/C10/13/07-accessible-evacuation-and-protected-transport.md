@@ -82,6 +82,45 @@ reliance, a failed second call or a stronger separately staffed
 rival. A live transfer preserves all prior bookings, source terms
 and protected clocks through a named successor.
 
+## The last safe pickup
+
+In this fictional exercise, flood warnings go out at 08:00. Mobile
+service fails in two courtyards. One resident cannot hear the siren
+or call for the accessible van. The [shift officer](02-accessible-dispatch-and-ordinary-readiness.md#when-nobody-can-call)
+has a paid outreach team with printed warnings and a working radio.
+A separately staffed van waits on site. Its one accessible position
+and the shelter place are confirmed.
+
+The shelter must receive the passenger by 08:30. Allow 10 minutes
+for the trip and 5 for boarding. That leaves **15 minutes** to
+reach both courtyards and confirm requests. Assume 10 minutes per
+courtyard including travel, replies and reaching the boarding point.
+Both approaches remain safe. Only one person needs transport, but
+dispatch has no way to know which courtyard they are in.
+
+- One team going in sequence could reach the second courtyard at
+  08:20. Arrival at 08:35 would miss the deadline. Dispatch asks for
+  help immediately, even with no calls waiting.
+- A second paid team from a neighboring station accepts at 08:00.
+  Its ten minutes include the approach. The donor keeps its own cover.
+  At 08:10 the resident reads the warning, requests the van in writing
+  and boards with assistance. At 08:25 the shelter confirms arrival.
+  The local authority pays both teams under its existing rescue budget
+  and aid agreement. The driver cannot double as a warning team.
+
+**Change one fact.** If the second team cannot leave its own station,
+the van still exists but timely coverage of both courtyards fails.
+Prioritize the most immediate danger on available evidence, seek another
+safe contact route and record any missed pickup for review. The gap
+survives a later successful trip. A silent door alone still cannot
+justify forced entry. Concrete evidence of imminent serious physical
+harm that cannot await a warrant can justify minimum rescue entry under
+[HP15](../11/03-places-rules-entry-and-force.md), with independent
+review within 24 hours or sooner where needed.
+
+These times test the roster. Local crews and residents would need to
+check actual reach, safety margins and costs before relying on it.
+
 [Matched dispatch comparison](../../../settlement/accessible-evacuation/README.md)
 · [Decision and migration](https://github.com/cunzhang-ai/AIcountry/blob/edition-1/research/2026-11-accessible-evacuation-and-protected-transport/decision-record.md)
 
